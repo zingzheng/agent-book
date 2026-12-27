@@ -288,5 +288,5 @@ print("PASS:", root.name)
 ## 本章来源
 
 - [S01] Anthropic，《Building effective agents》（2024）
-- [S15] Anthropic Engineering 关于 Agent Skills 与渐进披露设计的工程文章及文档【待核实确切篇名与发布日期】
-- [S16] 开源社区 `AGENTS.md` 项目级 Agent 规范实践【待核实主导方与最新状态】
+- [S15] Anthropic，《Equipping agents for the real world with Agent Skills》（2025）
+- [S16] 《AGENTS.md》开放格式（Agentic AI Foundation 治理）
