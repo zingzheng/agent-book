@@ -6,7 +6,7 @@
 - 全书汉字数（chapters-draft 口径，仅计汉字）：165598。
 - mini-agent：51 测试全过（unittest，本地 Python 3.12 与 Oracle Python 3.8 均验证；pytest 未装未跑）。
 - GitBook：honkit 构建成功，37 页，产物 Oracle `gitbook/_book/`（未发布公网）。
-- 来源：37 条（S01–S38 缺 S32 编号未用），33 条 URL 已核实，4 条存在性确认但官方 URL 待补核（S10/S15/S20/S29）。
+- 来源：37 条（S01–S38 缺 S32 编号未用），37 条 URL 全部已核实。
 - 小A（agy）配额在收尾阶段耗尽：附录 B/C/E 由主编代写、D 由台账汇编，已在提交信息与复盘卡如实标注。
 
 | 文件 | 汉字 |
