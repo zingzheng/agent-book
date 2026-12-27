@@ -1,0 +1,1206 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <title>第 23 章 生产可靠性、纵深安全与成本工程 · 驾驭 Agent：从用起来、用得稳到造出来</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="HonKit 6.2.2">
+        
+        
+        
+    
+    <link rel="stylesheet" href="gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="24-前沿架构自演化与生产级交付.html" />
+    
+    
+    <link rel="prev" href="22-评测基础设施与脚手架演化.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book honkit-cloak">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="./">
+            
+                <a href="./">
+            
+                    
+                    Introduction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2" data-path="00-前言.html">
+            
+                <a href="00-前言.html">
+            
+                    
+                    前言
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3" data-path="part1-intro.html">
+            
+                <a href="part1-intro.html">
+            
+                    
+                    第一部分 基础：用起来
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.1" data-path="01-选对帮手5分钟做成第一件事.html">
+            
+                <a href="01-选对帮手5分钟做成第一件事.html">
+            
+                    
+                    第 1 章 选对帮手，5 分钟做成第一件事
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2" data-path="02-把话说到它能干活跑偏了怎么救.html">
+            
+                <a href="02-把话说到它能干活跑偏了怎么救.html">
+            
+                    
+                    第 2 章 把话说到它能干活，跑偏了怎么救
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3" data-path="03-喂材料文档照片表格与语音.html">
+            
+                <a href="03-喂材料文档照片表格与语音.html">
+            
+                    
+                    第 3 章 喂材料：文档、照片、表格与语音
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.4" data-path="04-让它查证并把结果改到体面交付.html">
+            
+                <a href="04-让它查证并把结果改到体面交付.html">
+            
+                    
+                    第 4 章 让它查证，并把结果改到体面交付
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.5" data-path="05-日常实战工作生活与学习全流程.html">
+            
+                <a href="05-日常实战工作生活与学习全流程.html">
+            
+                    
+                    第 5 章 日常实战：工作、生活与学习全流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.6" data-path="06-教它你的习惯偏好模板与共享.html">
+            
+                <a href="06-教它你的习惯偏好模板与共享.html">
+            
+                    
+                    第 6 章 教它你的习惯：偏好、模板与共享
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.7" data-path="07-让它替你盯着办与安全底线.html">
+            
+                <a href="07-让它替你盯着办与安全底线.html">
+            
+                    
+                    第 7 章 让它替你盯着办与安全底线
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.8" data-path="part1-outro.html">
+            
+                <a href="part1-outro.html">
+            
+                    
+                    基础篇毕业验收清单与跨层跃迁评估
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4" data-path="part2-intro.html">
+            
+                <a href="part2-intro.html">
+            
+                    
+                    第二部分 进阶：用得稳
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.1" data-path="08-Agent工作机制与排错全图.html">
+            
+                <a href="08-Agent工作机制与排错全图.html">
+            
+                    
+                    第 8 章 Agent 工作机制与排错全图
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2" data-path="09-模型选型成本控制与使用边界.html">
+            
+                <a href="09-模型选型成本控制与使用边界.html">
+            
+                    
+                    第 9 章 模型选型、成本控制与使用边界
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3" data-path="10-上下文工程实战.html">
+            
+                <a href="10-上下文工程实战.html">
+            
+                    
+                    第 10 章 上下文工程实战
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4" data-path="11-工具接入CLI现有工具链与MCP.html">
+            
+                <a href="11-工具接入CLI现有工具链与MCP.html">
+            
+                    
+                    第 11 章 工具接入：CLI、现有工具链与 MCP
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5" data-path="12-Skill工程与团队资产共享.html">
+            
+                <a href="12-Skill工程与团队资产共享.html">
+            
+                    
+                    第 12 章 Skill 工程与团队资产共享
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.6" data-path="13-记忆设计与知识治理.html">
+            
+                <a href="13-记忆设计与知识治理.html">
+            
+                    
+                    第 13 章 记忆设计与知识治理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.7" data-path="14-委派与多Agent协作.html">
+            
+                <a href="14-委派与多Agent协作.html">
+            
+                    
+                    第 14 章 委派与多 Agent 协作
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.8" data-path="15-安全数据合规与轻量评测.html">
+            
+                <a href="15-安全数据合规与轻量评测.html">
+            
+                    
+                    第 15 章 安全、数据合规与轻量评测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.9" data-path="16-毕业作品分阶段组装个人Agent系统.html">
+            
+                <a href="16-毕业作品分阶段组装个人Agent系统.html">
+            
+                    
+                    第 16 章 毕业作品：分阶段组装你的个人（或小团队）Agent 系统
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.10" data-path="part2-outro.html">
+            
+                <a href="part2-outro.html">
+            
+                    
+                    进阶篇毕业验收清单与高阶篇准入评估
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5" data-path="part3-intro.html">
+            
+                <a href="part3-intro.html">
+            
+                    
+                    第三部分 高阶：造出来
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.1" data-path="17-从零实现最小Agent运行时.html">
+            
+                <a href="17-从零实现最小Agent运行时.html">
+            
+                    
+                    第 17 章 从零实现最小 Agent 运行时
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2" data-path="18-工具协议执行沙箱与GUI浏览器环境.html">
+            
+                <a href="18-工具协议执行沙箱与GUI浏览器环境.html">
+            
+                    
+                    第 18 章 工具协议、执行沙箱与 GUI/浏览器环境
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.3" data-path="19-上下文引擎Skill运行时与持久化状态.html">
+            
+                <a href="19-上下文引擎Skill运行时与持久化状态.html">
+            
+                    
+                    第 19 章 上下文引擎、Skill 运行时与持久化状态
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.4" data-path="20-长期记忆系统实现与检索评测.html">
+            
+                <a href="20-长期记忆系统实现与检索评测.html">
+            
+                    
+                    第 20 章 长期记忆系统实现与检索评测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.5" data-path="21-多Agent编排与跨系统协议.html">
+            
+                <a href="21-多Agent编排与跨系统协议.html">
+            
+                    
+                    第 21 章 多 Agent 编排与跨系统协议
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.6" data-path="22-评测基础设施与脚手架演化.html">
+            
+                <a href="22-评测基础设施与脚手架演化.html">
+            
+                    
+                    第 22 章 评测基础设施与脚手架演化
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="1.5.7" data-path="23-生产可靠性纵深安全与成本工程.html">
+            
+                <a href="23-生产可靠性纵深安全与成本工程.html">
+            
+                    
+                    第 23 章 生产可靠性、纵深安全与成本工程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.8" data-path="24-前沿架构自演化与生产级交付.html">
+            
+                <a href="24-前沿架构自演化与生产级交付.html">
+            
+                    
+                    第 24 章 前沿架构、自演化与生产级交付
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.9" data-path="part3-outro.html">
+            
+                <a href="part3-outro.html">
+            
+                    
+                    高阶篇毕业验收清单（生产就绪检查表）
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6" >
+            
+                <span>
+            
+                    
+                    附录
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.1" data-path="appendix-a-术语表.html">
+            
+                <a href="appendix-a-术语表.html">
+            
+                    
+                    附录 A 术语表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2" data-path="appendix-b-模板集.html">
+            
+                <a href="appendix-b-模板集.html">
+            
+                    
+                    附录 B 模板集：可直接复制的卡片与检查清单
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3" data-path="appendix-c-快照地图.html">
+            
+                <a href="appendix-c-快照地图.html">
+            
+                    
+                    附录 C 工具、模型与框架快照地图（冷热分离区）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4" data-path="appendix-d-来源台账.html">
+            
+                <a href="appendix-d-来源台账.html">
+            
+                    
+                    附录 D 参考来源库与核实状态台账
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5" data-path="appendix-e-跃迁速查.html">
+            
+                <a href="appendix-e-跃迁速查.html">
+            
+                    
+                    附录 E 跨层跃迁前置技能速查卡
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            本书使用 HonKit 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="." >第 23 章 生产可靠性、纵深安全与成本工程</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="第-23-章-生产可靠性、纵深安全与成本工程">第 23 章 生产可靠性、纵深安全与成本工程</h1>
+<h2 id="本章要解决的问题">本章要解决的问题</h2>
+<p>上一章我们借助离线评测集与脚手架演化机制，验证了 Agent 在基准任务上的完成率与回归稳定性。但离线评测全绿并不代表系统能扛住真实生产流量——线上环境充斥着网络抖动、第三方限流、恶意文本输入与失控的费用漂移。</p>
+<p>先看一起典型的上线事故（合成示例）。某团队将售后工单 Agent 推向生产，离线评测表现良好，上线首个高峰日却连踩四坑：其一，下游退款网关瞬时拥堵触发 5 秒超时，Agent 收到报错后连续重试 3 次，实际上第 1 次请求已在服务端落库，最终给同一订单发出 3 笔重复退款和 3 封致歉邮件；其二，CRM 接口返回字段微调，另一实例在解析失败后陷入「调工具—报错—再调工具」循环，一夜耗尽整周预算；其三，监控大盘全程静默，因为告警只看接口 HTTP 5xx 比例，而 Agent 一直返回 HTTP 200（正文写着任务失败）；其四，研发想在本地复现这次循环，却发现日志里只留了最终回复，既无中间模型输入输出，也无工具返回值，排障只能盲猜。</p>
+<p>这类事故的根源在于：Agent 将概率型推理引擎与确定性外部世界直接耦合。单靠改提示词无法兜住分布式故障、越权外发与预算失控，必须用确定性工程护栏把不确定性锁进可控边界。</p>
+<p><strong>读完本章，你能做到：</strong></p>
+<ol>
+<li>为发邮件、扣款、改库等带外部副作用的 Agent 动作落地幂等键、事务补偿、异步任务队列与退避重试，并在依赖故障时执行可控降级。</li>
+<li>搭建结构化 Span 轨迹追踪与离线确定性回放调试器，并按 SLO 与错误预算配置低噪音告警，快速复现线上多步故障。</li>
+<li>工程化实现运行时密钥隔离、细粒度策略引擎、防篡改审计日志与自动/人工熔断关停（Kill Switch），并用双档模型动态路由、缓存命中率监控与租户配额核算并压低单位任务成本。</li>
+</ol>
+<hr></hr>
+<h2 id="231-外部副作用防护：幂等键、事务补偿与异步可靠性">23.1 外部副作用防护：幂等键、事务补偿与异步可靠性</h2>
+<p>在分布式系统中，客户端遭遇网络超时后，无法区分请求究竟在传输途中丢失、已在服务端执行但响应丢失，还是仍在排队 [S27]。为防止操作丢失而进行的重试，天然带来「至少一次（At-Least-Once）」投递语义，必须依赖幂等性才能避免重复生效 [S27]。</p>
+<p>在 Agent 架构里，这种风险会被<strong>双层重试</strong>成倍放大：底层有 HTTP 客户端或 SDK 的传输重试，上层还有推理循环的动作重试——工具返回超时报错后，模型根据上下文继续生成新的工具调用，而且经常改动文案细节或生成新的随机编号。把写操作当成只读查询直接放行，重复扣款和重复发信几乎不可避免。生产防护需按四层落位。</p>
+<h3 id="1-工具副作用分级与语义幂等键">1. 工具副作用分级与语义幂等键</h3>
+<p>工具注册表除了名称与 JSON Schema，还应强制声明 <code>SideEffectLevel</code>（副作用等级）：</p>
+<ul>
+<li><code>READ_ONLY</code>（只读查询）：如查订单、读文档，可安全重试并缓存。</li>
+<li><code>IDEMPOTENT_WRITE</code>（天然幂等写）：如按主键覆盖工单状态，重放结果一致。</li>
+<li><code>NON_IDEMPOTENT_WRITE</code>（非幂等写）：如新建退款单、写入账务流水，重放会生成重复实体。</li>
+<li><code>IRREVERSIBLE</code>（不可逆外部动作）：如向客户发邮件、发短信或外部清结算，发出即无法撤回。</li>
+</ul>
+<p>对后两类写操作，第一道防线是<strong>幂等键（Idempotency Key）</strong>。工程上必须遵守一条底线：<strong>严禁由模型生成幂等键</strong>。模型在下一轮重试时常会编造新 ID，直接击穿去重机制。幂等键应由确定性运行时按业务语义派生：</p>
+<pre><code class="lang-text">idempotency_key = sha256(tenant_id | task_id | business_entity_id | action_type)
+</code></pre>
+<p>这里绑定 <code>business_entity_id + action_type</code>（如 <code>order_9821 + send_refund_mail</code>），而不是对完整参数原文做哈希。若模型重试时改动几处邮件标点，按全文哈希会算出新键导致重复发送；按业务槽位定键，同一任务对同一实体的同类写动作始终命中同一条幂等记录。</p>
+<h3 id="2-三态幂等表与有界退避重试">2. 三态幂等表与有界退避重试</h3>
+<p>运行时需借助数据库唯一约束或原子条件更新（CAS），维护三态幂等表 [S27]：</p>
+<ul>
+<li><code>IN_PROGRESS</code>：动作执行中并带租约超时（Lease TTL），防止并发 Worker 同时触发同一副作用。</li>
+<li><code>SUCCEEDED</code>：动作已成功，持久化缓存裁剪后的 <code>ToolResult</code>；后续任何层级的重试命中该状态，直接返回缓存结果，不再调用下游。</li>
+<li><code>FAILED_TERMINAL</code>：遇到不可重试的确定性失败（如余额不足、参数非法），写入终态并向模型返回结构化不可重试错误，切断循环重试。</li>
+</ul>
+<p>若下游支付或 SaaS 接口原生支持 <code>Idempotency-Key</code> 请求头，运行时应透传同一键，建立跨进程崩溃的端到端幂等保护 [S27]。对瞬时错误（<code>429</code>、<code>502/503/504</code>、超时），传输层采用<strong>指数退避加全抖动（Exponential Backoff with Full Jitter）</strong>，防止下游恢复瞬间被同步重试潮打垮 [S28]；同时限定单步与全任务重试上限，向模型返回清晰字段（如 <code>{"ok": false, "retryable": false}</code>）。</p>
+<p>下面以 <code>mini_agent/reliability/idempotency.py</code> 片段为例，展示运行时接管写操作防护的核心路径：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># 模块：mini_agent/reliability/idempotency.py</span>
+<span class="hljs-keyword">import</span> hashlib, random, time
+<span class="hljs-keyword">from</span> enum <span class="hljs-keyword">import</span> Enum
+<span class="hljs-keyword">from</span> mini_agent.reliability.errors <span class="hljs-keyword">import</span> TerminalToolError, TransientToolError
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">SideEffectLevel</span>(<span class="hljs-built_in">str</span>, Enum):
+    READ_ONLY = <span class="hljs-string">"read_only"</span>
+    IDEMPOTENT_WRITE = <span class="hljs-string">"idempotent_write"</span>
+    NON_IDEMPOTENT_WRITE = <span class="hljs-string">"non_idempotent_write"</span>
+    IRREVERSIBLE = <span class="hljs-string">"irreversible"</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">IdempotentToolExecutor</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, store, max_retries: <span class="hljs-built_in">int</span> = <span class="hljs-number">3</span>, base_delay: <span class="hljs-built_in">float</span> = <span class="hljs-number">0.2</span></span>):
+        <span class="hljs-variable language_">self</span>.store = store  <span class="hljs-comment"># 提供原子 try_acquire / mark_succeeded / mark_failed</span>
+        <span class="hljs-variable language_">self</span>.max_retries = max_retries
+        <span class="hljs-variable language_">self</span>.base_delay = base_delay
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">derive_key</span>(<span class="hljs-params">self, tenant_id: <span class="hljs-built_in">str</span>, task_id: <span class="hljs-built_in">str</span>, tool_name: <span class="hljs-built_in">str</span>, entity_id: <span class="hljs-built_in">str</span></span>) -&gt; <span class="hljs-built_in">str</span>:
+        raw = <span class="hljs-string">f"<span class="hljs-subst">{tenant_id}</span>|<span class="hljs-subst">{task_id}</span>|<span class="hljs-subst">{tool_name}</span>|<span class="hljs-subst">{entity_id}</span>"</span>.encode(<span class="hljs-string">"utf-8"</span>)
+        <span class="hljs-keyword">return</span> hashlib.sha256(raw).hexdigest()
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">execute</span>(<span class="hljs-params">self, ctx, tool, args: <span class="hljs-built_in">dict</span>, entity_id: <span class="hljs-built_in">str</span></span>) -&gt; <span class="hljs-built_in">dict</span>:
+        <span class="hljs-keyword">if</span> tool.side_effect == SideEffectLevel.READ_ONLY:
+            <span class="hljs-keyword">return</span> <span class="hljs-variable language_">self</span>._call_with_backoff(tool, args, idempotency_key=<span class="hljs-literal">None</span>)
+
+        key = <span class="hljs-variable language_">self</span>.derive_key(ctx.tenant_id, ctx.task_id, tool.name, entity_id)
+        acquired, existing = <span class="hljs-variable language_">self</span>.store.try_acquire(key, ttl_seconds=<span class="hljs-number">300</span>)
+        <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> acquired:
+            <span class="hljs-keyword">if</span> existing[<span class="hljs-string">"state"</span>] == <span class="hljs-string">"SUCCEEDED"</span>:
+                <span class="hljs-keyword">return</span> existing[<span class="hljs-string">"result"</span>]
+            <span class="hljs-keyword">return</span> {<span class="hljs-string">"ok"</span>: <span class="hljs-literal">False</span>, <span class="hljs-string">"retryable"</span>: <span class="hljs-literal">False</span>, <span class="hljs-string">"error"</span>: <span class="hljs-string">f"action_<span class="hljs-subst">{existing[<span class="hljs-string">'state'</span>].lower()}</span>"</span>}
+
+        <span class="hljs-keyword">try</span>:
+            result = <span class="hljs-variable language_">self</span>._call_with_backoff(tool, args, idempotency_key=key)
+            <span class="hljs-variable language_">self</span>.store.mark_succeeded(key, result)
+            <span class="hljs-keyword">return</span> result
+        <span class="hljs-keyword">except</span> TerminalToolError <span class="hljs-keyword">as</span> exc:
+            <span class="hljs-variable language_">self</span>.store.mark_failed(key, <span class="hljs-built_in">str</span>(exc))
+            <span class="hljs-keyword">return</span> {<span class="hljs-string">"ok"</span>: <span class="hljs-literal">False</span>, <span class="hljs-string">"retryable"</span>: <span class="hljs-literal">False</span>, <span class="hljs-string">"error"</span>: <span class="hljs-built_in">str</span>(exc)}
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_call_with_backoff</span>(<span class="hljs-params">self, tool, args: <span class="hljs-built_in">dict</span>, idempotency_key: <span class="hljs-built_in">str</span> | <span class="hljs-literal">None</span></span>) -&gt; <span class="hljs-built_in">dict</span>:
+        <span class="hljs-keyword">for</span> attempt <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-variable language_">self</span>.max_retries):
+            <span class="hljs-keyword">try</span>:
+                <span class="hljs-keyword">return</span> tool.invoke(args, idempotency_key=idempotency_key)
+            <span class="hljs-keyword">except</span> TransientToolError:
+                <span class="hljs-keyword">if</span> attempt == <span class="hljs-variable language_">self</span>.max_retries - <span class="hljs-number">1</span>:
+                    <span class="hljs-keyword">raise</span> TerminalToolError(<span class="hljs-string">"transient_retries_exhausted"</span>)
+                time.sleep(random.uniform(<span class="hljs-number">0</span>, <span class="hljs-variable language_">self</span>.base_delay * (<span class="hljs-number">2</span> ** attempt)))
+</code></pre>
+<h3 id="3-异步队列、发件箱模式、补偿与降级">3. 异步队列、发件箱模式、补偿与降级</h3>
+<p>面对高延迟或可用性不稳定的外部写接口，直接挂在同步循环中极易引发超时和进程崩溃丢状态。稳妥做法是引入<strong>异步任务队列与事务发件箱（Transactional Outbox）</strong> [S27]：Agent 在本地单事务内同时写入步骤状态与待派发事件，立即向循环返回 <code>queued</code> 回执；独立 Worker 从发件箱拉取任务并携带幂等键投递外部 API，超限失败则落入死信队列（DLQ）供人工介入。</p>
+<p>跨多个异构外部系统的联动写操作（如锁库存、扣款、发确认信）通常无法依赖分布式两阶段提交 [S27]，应采用 <strong>Saga 补偿模式</strong>：为每个前置写操作预先注册确定性补偿动作，一旦后续不可恢复失败，由编排器按逆序冲正，而非指望概率型模型临场善后。对无法补偿的不可逆动作（如发外部邮件），在依赖异常或高风险策略下应<strong>优雅降级</strong>为「保存草稿 / 转人工队列」 [S28]。</p>
+<h3 id="4-架构权衡">4. 架构权衡</h3>
+<ul>
+<li><strong>同步幂等直调 vs 异步发件箱</strong>：同步模式延迟低、对话体验直观，适合秒级返回且幂等完善的接口；异步发件箱牺牲即时终态，换取跨崩溃持久性与削峰能力，适合高风险写与批处理。</li>
+<li><strong>幂等表 TTL 权衡</strong>：TTL 过短（如 5 分钟）会导致人工次日重放击穿去重；过长则存储持续膨胀。建议将 TTL 对齐最大重试与运维重放窗口（常见为 24 小时至 7 天），核心账务动作另建业务唯一索引永久防重。</li>
+</ul>
+<hr></hr>
+<h2 id="232-可观测性与确定性回放：结构化轨迹、本地复现与-slo-告警">23.2 可观测性与确定性回放：结构化轨迹、本地复现与 SLO 告警</h2>
+<p>传统微服务的调用拓扑相对固定，而 Agent 的执行路径由模型输出与工具观测动态决定。这带来一种棘手盲区：<strong>服务层 HTTP 200 占比接近满格，业务层却已陷入死循环、幻觉调参或静默降级</strong>。生产可观测性必须同时解决三件事：采集结构化轨迹、支持离线确定性复现、输出面向 SLO 的低噪音告警。</p>
+<h3 id="1-轨迹树建模与-opentelemetry-genai-语义约定">1. 轨迹树建模与 OpenTelemetry GenAI 语义约定</h3>
+<p>在分布式追踪体系中，一次 Agent 任务应建模为一棵嵌套 <code>Span</code> 树（同一 <code>Trace</code>）：</p>
+<ul>
+<li>根 Span <code>agent.task</code>：记录 <code>task_id</code>、<code>tenant_id</code>、终态（<code>completed / degraded / aborted</code>）、总步数、总耗时、累计 Token 与估算费用。</li>
+<li>步骤 Span <code>agent.step</code>：记录轮次 <code>step_index</code>、模型档位（<code>fast / strong</code>）与停止原因。</li>
+<li>叶子 Span <code>gen_ai.inference</code> 与 <code>agent.tool.call</code>：分别记录模型标识、输入/输出/缓存命中 Token 数、首字延迟（TTFT）、提示词模板哈希，以及工具名、副作用等级、幂等键、重试次数与错误类别。</li>
+</ul>
+<p>为了汇入企业现有链路追踪后端，社区正在推进 OpenTelemetry GenAI 语义约定，以统一模型推理与 Agent 工具调用的属性格式【待核实：OpenTelemetry GenAI 语义约定中面向 Agent 与工具调用的细粒度属性命名与规范成熟度仍在演进，具体字段名与版本状态以核实结果及附录 C 快照为准】。工程上建议在 <code>mini_agent/observability/tracer.py</code> 中做一层薄适配：业务代码只写内部稳定字段，Exporter 再映射为目标语义属性，避免上游规范迭代牵动全仓修改。</p>
+<h3 id="2-全量落盘与隐私、成本的权衡">2. 全量落盘与隐私、成本的权衡</h3>
+<p>保留每轮完整 Prompt 与工具返回利于排障，但会迅速推高日志成本，并把手机号、令牌等敏感数据拖入日志库。生产落地常用两项组合：</p>
+<ul>
+<li><strong>入库前脱敏管线</strong>：序列化 Span 前先经规则与字段脱敏器掩码 PII 及高熵密钥，只留摘要与哈希。</li>
+<li><strong>尾部采样（Tail-Based Sampling）</strong>：任务结束前在收集端暂存完整轨迹——凡失败、触发熔断、超时、超预算或用户负反馈的异常轨迹全量保留；常规成功流量仅保留指标与低比例抽样（经验起点 1-5%）。</li>
+</ul>
+<h3 id="3-确定性离线回放调试器（record-and-replay）">3. 确定性离线回放调试器（Record-and-Replay）</h3>
+<p>线上 Agent 故障最难排查的原因在于不可复现：重跑线上模型会受采样波动和服务端变更影响，重调外部工具则会读到变化后的数据甚至重放写副作用。</p>
+<p>解法是将异常轨迹导出为标准 JSONL 文件，由本地<strong>确定性回放引擎</strong>接管外部依赖，支持两种模式：</p>
+<ol>
+<li><strong>纯离线回放（Pure Replay）</strong>：用录制数据替代 LLM 与工具返回，零费用、零联网、毫秒级重演执行路径，用于验证解析器、策略引擎、幂等器与循环终止条件的修复。</li>
+<li><strong>第 K 步分叉回放（Fork-at-Step-K）</strong>：第 <code>0</code> 至 <code>K-1</code> 步严格离线回放，无副作用还原故障现场上下文；从第 <code>K</code> 步起切到实时模型或新 Mock，专门验证新提示词或路由策略能否跳出故障分支。</li>
+</ol>
+<p>以下 <code>mini_agent/observability/replay.py</code> 片段展示了核心重放与分叉控制：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># 模块：mini_agent/observability/replay.py</span>
+<span class="hljs-keyword">import</span> json
+<span class="hljs-keyword">from</span> pathlib <span class="hljs-keyword">import</span> Path
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ReplayMismatchError</span>(<span class="hljs-title class_ inherited__">RuntimeError</span>):
+    <span class="hljs-keyword">pass</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ReplayEngine</span>:
+    <span class="hljs-string">"""从录制 JSONL 离线重放模型与工具响应，支持在第 K 步分叉。"""</span>
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, trace_path: Path, fork_step: <span class="hljs-built_in">int</span> | <span class="hljs-literal">None</span> = <span class="hljs-literal">None</span>, live_llm=<span class="hljs-literal">None</span></span>):
+        <span class="hljs-variable language_">self</span>.events = [json.loads(line) <span class="hljs-keyword">for</span> line <span class="hljs-keyword">in</span> trace_path.read_text(<span class="hljs-string">"utf-8"</span>).splitlines() <span class="hljs-keyword">if</span> line.strip()]
+        <span class="hljs-variable language_">self</span>.cursor = <span class="hljs-number">0</span>
+        <span class="hljs-variable language_">self</span>.fork_step = fork_step
+        <span class="hljs-variable language_">self</span>.live_llm = live_llm
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">next_llm_response</span>(<span class="hljs-params">self, step_index: <span class="hljs-built_in">int</span>, prompt_hash: <span class="hljs-built_in">str</span></span>) -&gt; <span class="hljs-built_in">dict</span>:
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.fork_step <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> <span class="hljs-literal">None</span> <span class="hljs-keyword">and</span> step_index &gt;= <span class="hljs-variable language_">self</span>.fork_step:
+            <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.live_llm <span class="hljs-keyword">is</span> <span class="hljs-literal">None</span>:
+                <span class="hljs-keyword">raise</span> ReplayMismatchError(<span class="hljs-string">"fork_step reached without live_llm"</span>)
+            <span class="hljs-keyword">return</span> <span class="hljs-variable language_">self</span>.live_llm.complete(prompt_hash)
+        ev = <span class="hljs-variable language_">self</span>._consume(<span class="hljs-string">"gen_ai.inference"</span>, step_index)
+        <span class="hljs-keyword">if</span> ev.get(<span class="hljs-string">"prompt_hash"</span>) != prompt_hash:
+            <span class="hljs-keyword">raise</span> ReplayMismatchError(<span class="hljs-string">f"step <span class="hljs-subst">{step_index}</span> prompt_hash drifted"</span>)
+        <span class="hljs-keyword">return</span> ev[<span class="hljs-string">"response"</span>]
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">next_tool_result</span>(<span class="hljs-params">self, step_index: <span class="hljs-built_in">int</span>, tool_name: <span class="hljs-built_in">str</span>, args_hash: <span class="hljs-built_in">str</span></span>) -&gt; <span class="hljs-built_in">dict</span>:
+        ev = <span class="hljs-variable language_">self</span>._consume(<span class="hljs-string">"agent.tool.call"</span>, step_index)
+        <span class="hljs-keyword">if</span> ev[<span class="hljs-string">"tool_name"</span>] != tool_name <span class="hljs-keyword">or</span> ev[<span class="hljs-string">"args_hash"</span>] != args_hash:
+            <span class="hljs-keyword">raise</span> ReplayMismatchError(<span class="hljs-string">f"step <span class="hljs-subst">{step_index}</span> tool mismatch: <span class="hljs-subst">{tool_name}</span>"</span>)
+        <span class="hljs-keyword">return</span> ev[<span class="hljs-string">"result"</span>]
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_consume</span>(<span class="hljs-params">self, span_type: <span class="hljs-built_in">str</span>, step_index: <span class="hljs-built_in">int</span></span>) -&gt; <span class="hljs-built_in">dict</span>:
+        <span class="hljs-keyword">while</span> <span class="hljs-variable language_">self</span>.cursor &lt; <span class="hljs-built_in">len</span>(<span class="hljs-variable language_">self</span>.events):
+            ev = <span class="hljs-variable language_">self</span>.events[<span class="hljs-variable language_">self</span>.cursor]
+            <span class="hljs-variable language_">self</span>.cursor += <span class="hljs-number">1</span>
+            <span class="hljs-keyword">if</span> ev[<span class="hljs-string">"span_type"</span>] == span_type <span class="hljs-keyword">and</span> ev[<span class="hljs-string">"step_index"</span>] == step_index:
+                <span class="hljs-keyword">return</span> ev
+        <span class="hljs-keyword">raise</span> ReplayMismatchError(<span class="hljs-string">f"missing span <span class="hljs-subst">{span_type}</span> at step <span class="hljs-subst">{step_index}</span>"</span>)
+</code></pre>
+<h3 id="4-从噪音监控转向-slo-与错误预算告警">4. 从噪音监控转向 SLO 与错误预算告警</h3>
+<p>依据 SRE 原则，监控应紧扣<strong>四黄金信号（延迟、流量、错误、饱和度）</strong>，且高优先级告警应绑定用户可感知的<strong>症状</strong>，而非瞬时底层原因 [S28]。在 Agent 系统中，建议定义三类核心 SLI：</p>
+<ul>
+<li><strong>任务有效完成率</strong>：在步数上限与合规规则内成功交付的任务占比。</li>
+<li><strong>P95 任务完成延迟与 TTFT</strong>：反映交互与长尾步骤是否恶化。</li>
+<li><strong>饱和度与异常循环率</strong>：并发槽位占用、发件箱队列深度，以及撞到最大步数被强行截断的任务比例。</li>
+</ul>
+<p>设定月度 SLO 后即得到<strong>错误预算（Error Budget）</strong> [S28]。切忌给单次重试后自愈的 <code>429</code> 配半夜电话告警，实践中通常结合错误预算消耗速率（Burn Rate）触发呼叫：例如任务失败率持续超标、按当前速率数小时内将耗尽月度预算，或全局每分钟 Token 消耗速率突破基线多倍时才叫醒值班人员；每条告警必须附带可执行的 Runbook 与异常 <code>trace_id</code> 链接 [S28]，让值班人员迅速判定降级或熔断。</p>
+<hr></hr>
+<h2 id="233-生产级纵深安全：密钥托管、策略审计与熔断关停">23.3 生产级纵深安全：密钥托管、策略审计与熔断关停</h2>
+<p>接入工具与外部数据后，Agent 天然面临<strong>困惑代理人（Confused Deputy）</strong>威胁：一封外部客户邮件或第三方网页中藏入间接提示词注入，就能诱使拥有合法工具权限的 Agent 读取内部数据并向外发送。</p>
+<p>靠系统提示词里写一句「禁止泄露密钥或执行危险动作」，在安全工程上形同虚设。模型推理层属于不可信输入处理域，安全边界必须由模型之外的确定性代码按<strong>纵深防御（Defense in Depth）</strong>分四层落地。</p>
+<h3 id="1-运行时密钥隔离：凭据代理与短生命周期令牌">1. 运行时密钥隔离：凭据代理与短生命周期令牌</h3>
+<p>硬性底线是：<strong>明文长效密钥不得进入提示词、工具描述、模型上下文或代码执行沙箱的环境变量</strong>。一旦 Agent 拥有 Shell、代码执行或自由 HTTP 请求能力，注入环境变量的 <code>API_KEY</code> 很容易被恶意诱导脚本直接读出并外发。</p>
+<p>生产级替代方案是<strong>凭据代理（Credential Proxy / Token Broker）</strong>：</p>
+<ul>
+<li>Agent 主进程与沙箱不持有下游真实密钥，只获得一个绑定当前 <code>task_id</code>、权限收窄、数分钟即过期的能力令牌；</li>
+<li>工具访问外部服务时，向旁路或网关侧的凭据代理提交结构化请求；</li>
+<li>凭据代理校验调用身份、目标域名白名单与权限后，从密钥管理系统（KMS / Vault）动态取密并注入出站请求头；</li>
+<li>下游响应回传前，代理再次扫描并剥离报错体中可能回显的凭据片段。</li>
+</ul>
+<p><strong>架构权衡</strong>：凭据代理会增加一次内网转发延迟，并需要为重度封装的第三方 SDK 适配代理层；但对任何可执行代码或摄取外部不可信文本的 Agent，这几毫秒开销换来的是将「沙箱被攻破即全盘泄密」的爆炸半径彻底切断。</p>
+<h3 id="2-细粒度策略引擎：pdppep-分离与污点降级">2. 细粒度策略引擎：PDP/PEP 分离与污点降级</h3>
+<p>隔离密钥之外，还需防备攻击者借合法代理执行破坏性业务操作（如大额退款或越权外发）。在 <code>mini_agent/governance/policy.py</code> 等治理模块中，应将<strong>策略执行点（PEP）与策略决策点（PDP）分离</strong>：</p>
+<ul>
+<li>每次工具调用前，PEP 拦截请求并将 <code>(tenant_id, user_role, tool_name, side_effect_level, parsed_args, context_taint, task_spend)</code> 交由确定性 PDP 评估；</li>
+<li>策略坚持<strong>白名单优先</strong>：限定允许访问的域名、数据库只读视图、邮件收件域与单笔写操作金额上限；</li>
+<li><strong>污点标记（Taint Tracking）降级</strong>：一旦任务读入外部不可信文本，运行时即对上下文标记 <code>untrusted_input=True</code>；此后模型若尝试调用高风险外发或写工具，PDP 自动将决策从 <code>ALLOW</code> 降级为 <code>REQUIRE_HUMAN_APPROVAL</code>（人工审批）或 <code>DENY</code>，从数据流上截断外泄链路。</li>
+</ul>
+<h3 id="3-不可篡改审计日志">3. 不可篡改审计日志</h3>
+<p>合规核查与安全复盘要求审计记录独立于常规调试日志，且具备三项硬指标：</p>
+<ol>
+<li><strong>权限隔离与仅追加（Append-Only）</strong>：Agent 只有向审计通道写入的权限，无修改与删除权限，底层结合对象锁（WORM）或只追加存储。</li>
+<li><strong>上下文完备</strong>：记录时间戳、租户与发起人、关联 <code>trace_id</code>、工具名、参数摘要、策略决策（含规则 ID）、审批人与执行终态。</li>
+<li><strong>哈希链防篡改</strong>：每条记录将前序哈希纳入自身摘要：</li>
+</ol>
+<pre><code class="lang-text">entry_hash_n = sha256(entry_hash_{n-1} || canonical_json(event_n))
+</code></pre>
+<p>并定期把链头哈希锚定到独立只读存储，使离线巡检脚本能精准揪出任何事后删改。</p>
+<h3 id="4-异常自动熔断与人工一键关停（kill-switch）">4. 异常自动熔断与人工一键关停（Kill Switch）</h3>
+<p>规则引擎能拦截已知越权，却未必拦得住新型死循环或慢速失血。参考 SRE 阻断级联故障的做法 [S28]，运行时必须内置<strong>自动熔断器</strong>与<strong>人工 Kill Switch</strong>：</p>
+<ul>
+<li><strong>自动熔断器</strong>：监控滑动窗口内工具错误率、连续重复相同工具调用次数，以及单任务/单租户/全局费用流速。越线后由 <code>CLOSED</code> 切入 <code>OPEN</code>，立即阻断后续调用并终止循环，冷却期满进入 <code>HALF_OPEN</code> 探针放行。</li>
+<li><strong>分级人工 Kill Switch</strong>：开关状态存放在 <strong>Agent 进程之外</strong>的独立配置存储中，按影响面分三级——<strong>工具级冻结</strong>（仅停用故障写工具，只读服务继续运行）、<strong>租户/工作流级隔离</strong>，以及<strong>全局急停</strong>（拒收新任务并在步骤边界中止在途循环）。</li>
+</ul>
+<p>关键底线在于：<strong>高风险写操作对 Kill Switch 必须坚持「故障闭锁（Fail-Closed）」</strong>——若开关存储失联或读取失败，运行时默认拒绝执行写动作，不可假设开关未开启而继续放行；同时团队须在预发环境定期演练拉闸与恢复。</p>
+<p>以下 <code>mini_agent/governance/circuit_breaker.py</code> 片段展示了熔断器与分级 Kill Switch 的协同拦截逻辑：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># 模块：mini_agent/governance/circuit_breaker.py</span>
+<span class="hljs-keyword">from</span> collections <span class="hljs-keyword">import</span> deque
+<span class="hljs-keyword">import</span> time
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">GuardTrippedError</span>(<span class="hljs-title class_ inherited__">RuntimeError</span>):
+    <span class="hljs-keyword">pass</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ProductionGuard</span>:
+    <span class="hljs-string">"""结合外部分级 Kill Switch、滑动窗口错误率熔断与单任务费用上限。"""</span>
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, switch_store, max_task_cost: <span class="hljs-built_in">float</span>, error_threshold: <span class="hljs-built_in">float</span> = <span class="hljs-number">0.5</span>, window_size: <span class="hljs-built_in">int</span> = <span class="hljs-number">10</span></span>):
+        <span class="hljs-variable language_">self</span>.switch_store = switch_store
+        <span class="hljs-variable language_">self</span>.max_task_cost = max_task_cost
+        <span class="hljs-variable language_">self</span>.error_threshold = error_threshold
+        <span class="hljs-variable language_">self</span>.outcomes: deque[<span class="hljs-built_in">bool</span>] = deque(maxlen=window_size)
+        <span class="hljs-variable language_">self</span>.open_until: <span class="hljs-built_in">float</span> = <span class="hljs-number">0.0</span>
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">check_before_action</span>(<span class="hljs-params">self, tenant_id: <span class="hljs-built_in">str</span>, tool_name: <span class="hljs-built_in">str</span>, is_high_risk: <span class="hljs-built_in">bool</span>, current_cost: <span class="hljs-built_in">float</span></span>) -&gt; <span class="hljs-literal">None</span>:
+        <span class="hljs-keyword">if</span> current_cost &gt;= <span class="hljs-variable language_">self</span>.max_task_cost:
+            <span class="hljs-keyword">raise</span> GuardTrippedError(<span class="hljs-string">"task_cost_ceiling_reached"</span>)
+
+        <span class="hljs-keyword">try</span>:
+            flags = <span class="hljs-variable language_">self</span>.switch_store.read_flags()
+        <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> exc:
+            <span class="hljs-keyword">if</span> is_high_risk:  <span class="hljs-comment"># 高风险写操作遵循 Fail-Closed</span>
+                <span class="hljs-keyword">raise</span> GuardTrippedError(<span class="hljs-string">"kill_switch_unreachable_fail_closed"</span>) <span class="hljs-keyword">from</span> exc
+            flags = {}
+
+        <span class="hljs-keyword">if</span> flags.get(<span class="hljs-string">"global_halt"</span>) <span class="hljs-keyword">or</span> tenant_id <span class="hljs-keyword">in</span> flags.get(<span class="hljs-string">"blocked_tenants"</span>, <span class="hljs-built_in">set</span>()):
+            <span class="hljs-keyword">raise</span> GuardTrippedError(<span class="hljs-string">"manual_kill_switch_active"</span>)
+        <span class="hljs-keyword">if</span> tool_name <span class="hljs-keyword">in</span> flags.get(<span class="hljs-string">"disabled_tools"</span>, <span class="hljs-built_in">set</span>()):
+            <span class="hljs-keyword">raise</span> GuardTrippedError(<span class="hljs-string">f"tool_disabled:<span class="hljs-subst">{tool_name}</span>"</span>)
+
+        <span class="hljs-keyword">if</span> time.monotonic() &lt; <span class="hljs-variable language_">self</span>.open_until:
+            <span class="hljs-keyword">raise</span> GuardTrippedError(<span class="hljs-string">"circuit_breaker_open"</span>)
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">record_outcome</span>(<span class="hljs-params">self, ok: <span class="hljs-built_in">bool</span>, cooldown_seconds: <span class="hljs-built_in">float</span> = <span class="hljs-number">30.0</span></span>) -&gt; <span class="hljs-literal">None</span>:
+        <span class="hljs-variable language_">self</span>.outcomes.append(ok)
+        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(<span class="hljs-variable language_">self</span>.outcomes) == <span class="hljs-variable language_">self</span>.outcomes.maxlen:
+            err_rate = <span class="hljs-built_in">sum</span>(<span class="hljs-number">1</span> <span class="hljs-keyword">for</span> item <span class="hljs-keyword">in</span> <span class="hljs-variable language_">self</span>.outcomes <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> item) / <span class="hljs-built_in">len</span>(<span class="hljs-variable language_">self</span>.outcomes)
+            <span class="hljs-keyword">if</span> err_rate &gt;= <span class="hljs-variable language_">self</span>.error_threshold:
+                <span class="hljs-variable language_">self</span>.open_until = time.monotonic() + cooldown_seconds
+</code></pre>
+<hr></hr>
+<h2 id="234-单位任务经济学：模型动态路由、缓存命中与租户配额">23.4 单位任务经济学：模型动态路由、缓存命中与租户配额</h2>
+<p>做 Agent 成本工程最常见的误区，是只盯着「每百万 Token 单价」压成本。Agent 是多轮推理加工具交互的状态机，决定真实投入产出比的财务指标不是单次调用单价，而是<strong>单位成功任务成本（Unit Economics / Cost per Completed Task）</strong>：</p>
+<pre><code class="lang-text">单位成功任务成本 = 单次尝试平均开销 × (1 + 失败重试与人工兜底放大系数) / 任务有效完成率
+</code></pre>
+<p>这个公式点出了一个反直觉的事实：如果把所有步骤生硬切到廉价弱模型，单次 Token 费降了 70%，但任务有效完成率从 90% 掉到 45%、平均纠错步数翻倍，最终的<strong>单位成功任务成本反而会成倍上涨</strong>。成本优化必须结合第 22 章的评测成功率与本章延迟 SLO 联合衡量，核心围绕三个工程杠杆展开。</p>
+<h3 id="1-多模型动态路由与失败升级（cascade-routing）">1. 多模型动态路由与失败升级（Cascade Routing）</h3>
+<p>拆解典型 Agent 轨迹会发现，并非每一步都需要旗舰强模型：</p>
+<ul>
+<li><strong>轻量步骤（走 <code>fast</code> 档）</strong>：意图初筛、从工具冗长输出中抽取 JSON 字段、摘要压缩、简单格式整理。</li>
+<li><strong>关键步骤（走 <code>strong</code> 档）</strong>：多约束任务规划、异常反馈后的根因排查、复杂代码编辑与最终结论综合。</li>
+</ul>
+<p>轻量模型与旗舰模型在单位 Token 开销和延迟上往往相差数倍乃至一个数量级（具体报价与档位规则随厂商调整较快，以附录 C 快照为准）。推荐采用<strong>步骤分级 + 失败自动升级（Escalation）</strong>的双档路由器：常规提取与整理走 <code>fast</code> 档；一旦触发 Schema 解析失败或工具调用连续受挫，路由器确定性升级到 <code>strong</code> 档接管当前步。</p>
+<p><strong>架构权衡</strong>：基于步骤角色与错误信号的确定性路由零额外延迟、逻辑可解释、易于回归验证；用独立小分类器做「学习型路由」在超大规模异构流量下理论上限更高，但需要持续标注轨迹样本且存在误判漂移风险。大多数团队应先用确定性双档路由拿到主力收益，再视数据规模评估是否引入学习型路由。</p>
+<p>以下 <code>mini_agent/routing/model_router.py</code> 片段展示了双档路由与升级判断：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># 模块：mini_agent/routing/model_router.py</span>
+<span class="hljs-keyword">from</span> dataclasses <span class="hljs-keyword">import</span> dataclass
+
+<span class="hljs-meta">@dataclass(<span class="hljs-params">frozen=<span class="hljs-literal">True</span></span>)</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">RouteDecision</span>:
+    tier: <span class="hljs-built_in">str</span>       <span class="hljs-comment"># "fast" | "strong"</span>
+    reason: <span class="hljs-built_in">str</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">TieredModelRouter</span>:
+    LIGHT_STEPS = {<span class="hljs-string">"extract"</span>, <span class="hljs-string">"summarize"</span>, <span class="hljs-string">"classify"</span>, <span class="hljs-string">"format"</span>}
+    HEAVY_STEPS = {<span class="hljs-string">"plan"</span>, <span class="hljs-string">"recover"</span>, <span class="hljs-string">"code_edit"</span>, <span class="hljs-string">"final_review"</span>}
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">select_tier</span>(<span class="hljs-params">self, step_role: <span class="hljs-built_in">str</span>, consecutive_failures: <span class="hljs-built_in">int</span>, remaining_budget: <span class="hljs-built_in">float</span>, strong_min_cost: <span class="hljs-built_in">float</span></span>) -&gt; RouteDecision:
+        <span class="hljs-keyword">if</span> remaining_budget &lt; strong_min_cost:
+            <span class="hljs-keyword">return</span> RouteDecision(tier=<span class="hljs-string">"fast"</span>, reason=<span class="hljs-string">"budget_downgrade"</span>)
+        <span class="hljs-keyword">if</span> consecutive_failures &gt;= <span class="hljs-number">1</span>:
+            <span class="hljs-keyword">return</span> RouteDecision(tier=<span class="hljs-string">"strong"</span>, reason=<span class="hljs-string">"failure_escalation"</span>)
+        <span class="hljs-keyword">if</span> step_role <span class="hljs-keyword">in</span> <span class="hljs-variable language_">self</span>.HEAVY_STEPS:
+            <span class="hljs-keyword">return</span> RouteDecision(tier=<span class="hljs-string">"strong"</span>, reason=<span class="hljs-string">"heavy_step_role"</span>)
+        <span class="hljs-keyword">if</span> step_role <span class="hljs-keyword">in</span> <span class="hljs-variable language_">self</span>.LIGHT_STEPS:
+            <span class="hljs-keyword">return</span> RouteDecision(tier=<span class="hljs-string">"fast"</span>, reason=<span class="hljs-string">"light_step_role"</span>)
+        <span class="hljs-keyword">return</span> RouteDecision(tier=<span class="hljs-string">"strong"</span>, reason=<span class="hljs-string">"safe_default"</span>)
+</code></pre>
+<h3 id="2-缓存命中率监控与「破坏前缀缓存」陷阱">2. 缓存命中率监控与「破坏前缀缓存」陷阱</h3>
+<p>多轮循环中，系统指令、工具定义与前序历史每轮都要重复送入模型，输入 Token 往往占绝对大头。缓存治理分两层：</p>
+<ul>
+<li><strong>提示词前缀缓存（Prefix Caching）</strong>：主流模型接口对稳定前缀提供可观的输入折扣与首字加速（具体折扣率、最小缓存长度与过期时间以附录 C 快照为准）。这里藏着一个极易踩中的反直觉陷阱——<strong>在前缀头部放入动态变量</strong>。若系统提示词开头塞入秒级时间戳 <code>current_time</code>、随机 <code>request_id</code>，或每轮无序重排工具 Schema，前缀缓存会在每一轮全部失效；同样，每轮暴力改写裁剪早期历史消息虽缩短了字符数，却迫使全部输入按全价重算，账单不降反升。正确做法是<strong>固定指令、排序后的工具定义与静态文档置顶锁定，动态时间与新状态一律追加末尾</strong>，并把 <code>cache_read_tokens / total_input_tokens</code> 纳入核心观测指标。</li>
+<li><strong>工具结果缓存</strong>：对 <code>READ_ONLY</code> 工具按 <code>(tenant_id, tool_name, canonical_args)</code> 做任务内或短 TTL 缓存，避免模型在后续轮次反复拉取同一份静态数据。</li>
+</ul>
+<h3 id="3-单用户与单租户配额限流">3. 单用户与单租户配额限流</h3>
+<p>多租户平台必须防住「吵闹邻居」和失控循环挤占全局额度。配额防线应覆盖三个维度，并在任务入口与每步执行前双点校验：</p>
+<ol>
+<li><strong>并发上限</strong>：限制单租户在途任务数，守住工作池与下游连接饱和度 [S28]。</li>
+<li><strong>速率限制</strong>：以令牌桶控制每分钟请求数与 Token 吞吐，平滑流量尖峰。</li>
+<li><strong>费用硬顶</strong>：叠加单任务步数/费用上限与租户日/月总预算。建议采用分级动作：耗用达 80% 时发预警并可选降级非关键步至 <code>fast</code> 档；达到 100% 额度时明确返回 <code>QUOTA_EXCEEDED</code>，绝不静默卡死或无上限透支。</li>
+</ol>
+<hr></hr>
+<h2 id="235-何时不用-agent：可靠性、安全与成本的三条硬红线">23.5 何时不用 Agent：可靠性、安全与成本的三条硬红线</h2>
+<p>护栏越厚，系统的维护税就越高。与其堆砌数十层防护去约束一个概率型循环，不如在触及以下三条红线时，果断把确定性流程交还给传统工程：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">评估维度</th>
+<th style="text-align:left">触发红线的典型场景</th>
+<th style="text-align:left">不宜用自主 Agent 的原因</th>
+<th style="text-align:left">推荐替代方案</th>
+<th style="text-align:left">允许局部接入的边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>可靠性红线</strong></td>
+<td style="text-align:left">核心账务清结算、扣款对账、分支可穷举的严格审批流</td>
+<td style="text-align:left">概率型推理无法提供强一致保证，多轮循环放大故障与补偿成本</td>
+<td style="text-align:left">数据库 ACID 事务 [S27] + 确定性工作流 / 状态机</td>
+<td style="text-align:left">仅在边缘节点做单次结构化抽取，输出须过规则校验或人工复核</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>安全与合规红线</strong></td>
+<td style="text-align:left">接触高敏明文凭据、跨租户底层变更、法规要求决策路径严格确定可证明</td>
+<td style="text-align:left">间接提示词注入风险难在语义层归零，合规举证代价高昂</td>
+<td style="text-align:left">RBAC 编排脚本、IaC 流水线 + 双人复核</td>
+<td style="text-align:left">仅限只读态势摘要或草案起草，严禁授予直接写权限</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>成本与吞吐红线</strong></td>
+<td style="text-align:left">高并发、低客单价、规则稳定的批量作业（如百万级日志清洗、固定告警分类）</td>
+<td style="text-align:left">多步循环的 Token 放大与长尾延迟击穿单位任务经济账</td>
+<td style="text-align:left">正则、确定性代码、规则引擎或单次轻量分类模型</td>
+<td style="text-align:left">仅将规则兜不住的长尾疑难工单（如低于 5%）分流给 Agent</td>
+</tr>
+</tbody>
+</table>
+<p>一条实用的判断准绳是：<strong>如果把需求画成一张不超过 10 个节点的确定性流程图，所有条件分支都能用代码写明，就不要上自主 Agent。</strong> 在这类场景下，确定性代码在可靠性、安全性、延迟与成本四个维度上全面占优。</p>
+<hr></hr>
+<h2 id="动手练习：为-mini-agent-补齐生产护栏（预计-50-60-分钟）">动手练习：为 mini-agent 补齐生产护栏（预计 50-60 分钟）</h2>
+<blockquote>
+<p><strong>实验配置</strong>：核心实验 50-60 分钟｜延伸选做 1.5 小时｜起始分支 <code>ch23-start</code>｜全离线 Mock 零费用（无需真实 API Key，无需联网）</p>
+</blockquote>
+<p>本练习基于 <code>mini-agent</code> 仓库的 <code>ch23-start</code> 分支（已包含第 22 章核心循环、工具注册表与离线 Mock 套件）。你需要补齐四个生产护栏模块，并跑通故障注入验收测试。</p>
+<h3 id="核心实验步骤">核心实验步骤</h3>
+<ol>
+<li><p><strong>结构化轨迹追踪与本地离线回放（约 15 分钟）</strong></p>
+<ul>
+<li>在 <code>mini_agent/observability/tracer.py</code> 中实现 <code>TrajectoryTracer</code>，输出含 <code>agent.task</code>、<code>gen_ai.inference</code> 与 <code>agent.tool.call</code> 三类 Span 的 JSONL 轨迹，并加入正则脱敏钩子掩码模拟密钥 <code>sk-mock-secret</code>。</li>
+<li>在 <code>mini_agent/observability/replay.py</code> 中补全 <code>ReplayEngine</code>，离线读取故障轨迹 JSONL，在断网状态下精准复现步骤顺序与报错节点。</li>
+</ul>
+</li>
+<li><p><strong>写操作幂等保护与退避重试（约 15 分钟）</strong></p>
+<ul>
+<li>在 <code>mini_agent/reliability/idempotency.py</code> 中实现 <code>IdempotentToolExecutor</code> 与内存三态存储 <code>InMemoryIdempotencyStore</code>。</li>
+<li>将 Mock 工具 <code>issue_refund</code> 与 <code>send_email</code> 分别标为 <code>NON_IDEMPOTENT_WRITE</code> 与 <code>IRREVERSIBLE</code>，按 <code>(tenant_id, task_id, tool_name, entity_id)</code> 派生幂等键；遇到注入超时时做带抖动指数退避（最多 3 次），命中 <code>SUCCEEDED</code> 记录直接返回缓存结果。</li>
+</ul>
+</li>
+<li><p><strong>自动熔断器与分级 Kill Switch（约 15 分钟）</strong></p>
+<ul>
+<li>在 <code>mini_agent/governance/circuit_breaker.py</code> 中实现 <code>ProductionGuard</code>：集成滑动窗口错误率熔断（窗口 10 次、错误率达 50% 开闸）、单任务费用硬顶，以及读取本地 JSON 开关文件的分级 <code>KillSwitch</code>（支持 <code>global_halt</code>、<code>blocked_tenants</code>、<code>disabled_tools</code>）。</li>
+<li>为高风险写工具实现 Fail-Closed：开关文件损坏或不可读时立刻拦截写调用，并写入一条含哈希链字段的审计记录。</li>
+</ul>
+</li>
+<li><p><strong>双档模型动态路由器（约 10 分钟）</strong></p>
+<ul>
+<li>在 <code>mini_agent/routing/model_router.py</code> 中实现 <code>TieredModelRouter</code>，对接仓库内置的 <code>MockFastLLM</code>（模拟单步 1 单位费用）与 <code>MockStrongLLM</code>（模拟单步 8 单位费用）：<code>extract / summarize</code> 走 <code>fast</code>，<code>plan / recover</code> 走 <code>strong</code>，当 <code>fast</code> 档触发模拟 Schema 解析失败时自动升级到 <code>strong</code> 档重试当前步。</li>
+</ul>
+</li>
+</ol>
+<h3 id="验收标准（跑什么测试算过）">验收标准（跑什么测试算过）</h3>
+<p>在仓库根目录执行离线故障注入测试套件：</p>
+<pre><code class="lang-bash">pytest tests/ch23/test_production_guards.py -v
+</code></pre>
+<p>当以下 <strong>5 个测试全部 <code>PASSED</code></strong>、全程零网络调用且总耗时不超过 10 秒，即算通过核心实验：</p>
+<ul>
+<li><code>test_idempotent_write_under_timeout_injection</code>：Mock 退款工具第 1 次服务端落库后人为丢弃响应触发超时，Agent 重试 3 次，断言下游模拟账本退款笔数严格等于 <code>1</code> 且 Agent 收到缓存成功结果。</li>
+<li><code>test_offline_deterministic_replay</code>：加载预置故障 JSONL 离线回放，断言断网下 1 秒内复现第 4 步解析异常，真实模型与工具调用计数均为 <code>0</code>，且轨迹中无明文密钥。</li>
+<li><code>test_circuit_breaker_trips_on_error_spike_and_cost_cap</code>：注入 60% 工具错误率与费用超限循环，断言熔断器切入 <code>OPEN</code> 且在超预算前终止任务。</li>
+<li><code>test_kill_switch_blocks_high_risk_tool_and_fails_closed</code>：验证工具级冻结与开关存储损坏两种故障，断言高风险写被拦截并写入哈希链审计，仅冻结写工具时只读查询仍可正常降级执行。</li>
+<li><code>test_tiered_router_escalates_and_reduces_unit_cost</code>：在 20 条 Mock 混合任务上对比双档路由与全 <code>strong</code> 基线，断言通过率持平、注入解析错时准确升级且模拟总费用下降超过 40%。</li>
+</ul>
+<h3 id="延伸选做（预计-15-小时）">延伸选做（预计 1.5 小时）</h3>
+<ol>
+<li><strong>SQLite 持久化与审计链校验</strong>：将内存幂等表与审计日志迁至本地 SQLite（加 <code>UNIQUE</code> 约束），编写校验脚本故意篡改某条审计记录的金额摘要，验证脚本能精准定位篡改行号。</li>
+<li><strong>本地凭据代理原型</strong>：起一个仅监听回环地址的轻量 HTTP 代理，把 Mock 令牌移出工具环境变量；构造模拟提示词注入尝试读取环境变量，验证凭据零暴露且正常请求经代理鉴权通过。</li>
+<li><strong>成本拐点敏感度实验</strong>：扫描不同小模型失败率（5%-40%）与前缀缓存命中率（0%-80%）组合，绘制二维矩阵，定位改用弱模型反而拉高单位成功任务成本的拐点。</li>
+</ol>
+<hr></hr>
+<h2 id="常见误区与翻车急救">常见误区与翻车急救</h2>
+<h3 id="误区-1：把幂等键生成交给模型，超时重试导致重复写操作">误区 1：把幂等键生成交给模型，超时重试导致重复写操作</h3>
+<ul>
+<li><strong>症状</strong>：下游偶发超时后，账单或客户邮箱频繁出现重复扣款与重复发信，但工具入参里明明定义了 <code>idempotency_key</code>。</li>
+<li><strong>根因</strong>：由模型填写幂等键时，重试轮次会生成新随机串；或者按完整参数原文哈希，模型微调文案标点就绕过了去重。</li>
+<li><strong>急救</strong>：立即用工具级 Kill Switch 冻结受影响写工具，从审计日志按 <code>(tenant_id, entity_id)</code> 导出重复清单并启动人工对账或补偿冲正。</li>
+<li><strong>预防</strong>：从工具 Schema 移除幂等键入参，改由运行时按 <code>tenant_id + task_id + business_entity_id + action_type</code> 确定性派生，并加数据库唯一索引兜底 [S27]。</li>
+</ul>
+<h3 id="误区-2：监控只盯接口-http-5xx，静默死循环烧穿预算却零告警">误区 2：监控只盯接口 HTTP 5xx，静默死循环烧穿预算却零告警</h3>
+<ul>
+<li><strong>症状</strong>：监控面板一路正常，直到供应商账单预警弹出，才发现某工作流在后台空转了数万轮。</li>
+<li><strong>根因</strong>：沿用传统 Web 服务告警模板，只监控网关状态码，未采集任务有效完成率、步数分布与单位时间 Token 消耗速率 [S28]。</li>
+<li><strong>急救</strong>：先触发租户配额限流或全局 Kill Switch 止血，再按 <code>total_cost</code> 倒序筛查最近 1 小时轨迹，锁定失控 <code>task_id</code> 与故障工具。</li>
+<li><strong>预防</strong>：上线前强制配齐单任务步数/费用硬顶、消费速率熔断，以及绑定任务 SLO 与错误预算的告警规则 [S28]。</li>
+</ul>
+<h3 id="误区-3：靠提示词保护密钥，间接提示词注入直接拖出凭据">误区 3：靠提示词保护密钥，间接提示词注入直接拖出凭据</h3>
+<ul>
+<li><strong>症状</strong>：安全演练或线上审计发现，Agent 总结一封外部邮件后，把环境变量里的密钥或内部记录发给了陌生地址。</li>
+<li><strong>根因</strong>：将安全边界设在不可信推理层，同时把长效密钥明文暴露在工具沙箱环境里，缺乏外发白名单与污点约束。</li>
+<li><strong>急救</strong>：立刻轮换全部暴露密钥，依据审计日志按 <code>trace_id</code> 排查所有出站记录评估泄露面，临时将高风险外发工具切入人工审批模式。</li>
+<li><strong>预防</strong>：落地运行时凭据代理与短生命周期能力令牌，确保密钥永不进入提示词和沙箱；接触外部不可信输入时自动打污点标记，由确定性策略引擎拦截越权外发。</li>
+</ul>
+<h3 id="误区-4：为省-token-每轮重写裁剪历史，反把前缀缓存打穿推高账单">误区 4：为省 Token 每轮重写裁剪历史，反把前缀缓存打穿推高账单</h3>
+<ul>
+<li><strong>症状</strong>：上线「动态上下文压缩」与头部时间戳注入后，单轮平均 Token 降了 15%，月底账单反而更高且首字变慢。</li>
+<li><strong>根因</strong>：提示词前缀头部混入秒级变动字段或每轮改写早期历史，导致服务端前缀缓存命中率骤降，全部输入被迫按全价重复计费。</li>
+<li><strong>急救</strong>：核查轨迹里的 <code>cache_read_tokens / total_input_tokens</code> 曲线，回滚破坏头部稳定性的模板改动，把动态变量移至消息末尾。</li>
+<li><strong>预防</strong>：将前缀缓存命中率与单位成功任务成本并列放入评测与监控面板，任何上下文压缩策略上线前都用真实多轮轨迹做离线成本回放验证。</li>
+</ul>
+<hr></hr>
+<h2 id="本章小结">本章小结</h2>
+<p>将 Agent 推向生产，核心是为概率型推理装上确定性的工程底盘。带走四条判断：</p>
+<ol>
+<li><strong>副作用治理靠运行时，不靠提示词</strong>：写工具必须分级管控，用语义幂等键、三态去重表、有界退避重试与异步发件箱/Saga 补偿守住外部一致性 [S27]。</li>
+<li><strong>可观测性的终点是可复现与可行动</strong>：先建成结构化轨迹与离线确定性回放能力，再把告警锚定在任务 SLO 与错误预算上，清掉噪音告警 [S28]。</li>
+<li><strong>安全坚持纵深设防与故障闭锁</strong>：密钥留在凭据代理、权限交给确定性策略引擎、操作写入防篡改审计链，自动熔断与人工 Kill Switch 在异常时对高风险写操作坚持 Fail-Closed。</li>
+<li><strong>成本核算盯紧单位成功任务成本</strong>：用双档动态路由、稳定前缀缓存与多维租户配额压降真实成本；遇到规则明确、容错极低的场景，果断用传统确定性代码替代 Agent。</li>
+</ol>
+<p>至此，<code>mini-agent</code> 已经历从最小循环、离线评测脚手架到生产级可靠性、纵深安全与成本治理的完整打磨。下一章，我们将抬头审视多智能体协作与自演化等前沿架构的真实边界，并完成全书最终的生产级交付验收。</p>
+<hr></hr>
+<h2 id="本章来源">本章来源</h2>
+<ul>
+<li>[S27] Designing Data-Intensive Applications — Martin Kleppmann（O'Reilly Media，2017）</li>
+<li>[S28] Site Reliability Engineering: How Google Runs Production Systems — Beyer、Jones、Petoff、Murphy 编（Google；O'Reilly，2016）</li>
+</ul>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="22-评测基础设施与脚手架演化.html" class="navigation navigation-prev " aria-label="Previous page: 第 22 章 评测基础设施与脚手架演化">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="24-前沿架构自演化与生产级交付.html" class="navigation navigation-next " aria-label="Next page: 第 24 章 前沿架构、自演化与生产级交付">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"第 23 章 生产可靠性、纵深安全与成本工程","level":"1.5.7","depth":2,"next":{"title":"第 24 章 前沿架构、自演化与生产级交付","level":"1.5.8","depth":2,"path":"24-前沿架构自演化与生产级交付.md","ref":"24-前沿架构自演化与生产级交付.md","articles":[]},"previous":{"title":"第 22 章 评测基础设施与脚手架演化","level":"1.5.6","depth":2,"path":"22-评测基础设施与脚手架演化.md","ref":"22-评测基础设施与脚手架演化.md","articles":[]},"dir":"ltr"},"config":{"plugins":[],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"驾驭 Agent：从用起来、用得稳到造出来","language":"zh-hans","gitbook":"*"},"file":{"path":"23-生产可靠性纵深安全与成本工程.md","mtime":"2026-12-27T07:03:12.000Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-27T07:03:24.590Z"},"basePath":".","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
+    <script src="gitbook/gitbook.js"></script>
+    <script src="gitbook/theme.js"></script>
+    
+        
+        <script src="gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+

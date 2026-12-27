@@ -1,0 +1,1281 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <title>第 17 章 从零实现最小 Agent 运行时 · 驾驭 Agent：从用起来、用得稳到造出来</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="HonKit 6.2.2">
+        
+        
+        
+    
+    <link rel="stylesheet" href="gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="18-工具协议执行沙箱与GUI浏览器环境.html" />
+    
+    
+    <link rel="prev" href="part3-intro.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book honkit-cloak">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="./">
+            
+                <a href="./">
+            
+                    
+                    Introduction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2" data-path="00-前言.html">
+            
+                <a href="00-前言.html">
+            
+                    
+                    前言
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3" data-path="part1-intro.html">
+            
+                <a href="part1-intro.html">
+            
+                    
+                    第一部分 基础：用起来
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.1" data-path="01-选对帮手5分钟做成第一件事.html">
+            
+                <a href="01-选对帮手5分钟做成第一件事.html">
+            
+                    
+                    第 1 章 选对帮手，5 分钟做成第一件事
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2" data-path="02-把话说到它能干活跑偏了怎么救.html">
+            
+                <a href="02-把话说到它能干活跑偏了怎么救.html">
+            
+                    
+                    第 2 章 把话说到它能干活，跑偏了怎么救
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3" data-path="03-喂材料文档照片表格与语音.html">
+            
+                <a href="03-喂材料文档照片表格与语音.html">
+            
+                    
+                    第 3 章 喂材料：文档、照片、表格与语音
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.4" data-path="04-让它查证并把结果改到体面交付.html">
+            
+                <a href="04-让它查证并把结果改到体面交付.html">
+            
+                    
+                    第 4 章 让它查证，并把结果改到体面交付
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.5" data-path="05-日常实战工作生活与学习全流程.html">
+            
+                <a href="05-日常实战工作生活与学习全流程.html">
+            
+                    
+                    第 5 章 日常实战：工作、生活与学习全流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.6" data-path="06-教它你的习惯偏好模板与共享.html">
+            
+                <a href="06-教它你的习惯偏好模板与共享.html">
+            
+                    
+                    第 6 章 教它你的习惯：偏好、模板与共享
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.7" data-path="07-让它替你盯着办与安全底线.html">
+            
+                <a href="07-让它替你盯着办与安全底线.html">
+            
+                    
+                    第 7 章 让它替你盯着办与安全底线
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.8" data-path="part1-outro.html">
+            
+                <a href="part1-outro.html">
+            
+                    
+                    基础篇毕业验收清单与跨层跃迁评估
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4" data-path="part2-intro.html">
+            
+                <a href="part2-intro.html">
+            
+                    
+                    第二部分 进阶：用得稳
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.1" data-path="08-Agent工作机制与排错全图.html">
+            
+                <a href="08-Agent工作机制与排错全图.html">
+            
+                    
+                    第 8 章 Agent 工作机制与排错全图
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2" data-path="09-模型选型成本控制与使用边界.html">
+            
+                <a href="09-模型选型成本控制与使用边界.html">
+            
+                    
+                    第 9 章 模型选型、成本控制与使用边界
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3" data-path="10-上下文工程实战.html">
+            
+                <a href="10-上下文工程实战.html">
+            
+                    
+                    第 10 章 上下文工程实战
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4" data-path="11-工具接入CLI现有工具链与MCP.html">
+            
+                <a href="11-工具接入CLI现有工具链与MCP.html">
+            
+                    
+                    第 11 章 工具接入：CLI、现有工具链与 MCP
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5" data-path="12-Skill工程与团队资产共享.html">
+            
+                <a href="12-Skill工程与团队资产共享.html">
+            
+                    
+                    第 12 章 Skill 工程与团队资产共享
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.6" data-path="13-记忆设计与知识治理.html">
+            
+                <a href="13-记忆设计与知识治理.html">
+            
+                    
+                    第 13 章 记忆设计与知识治理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.7" data-path="14-委派与多Agent协作.html">
+            
+                <a href="14-委派与多Agent协作.html">
+            
+                    
+                    第 14 章 委派与多 Agent 协作
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.8" data-path="15-安全数据合规与轻量评测.html">
+            
+                <a href="15-安全数据合规与轻量评测.html">
+            
+                    
+                    第 15 章 安全、数据合规与轻量评测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.9" data-path="16-毕业作品分阶段组装个人Agent系统.html">
+            
+                <a href="16-毕业作品分阶段组装个人Agent系统.html">
+            
+                    
+                    第 16 章 毕业作品：分阶段组装你的个人（或小团队）Agent 系统
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.10" data-path="part2-outro.html">
+            
+                <a href="part2-outro.html">
+            
+                    
+                    进阶篇毕业验收清单与高阶篇准入评估
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5" data-path="part3-intro.html">
+            
+                <a href="part3-intro.html">
+            
+                    
+                    第三部分 高阶：造出来
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter active" data-level="1.5.1" data-path="17-从零实现最小Agent运行时.html">
+            
+                <a href="17-从零实现最小Agent运行时.html">
+            
+                    
+                    第 17 章 从零实现最小 Agent 运行时
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2" data-path="18-工具协议执行沙箱与GUI浏览器环境.html">
+            
+                <a href="18-工具协议执行沙箱与GUI浏览器环境.html">
+            
+                    
+                    第 18 章 工具协议、执行沙箱与 GUI/浏览器环境
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.3" data-path="19-上下文引擎Skill运行时与持久化状态.html">
+            
+                <a href="19-上下文引擎Skill运行时与持久化状态.html">
+            
+                    
+                    第 19 章 上下文引擎、Skill 运行时与持久化状态
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.4" data-path="20-长期记忆系统实现与检索评测.html">
+            
+                <a href="20-长期记忆系统实现与检索评测.html">
+            
+                    
+                    第 20 章 长期记忆系统实现与检索评测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.5" data-path="21-多Agent编排与跨系统协议.html">
+            
+                <a href="21-多Agent编排与跨系统协议.html">
+            
+                    
+                    第 21 章 多 Agent 编排与跨系统协议
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.6" data-path="22-评测基础设施与脚手架演化.html">
+            
+                <a href="22-评测基础设施与脚手架演化.html">
+            
+                    
+                    第 22 章 评测基础设施与脚手架演化
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.7" data-path="23-生产可靠性纵深安全与成本工程.html">
+            
+                <a href="23-生产可靠性纵深安全与成本工程.html">
+            
+                    
+                    第 23 章 生产可靠性、纵深安全与成本工程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.8" data-path="24-前沿架构自演化与生产级交付.html">
+            
+                <a href="24-前沿架构自演化与生产级交付.html">
+            
+                    
+                    第 24 章 前沿架构、自演化与生产级交付
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.9" data-path="part3-outro.html">
+            
+                <a href="part3-outro.html">
+            
+                    
+                    高阶篇毕业验收清单（生产就绪检查表）
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6" >
+            
+                <span>
+            
+                    
+                    附录
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.1" data-path="appendix-a-术语表.html">
+            
+                <a href="appendix-a-术语表.html">
+            
+                    
+                    附录 A 术语表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2" data-path="appendix-b-模板集.html">
+            
+                <a href="appendix-b-模板集.html">
+            
+                    
+                    附录 B 模板集：可直接复制的卡片与检查清单
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3" data-path="appendix-c-快照地图.html">
+            
+                <a href="appendix-c-快照地图.html">
+            
+                    
+                    附录 C 工具、模型与框架快照地图（冷热分离区）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4" data-path="appendix-d-来源台账.html">
+            
+                <a href="appendix-d-来源台账.html">
+            
+                    
+                    附录 D 参考来源库与核实状态台账
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5" data-path="appendix-e-跃迁速查.html">
+            
+                <a href="appendix-e-跃迁速查.html">
+            
+                    
+                    附录 E 跨层跃迁前置技能速查卡
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            本书使用 HonKit 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="." >第 17 章 从零实现最小 Agent 运行时</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="第-17-章-从零实现最小-agent-运行时">第 17 章 从零实现最小 Agent 运行时</h1>
+<h2 id="本章要解决的问题">本章要解决的问题</h2>
+<p>在第 16 章中，你已经分阶段组装起一套能跑通真实任务的个人或小团队 Agent 系统。但当你把 Agent 推进生产链路或核心研发工具时，靠黑盒框架堆叠出来的系统往往很快会撞上透明度与可控性的天花板。</p>
+<p>看一个典型的生产翻车现场（合成示例）：某研发团队用一款主流 Agent 框架上线了代码排查助手，演示阶段运转顺畅，上线两周却接连出现 3 类故障。其一，开发者在流式输出进行到一半时点击「停止」，该会话后续发出的每一条新消息都被模型 API 报 <code>400 Bad Request</code> 拒绝，整条对话作废；其二，夜间日志巡检遇到工具权限报错，模型反复用相同参数重试，框架默认的宽松步数让它空转几十轮，白白烧光配额；其三，团队想查清到底发了什么提示词和上下文才导致模型跑偏，顺着报错堆栈翻了十多层封装类与回调中间件，依然没看到那份真正发往网络的 JSON 报文。</p>
+<p>根源高度一致：<strong>不掌控运行时，运行时就会在最脆弱的边界失控</strong>。从本章起，我们进入高阶篇，亲手搭建贯穿第 17-24 章的共享代码底座 <code>mini-agent</code>——不依赖高层 Agent 框架，仅用标准异步原语与清晰的工程契约，实现一个状态透明、可中断、可恢复的最小 Agent 运行时。</p>
+<p><strong>读完本章，你能做到：</strong></p>
+<ol>
+<li>划清 <code>Model–Harness–Environment</code> 三层接口契约，脱离高层框架从零实现包含显式状态机、工具分发器与 4 道硬性护栏的 <code>mini-agent</code> 核心循环。</li>
+<li>正确处理流式输出（Streaming）、用户中途打断（Cancellation）与部分工具调用失败，守住会话轨迹的一致性不变量，并按 3 层策略隔离异常恢复逻辑。</li>
+<li>对无框架运行时与主流框架做代码级拆解对比，看清框架的收益与调试代价，并能划定「何时不该用 Agent 运行时」的工程红线。</li>
+</ol>
+<hr></hr>
+<h2 id="171-划清三层契约：model–harness–environment">17.1 划清三层契约：Model–Harness–Environment</h2>
+<p>从机制上看，自主调用工具的 Agent 并不神秘。ReAct 范式将其核心工作模式概括为「推理—行动—观察」（Thought–Action–Observation）交替循环：模型基于当前上下文生成工具调用，外部环境执行并返回观察结果，模型结合新观察继续推理，从而将参数知识与真实外部状态对齐、减少无依据编造 [S11]。OpenAI 的实践指南也将 Agent 拆解为模型、工具以及约束行为的指令与编排循环三个基础要素 [S02]。</p>
+<p>但在工程实现里，如果把厂商 HTTP 请求、循环调度、工具执行和历史裁剪全写进一个大函数，系统会立刻沦为强耦合泥球：换一家模型要动控制循环，给文件工具加沙箱会破坏消息拼接，写单元测试还要连着真实 API 付费。</p>
+<p>为了让第 17-24 章的代码演进保持清晰正交，<code>mini-agent</code> 确立了 <strong>Model–Harness–Environment</strong> 三层工程契约，层间只通过不可变数据结构与接口协议交互：</p>
+<pre><code class="lang-text">+-------------------------------------------------------------------+
+|                     Harness (运行时调度层)                         |
+|  runtime.py / state.py / guardrails.py / recovery.py              |
+|  职责：状态机步进、轨迹管理、护栏熔断、取消收尾、工具分发、错误分流 |
++-------------------+---------------------------+-------------------+
+                    | ModelRequest / ModelEvent | ToolCall / ToolResult
+                    v                           v
++-------------------------------+   +-------------------------------+
+|    Model (模型适配层)          |   |   Environment (执行环境层)     |
+|    model.py                   |   |   env.py / tools.py           |
+|    职责：协议转换、流式帧归一、 |   |   职责：工具注册表、Schema 导  |
+|    用量提取、传输层退避重试     |   |   出、副作用隔离、输出截断     |
++-------------------------------+   +-------------------------------+
+</code></pre>
+<p>各层职责与禁止越界的红线非常明确：</p>
+<ul>
+<li><strong>Model（模型适配层，<code>mini_agent/model.py</code>）</strong>：把标准消息列表与工具声明翻译为厂商请求体，再将原始流式分片归一化为统一事件流（<code>TextDelta</code>、<code>ToolCallDelta</code>、<code>UsageEvent</code>、<code>MessageDone</code>）。<strong>红线</strong>：不保存多轮会话状态，不执行工具，不做业务分支决策。</li>
+<li><strong>Harness（运行时调度层，<code>mini_agent/runtime.py</code>、<code>state.py</code>、<code>guardrails.py</code>、<code>recovery.py</code>）</strong>：确定性控制内核，驱动显式状态机，把流式事件装配进会话轨迹（Trajectory），分发工具、检查硬护栏、处理取消收尾与错误分流。<strong>红线</strong>：不耦合厂商私有 API 细节，不硬编码具体业务工具。</li>
+<li><strong>Environment（执行环境层，<code>mini_agent/env.py</code>、<code>tools.py</code>）</strong>：Agent 接触外部世界的唯一边界，负责导出工具 JSON Schema、在隔离边界内执行 <code>ToolCall</code> 并返回经过长度截断的 <code>ToolResult</code>。<strong>红线</strong>：不直接篡改会话历史，不越权跳转 Harness 控制流。</li>
+</ul>
+<p>在代码上，<code>mini-agent</code> 用轻量级 <code>Protocol</code> 钉死三层接口（具体厂商协议细节以附录 C 快照为准）：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># mini_agent/types.py, mini_agent/model.py &amp; mini_agent/env.py</span>
+<span class="hljs-keyword">from</span> dataclasses <span class="hljs-keyword">import</span> dataclass
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> <span class="hljs-type">Any</span>, AsyncIterator, <span class="hljs-type">Literal</span>, Protocol
+
+<span class="hljs-meta">@dataclass(<span class="hljs-params">frozen=<span class="hljs-literal">True</span></span>)</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ToolCall</span>:
+    call_id: <span class="hljs-built_in">str</span>
+    name: <span class="hljs-built_in">str</span>
+    arguments_raw: <span class="hljs-built_in">str</span>  <span class="hljs-comment"># 保留原始 JSON 文本，延后至分发阶段统一校验</span>
+
+<span class="hljs-meta">@dataclass(<span class="hljs-params">frozen=<span class="hljs-literal">True</span></span>)</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ToolResult</span>:
+    call_id: <span class="hljs-built_in">str</span>
+    name: <span class="hljs-built_in">str</span>
+    content: <span class="hljs-built_in">str</span>
+    is_error: <span class="hljs-built_in">bool</span> = <span class="hljs-literal">False</span>
+    status: <span class="hljs-type">Literal</span>[<span class="hljs-string">"ok"</span>, <span class="hljs-string">"error"</span>, <span class="hljs-string">"cancelled"</span>] = <span class="hljs-string">"ok"</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ModelAdapter</span>(<span class="hljs-title class_ inherited__">Protocol</span>):
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">stream</span>(<span class="hljs-params">
+        self,
+        messages: <span class="hljs-built_in">list</span>[<span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]],
+        tools: <span class="hljs-built_in">list</span>[<span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]],
+        cancel_event: <span class="hljs-type">Any</span>,
+    </span>) -&gt; AsyncIterator[<span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]]: ...
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Environment</span>(<span class="hljs-title class_ inherited__">Protocol</span>):
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">tool_specs</span>(<span class="hljs-params">self</span>) -&gt; <span class="hljs-built_in">list</span>[<span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]]: ...
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">is_read_only</span>(<span class="hljs-params">self, tool_name: <span class="hljs-built_in">str</span></span>) -&gt; <span class="hljs-built_in">bool</span>: ...
+    <span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">execute</span>(<span class="hljs-params">
+        self, call: ToolCall, parsed_args: <span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>], cancel_event: <span class="hljs-type">Any</span>
+    </span>) -&gt; ToolResult: ...
+</code></pre>
+<p>这套契约的核心价值在于<strong>正交替换</strong>。本章的离线实验只需给 <code>ModelAdapter</code> 注入脚本化 <code>MockModelAdapter</code>，就能在零网络、零费用下用 <code>pytest</code> 覆盖所有异常路径；到了第 18 章，将 <code>Environment</code> 换为跨进程工具协议与沙箱执行器，Harness 主循环一行不改；第 19-24 章的上下文压缩、记忆注入、评测采集与可观测埋点，也只需挂载到 Harness 的状态迁移钩子上即可。</p>
+<hr></hr>
+<h2 id="172-显式状态机与硬性停止护栏">17.2 显式状态机与硬性停止护栏</h2>
+<p>教程里常见的最小 Agent 往往是一个十几行的 <code>while True:</code>，有 <code>tool_calls</code> 就执行，没有就 <code>break</code>。它适合演示 ReAct 直觉 [S11]，但直接上线会暴露 3 个隐患：终态语义混乱（正常结束、超限强停、用户打断和等待审批混在一起）；缺乏统一落盘点，崩溃后难以续跑；模型一旦陷入重复试错，循环会无止境消耗时间与配额。</p>
+<p>Anthropic 与 OpenAI 的一线工程指南都指出，自主循环必须配齐清晰的退出条件与硬护栏 [S01][S02]。在 <code>mini-agent</code> 中，我们用<strong>显式有限状态机</strong>加上 <strong>4 道硬性停止护栏</strong>替代裸循环。</p>
+<h3 id="核心状态与轨迹不变量">核心状态与轨迹不变量</h3>
+<p><code>mini_agent/state.py</code> 定义了 4 个运行态与 5 个互斥终态：</p>
+<pre><code class="lang-text">INIT -&gt; CALLING_MODEL &lt;------------------------------+
+          |                                          |
+          +--&gt; [无 tool_calls] --&gt; COMPLETED         |
+          |                                          |
+          +--&gt; [有 tool_calls] --&gt; DISPATCHING_TOOLS |
+                                     |               |
+                                     v               |
+                               VERIFYING_GUARDRAILS -+ (通过检查，继续下轮)
+                                     |
+                                     +--&gt; STOPPED_BY_GUARDRAIL (超步数/超时/预算/死循环)
+                                     +--&gt; NEEDS_HUMAN          (高危审批/连续自愈失败)
+                                     +--&gt; ABORTED_BY_USER      (任意阶段收到取消信号)
+                                     +--&gt; FAILED               (致命错误熔断)
+</code></pre>
+<p>把 5 个终态显式拆开，调用方才能精确响应：<code>COMPLETED</code> 直接交付产出；<code>STOPPED_BY_GUARDRAIL</code> 展示阶段性结果并回报触碰了哪条上限；<code>NEEDS_HUMAN</code> 则是标准的人工介入出口，暂停执行等待外部审批或接管 [S02]。</p>
+<p>状态机全程必须死守一条核心<strong>轨迹不变量（Trajectory Invariant）</strong>：</p>
+<blockquote>
+<p>轨迹中每条携带 <code>tool_calls</code> 的 <code>assistant</code> 消息，在再次进入 <code>CALLING_MODEL</code> 或追加新 <code>user</code> 消息之前，必须紧跟覆盖其全部 <code>call_id</code> 的 <code>tool</code> 结果消息，既不少一条，也不多一条。</p>
+</blockquote>
+<h3 id="4-道硬性停止护栏">4 道硬性停止护栏</h3>
+<p>仅设 <code>max_steps</code> 远远不够。<code>mini_agent/guardrails.py</code> 把停机闸门拆为 4 道独立检查：</p>
+<ol>
+<li><strong>最大步数（<code>max_steps</code>）</strong>：约束进入 <code>CALLING_MODEL</code> 的轮次上限。工程实践中，常规读写任务通常将经验默认值设在 10-20 步，复杂跨文件排查设在 25-40 步；建议同时设「单轮最大工具调用数」上限（如经验值 8-12 个），防止单次响应生成失控批量调用。</li>
+<li><strong>双重超时（<code>step_timeout_s</code> 与 <code>run_timeout_s</code>）</strong>：单步超时拦住流式卡死或挂起的子进程；整次运行超时兜底整条链路的端到端 SLA，两者独立触发。</li>
+<li><strong>重复循环检测（Doom Loop Detection）</strong>：不能只看「是否连续调用同一工具」，因为修改代码后再次运行测试命令，工具名与参数相同但输出已变化，属于有效推进。更稳健的做法是对 <code>(tool_name, canonical_json(args), result_head)</code> 计算指纹：当滑动窗口（如最近 6 次调用）内出现完全相同的「调用签名 + 相同结果摘要（尤其是相同报错）」达到阈值（经验默认值 3 次），说明环境毫无进展。此时可先注入一次纠偏提示要求换策略，再次命中则直接切入 <code>STOPPED_BY_GUARDRAIL</code>。</li>
+<li><strong>Token 与费用预算护栏（<code>max_total_tokens</code> / <code>max_cost</code>）</strong>：多轮历史每轮都会重送模型，累计输入 token 近似随轮次平方增长；若某次工具吐出大段日志，步数很少也会击穿预算。因此在 <code>CALLING_MODEL</code> 前先做门槛检查，每轮响应后累加 <code>UsageEvent</code> 中的真实用量，并结合外部配置的费率表核销预算（具体计费档位以附录 C 快照为准，不写死单价）。</li>
+</ol>
+<p>下面给出 <code>mini_agent/guardrails.py</code> 的核心护栏逻辑与 <code>mini_agent/runtime.py</code> 的状态机主循环骨架：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># mini_agent/guardrails.py</span>
+<span class="hljs-keyword">import</span> hashlib, json, time
+<span class="hljs-keyword">from</span> collections <span class="hljs-keyword">import</span> deque
+<span class="hljs-keyword">from</span> dataclasses <span class="hljs-keyword">import</span> dataclass, field
+
+<span class="hljs-meta">@dataclass</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">GuardrailConfig</span>:
+    max_steps: <span class="hljs-built_in">int</span> = <span class="hljs-number">20</span>               <span class="hljs-comment"># 经验默认值，按任务复杂度配置</span>
+    step_timeout_s: <span class="hljs-built_in">float</span> = <span class="hljs-number">60.0</span>
+    run_timeout_s: <span class="hljs-built_in">float</span> = <span class="hljs-number">300.0</span>
+    max_total_tokens: <span class="hljs-built_in">int</span> = <span class="hljs-number">120_000</span>
+    doom_window: <span class="hljs-built_in">int</span> = <span class="hljs-number">6</span>
+    doom_repeat_limit: <span class="hljs-built_in">int</span> = <span class="hljs-number">3</span>
+
+<span class="hljs-meta">@dataclass</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">GuardrailTracker</span>:
+    config: GuardrailConfig
+    started_at: <span class="hljs-built_in">float</span> = field(default_factory=time.monotonic)
+    steps: <span class="hljs-built_in">int</span> = <span class="hljs-number">0</span>
+    total_tokens: <span class="hljs-built_in">int</span> = <span class="hljs-number">0</span>
+    recent_fingerprints: deque[<span class="hljs-built_in">str</span>] = field(default_factory=deque)
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">check_before_step</span>(<span class="hljs-params">self</span>) -&gt; <span class="hljs-built_in">str</span> | <span class="hljs-literal">None</span>:
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.steps &gt;= <span class="hljs-variable language_">self</span>.config.max_steps:
+            <span class="hljs-keyword">return</span> <span class="hljs-string">f"max_steps_exceeded:<span class="hljs-subst">{self.config.max_steps}</span>"</span>
+        <span class="hljs-keyword">if</span> time.monotonic() - <span class="hljs-variable language_">self</span>.started_at &gt;= <span class="hljs-variable language_">self</span>.config.run_timeout_s:
+            <span class="hljs-keyword">return</span> <span class="hljs-string">f"run_timeout_exceeded:<span class="hljs-subst">{self.config.run_timeout_s}</span>s"</span>
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.total_tokens &gt;= <span class="hljs-variable language_">self</span>.config.max_total_tokens:
+            <span class="hljs-keyword">return</span> <span class="hljs-string">f"token_budget_exceeded:<span class="hljs-subst">{self.config.max_total_tokens}</span>"</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">None</span>
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">record_tool_outcome</span>(<span class="hljs-params">self, name: <span class="hljs-built_in">str</span>, args: <span class="hljs-built_in">dict</span>, result_text: <span class="hljs-built_in">str</span></span>) -&gt; <span class="hljs-built_in">str</span> | <span class="hljs-literal">None</span>:
+        canonical = json.dumps(args, sort_keys=<span class="hljs-literal">True</span>, ensure_ascii=<span class="hljs-literal">False</span>)
+        fp = hashlib.sha256(<span class="hljs-string">f"<span class="hljs-subst">{name}</span>|<span class="hljs-subst">{canonical}</span>|<span class="hljs-subst">{result_text[:<span class="hljs-number">512</span>]}</span>"</span>.encode()).hexdigest()[:<span class="hljs-number">16</span>]
+        <span class="hljs-variable language_">self</span>.recent_fingerprints.append(fp)
+        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(<span class="hljs-variable language_">self</span>.recent_fingerprints) &gt; <span class="hljs-variable language_">self</span>.config.doom_window:
+            <span class="hljs-variable language_">self</span>.recent_fingerprints.popleft()
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.recent_fingerprints.count(fp) &gt;= <span class="hljs-variable language_">self</span>.config.doom_repeat_limit:
+            <span class="hljs-keyword">return</span> <span class="hljs-string">f"doom_loop_detected:<span class="hljs-subst">{name}</span>"</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">None</span>
+</code></pre>
+<pre><code class="lang-python"><span class="hljs-comment"># mini_agent/runtime.py (显式状态机步进骨架)</span>
+<span class="hljs-keyword">while</span> ctx.state <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> TERMINAL_STATES:
+    <span class="hljs-keyword">if</span> cancel_event.is_set():
+        ctx.state = AgentState.ABORTED_BY_USER
+        <span class="hljs-keyword">break</span>
+    <span class="hljs-keyword">if</span> ctx.state == AgentState.INIT:
+        ctx.state = AgentState.CALLING_MODEL
+    <span class="hljs-keyword">elif</span> ctx.state == AgentState.CALLING_MODEL:
+        <span class="hljs-keyword">if</span> reason := <span class="hljs-variable language_">self</span>.guardrails.check_before_step():
+            ctx.stop(AgentState.STOPPED_BY_GUARDRAIL, reason)
+            <span class="hljs-keyword">break</span>
+        <span class="hljs-variable language_">self</span>.guardrails.steps += <span class="hljs-number">1</span>
+        <span class="hljs-keyword">try</span>:
+            turn = <span class="hljs-keyword">await</span> <span class="hljs-variable language_">self</span>._call_model_stream(ctx, cancel_event)
+        <span class="hljs-keyword">except</span> FatalAgentError <span class="hljs-keyword">as</span> exc:
+            ctx.stop(AgentState.FAILED, <span class="hljs-built_in">str</span>(exc))
+            <span class="hljs-keyword">break</span>
+        <span class="hljs-keyword">if</span> turn.aborted:
+            ctx.state = AgentState.ABORTED_BY_USER
+        <span class="hljs-keyword">elif</span> <span class="hljs-keyword">not</span> turn.tool_calls:
+            ctx.state = AgentState.COMPLETED
+        <span class="hljs-keyword">else</span>:
+            ctx.pending_calls = turn.tool_calls
+            ctx.state = AgentState.DISPATCHING_TOOLS
+    <span class="hljs-keyword">elif</span> ctx.state == AgentState.DISPATCHING_TOOLS:
+        results = <span class="hljs-keyword">await</span> <span class="hljs-variable language_">self</span>._dispatch_tools(ctx.pending_calls, cancel_event)
+        ctx.commit_tool_results(results)
+        ctx.state = AgentState.ABORTED_BY_USER <span class="hljs-keyword">if</span> cancel_event.is_set() <span class="hljs-keyword">else</span> AgentState.VERIFYING_GUARDRAILS
+    <span class="hljs-keyword">elif</span> ctx.state == AgentState.VERIFYING_GUARDRAILS:
+        next_state, reason = <span class="hljs-variable language_">self</span>._verify_post_tool(ctx)
+        <span class="hljs-keyword">if</span> next_state <span class="hljs-keyword">in</span> TERMINAL_STATES:
+            ctx.stop(next_state, reason)  <span class="hljs-comment"># 区分 STOPPED_BY_GUARDRAIL 与 NEEDS_HUMAN</span>
+        <span class="hljs-keyword">else</span>:
+            ctx.state = AgentState.CALLING_MODEL
+</code></pre>
+<p>所有停机条件全部由确定性代码兜底，不依赖在提示词里用自然语言约束模型「失败 3 次就停下来」——提示词只是软约束，护栏代码才是硬边界 [S02]。</p>
+<hr></hr>
+<h2 id="173-流式输出、用户打断与部分失败的状态一致性">17.3 流式输出、用户打断与部分失败的状态一致性</h2>
+<p>把离线原型改造成面向真实用户的交互式运行时，最容易踩出「脏状态」的地方，是流式输出、随时打断和一轮多工具的部分失败。开篇提到「点停止按钮后会话报 400 永久报废」，根因就在这里。</p>
+<h3 id="流式聚合与原子提交点（commit-point）">流式聚合与原子提交点（Commit Point）</h3>
+<p>开启 Streaming 后，Model 层吐出的是一串碎片：<code>TextDelta</code> 与切碎的 <code>ToolCallDelta</code> JSON 片段（例如 <code>{"pa</code>、<code>th": "src/</code>、<code>app.py"}</code>）。</p>
+<p>工程铁律只有一条：<strong>流式文本实时渲染给前端，但历史轨迹只在提交点原子落盘</strong>。Harness 在 <code>CALLING_MODEL</code> 阶段用临时 <code>TurnBuffer</code> 拼装文本与各 <code>call_id</code> 的参数碎片，绝不把半成品写入 <code>ctx.messages</code>；只有收到完整帧 <code>MessageDone</code> 后，才将整条 <code>assistant</code> 消息原子提交进轨迹。</p>
+<h3 id="2-个阶段的协作式取消（cooperative-cancellation）">2 个阶段的协作式取消（Cooperative Cancellation）</h3>
+<p>用户触发 <code>Ctrl+C</code> 或停止按钮后，一个贯穿全链路的 <code>cancel_event</code>（<code>asyncio.Event</code>）向当前活跃协程广播取消信号。取消落在不同阶段，收尾动作截然不同：</p>
+<ol>
+<li><strong>取消发生在 <code>CALLING_MODEL</code>（模型流仍在传输）</strong>：立刻断开底层流。若 <code>TurnBuffer</code> 中已有文本呈现给用户，将其附加中断标记（如 <code>\n[已由用户中断]</code>）提交为一条<strong>不含 <code>tool_calls</code></strong> 的普通 <code>assistant</code> 消息；尚未收齐的半截 <code>tool_calls</code> <strong>全部丢弃</strong>。轨迹末尾保持干净，后续对话不受影响。</li>
+<li><strong>取消发生在 <code>DISPATCHING_TOOLS</code>（工具已启动）</strong>：此时携带 <code>tool_calls</code>（假设 3 个）的 <code>assistant</code> 消息已经落盘，绝不能直接 <code>return</code> 跳出，也不能粗暴删除该条 <code>assistant</code> 消息（因为第 1 个工具可能已产生文件写入副作用，删记录会掩盖事实）。正确做法是将 <code>cancel_event</code> 通知所有工具任务并给予短时清理宽限（如 1-2 秒），随后逐个盘点全部 <code>call_id</code>：已完成的保留真实 <code>ToolResult</code>，被中止或未启动的由 Harness 合成补齐 <code>ToolResult(is_error=True, status="cancelled", content="Execution cancelled by user.")</code>，全部落盘后再转入 <code>ABORTED_BY_USER</code>。</li>
+</ol>
+<p>这样无论用户在任何毫秒打断，轨迹配对不变量都完好无损；下一轮推理时，上下文中已明确记录哪些工具执行完成、哪些已被取消，模型可据此避免重复调用。</p>
+<h3 id="并发隔离与读写分层调度">并发隔离与读写分层调度</h3>
+<p>现代工具调用模型常在同一轮返回多个工具请求。分发器需兼顾两个约束：</p>
+<ul>
+<li><strong>部分失败隔离</strong>：切忌直接把工具任务丢给裸 <code>asyncio.gather(*tasks)</code>，否则第 2 个工具的未捕获异常会吞掉第 1、3 个已成功的输出并破坏 <code>call_id</code> 配对。每个工具必须在独立包装协程内捕获参数解析错、超时与执行异常，折算为 <code>ToolResult(is_error=True, ...)</code>，按原序回传模型。</li>
+<li><strong>读写分层调度</strong>：一轮请求同时包含改文件和跑测试时，全量并发会引发文件竞态。借助 <code>Environment.is_read_only(name)</code>，仅当整批调用均为只读工具时并发执行（受信号量限流）；只要混入写操作或带副作用工具，便严格按声明顺序串行执行。</li>
+</ul>
+<p>下面是 <code>mini_agent/runtime.py</code> 中工具分发与取消/部分失败收尾的核心片段：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># mini_agent/runtime.py (工具分发与部分失败隔离片段)</span>
+<span class="hljs-keyword">import</span> asyncio, json
+<span class="hljs-keyword">from</span> mini_agent.types <span class="hljs-keyword">import</span> ToolCall, ToolResult
+
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">_dispatch_tools</span>(<span class="hljs-params">self, calls: <span class="hljs-built_in">list</span>[ToolCall], cancel_event: asyncio.Event</span>) -&gt; <span class="hljs-built_in">list</span>[ToolResult]:
+    results: <span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, ToolResult] = {}
+
+    <span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">run_one</span>(<span class="hljs-params">call: ToolCall</span>) -&gt; <span class="hljs-literal">None</span>:
+        <span class="hljs-keyword">if</span> cancel_event.is_set():
+            results[call.call_id] = ToolResult(
+                call.call_id, call.name, <span class="hljs-string">"Cancelled before start."</span>, is_error=<span class="hljs-literal">True</span>, status=<span class="hljs-string">"cancelled"</span>
+            )
+            <span class="hljs-keyword">return</span>
+        <span class="hljs-keyword">try</span>:
+            parsed = json.loads(call.arguments_raw)
+            <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> <span class="hljs-built_in">isinstance</span>(parsed, <span class="hljs-built_in">dict</span>):
+                <span class="hljs-keyword">raise</span> ValueError(<span class="hljs-string">"Tool arguments must be a JSON object."</span>)
+        <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> exc:
+            results[call.call_id] = ToolResult(
+                call.call_id, call.name, <span class="hljs-string">f"Invalid tool arguments: <span class="hljs-subst">{exc}</span>"</span>, is_error=<span class="hljs-literal">True</span>, status=<span class="hljs-string">"error"</span>
+            )
+            <span class="hljs-keyword">return</span>
+        <span class="hljs-keyword">try</span>:
+            <span class="hljs-keyword">async</span> <span class="hljs-keyword">with</span> <span class="hljs-variable language_">self</span>._tool_sem:
+                results[call.call_id] = <span class="hljs-keyword">await</span> asyncio.wait_for(
+                    <span class="hljs-variable language_">self</span>.env.execute(call, parsed, cancel_event),
+                    timeout=<span class="hljs-variable language_">self</span>.guardrails.config.step_timeout_s,
+                )
+        <span class="hljs-keyword">except</span> asyncio.CancelledError:
+            results[call.call_id] = ToolResult(
+                call.call_id, call.name, <span class="hljs-string">"Cancelled during execution."</span>, is_error=<span class="hljs-literal">True</span>, status=<span class="hljs-string">"cancelled"</span>
+            )
+        <span class="hljs-keyword">except</span> asyncio.TimeoutError:
+            results[call.call_id] = ToolResult(
+                call.call_id, call.name, <span class="hljs-string">"Tool execution timed out."</span>, is_error=<span class="hljs-literal">True</span>, status=<span class="hljs-string">"error"</span>
+            )
+        <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> exc:
+            results[call.call_id] = ToolResult(
+                call.call_id, call.name, <span class="hljs-string">f"Tool runtime error: <span class="hljs-subst">{exc}</span>"</span>, is_error=<span class="hljs-literal">True</span>, status=<span class="hljs-string">"error"</span>
+            )
+
+    <span class="hljs-keyword">if</span> <span class="hljs-built_in">all</span>(<span class="hljs-variable language_">self</span>.env.is_read_only(c.name) <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> calls):
+        <span class="hljs-keyword">await</span> asyncio.gather(*(run_one(c) <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> calls))
+    <span class="hljs-keyword">else</span>:
+        <span class="hljs-keyword">for</span> call <span class="hljs-keyword">in</span> calls:
+            <span class="hljs-keyword">await</span> run_one(call)
+
+    <span class="hljs-keyword">return</span> [results[c.call_id] <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> calls]  <span class="hljs-comment"># 保证顺序与数量严格配对</span>
+</code></pre>
+<p>出口处 <code>[results[c.call_id] for c in calls]</code> 焊死了配对防线：不论超时、单点报错还是中途取消，每个 <code>call_id</code> 必有一条对应结果。</p>
+<hr></hr>
+<h2 id="174-分层错误恢复：把-3-类失败关进不同的笼子">17.4 分层错误恢复：把 3 类失败关进不同的笼子</h2>
+<p>生产环境中，Agent 会同时遭遇网络限流、模型传错参数、鉴权失效等性质截然不同的故障。最危险的反模式是用一个宽泛的 <code>try/except</code> 一锅端：要么对 401 密钥错误或 Schema 校验失败傻傻重试 5 次，要么把 <code>HTTP 429</code> 写进对话历史，让模型在混乱的上下文中生成莫名其妙的动作。</p>
+<p>在 <code>mini_agent/recovery.py</code> 中，所有异常按恢复责任方严格划入 3 层：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">错误层级</th>
+<th style="text-align:left">典型诱因</th>
+<th style="text-align:left">处理归属</th>
+<th style="text-align:left">恢复动作</th>
+<th style="text-align:left">写入轨迹？</th>
+<th style="text-align:left">升级与止损策略</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>第 1 层：瞬态可重试错误</strong></td>
+<td style="text-align:left">HTTP 429 限流、5xx 抖动、连接重置、SSE 流断连</td>
+<td style="text-align:left">Model 层 / 传输重试器</td>
+<td style="text-align:left">指数退避 + 随机全抖动（Jitter），优先遵守 <code>Retry-After</code> 头</td>
+<td style="text-align:left"><strong>否</strong>（绝不污染上下文）</td>
+<td style="text-align:left">超过重试上限（如经验值 3-5 次）升级为第 3 层致命错误，保留检查点</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>第 2 层：语义与格式可自愈错误</strong></td>
+<td style="text-align:left">JSON 语法错、缺必填字段、参数类型错、未知工具名、文件不存在、命令退出码非零</td>
+<td style="text-align:left">Harness 观察反馈回路</td>
+<td style="text-align:left">构造可操作的结构化错误 <code>ToolResult</code>，指明错因与约束，喂回模型下一轮修正 [S11]</td>
+<td style="text-align:left"><strong>是</strong>（标准 <code>tool</code> 观察消息）</td>
+<td style="text-align:left">维护独立「连续格式错误计数」（经验上限 3 次），超限后停止盲试并转入 <code>NEEDS_HUMAN</code> 或 <code>FAILED</code> [S02]</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>第 3 层：致命与策略边界错误</strong></td>
+<td style="text-align:left">401/403 鉴权失败、余额耗尽、压缩后仍超上下文窗口、越权策略拒绝、触达硬护栏</td>
+<td style="text-align:left">Harness 熔断器</td>
+<td style="text-align:left"><strong>立即快速失败（Fail-Fast），禁止自动重试</strong>，落盘审计轨迹并释放资源</td>
+<td style="text-align:left">仅记录终态中止原因，不再发起推理</td>
+<td style="text-align:left">返回明确错误码；若属权限审批边界，转入 <code>NEEDS_HUMAN</code> [S02]</td>
+</tr>
+</tbody>
+</table>
+<p>落地时要盯紧 3 个关键细节：</p>
+<ul>
+<li><strong>退避必须加抖动且可取消</strong>：并发任务同时遇 429 时，固定间隔重试会形成同步重试风暴，必须用随机全抖动（<code>random.uniform(0, cap)</code>）打散请求；同时退避等待要监听 <code>cancel_event</code>，避免用户点停止后白等十几秒。</li>
+<li><strong>格式错误反馈要给足定位信息</strong>：不要只回一句 <code>"ValidationError"</code>，而应明确告知错因与契约，例如 <code>"Invalid arguments for read_file: missing required field 'file_path' (string)."</code>。观察信息越精准，下一轮推理修正参数的成功率越高 [S11]。</li>
+<li><strong>给格式错误单独设闸</strong>：普通业务报错（如单测未通过、改后再测）属于正常循环推进，由步数与死循环护栏管束；但模型连续 3 次连工具 Schema 都拼不对，多半是工具定义过于晦涩或模型能力不匹配，此时应果断熔断或转人工排查 [S02]。</li>
+</ul>
+<p>下面是 <code>mini_agent/recovery.py</code> 的核心异常定义与可取消抖动重试器：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># mini_agent/recovery.py</span>
+<span class="hljs-keyword">import</span> asyncio, random
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> Awaitable, <span class="hljs-type">Callable</span>, TypeVar
+
+T = TypeVar(<span class="hljs-string">"T"</span>)
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">RetryableError</span>(<span class="hljs-title class_ inherited__">Exception</span>):
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, message: <span class="hljs-built_in">str</span>, retry_after_s: <span class="hljs-built_in">float</span> | <span class="hljs-literal">None</span> = <span class="hljs-literal">None</span></span>):
+        <span class="hljs-built_in">super</span>().__init__(message)
+        <span class="hljs-variable language_">self</span>.retry_after_s = retry_after_s
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ModelRecoverableError</span>(<span class="hljs-title class_ inherited__">Exception</span>):
+    <span class="hljs-string">"""参数校验失败、未知工具名等交由模型下一轮修正的错误"""</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">FatalAgentError</span>(<span class="hljs-title class_ inherited__">Exception</span>):
+    <span class="hljs-string">"""鉴权失败、策略越界、上下文硬溢出等立即熔断的错误"""</span>
+
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">run_with_backoff</span>(<span class="hljs-params">
+    fn: <span class="hljs-type">Callable</span>[[], Awaitable[T]],
+    cancel_event: asyncio.Event,
+    max_attempts: <span class="hljs-built_in">int</span> = <span class="hljs-number">4</span>,     <span class="hljs-comment"># 经验默认值，按服务 SLA 调整</span>
+    base_delay_s: <span class="hljs-built_in">float</span> = <span class="hljs-number">0.8</span>,
+    max_delay_s: <span class="hljs-built_in">float</span> = <span class="hljs-number">16.0</span>,
+</span>) -&gt; T:
+    <span class="hljs-keyword">for</span> attempt <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-number">1</span>, max_attempts + <span class="hljs-number">1</span>):
+        <span class="hljs-keyword">try</span>:
+            <span class="hljs-keyword">return</span> <span class="hljs-keyword">await</span> fn()
+        <span class="hljs-keyword">except</span> RetryableError <span class="hljs-keyword">as</span> exc:
+            <span class="hljs-keyword">if</span> attempt == max_attempts:
+                <span class="hljs-keyword">raise</span> FatalAgentError(<span class="hljs-string">f"Retries exhausted: <span class="hljs-subst">{exc}</span>"</span>) <span class="hljs-keyword">from</span> exc
+            cap = <span class="hljs-built_in">min</span>(max_delay_s, base_delay_s * (<span class="hljs-number">2</span> ** (attempt - <span class="hljs-number">1</span>)))
+            delay = exc.retry_after_s <span class="hljs-keyword">if</span> exc.retry_after_s <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> <span class="hljs-literal">None</span> <span class="hljs-keyword">else</span> random.uniform(<span class="hljs-number">0</span>, cap)
+            <span class="hljs-keyword">try</span>:
+                <span class="hljs-keyword">await</span> asyncio.wait_for(cancel_event.wait(), timeout=delay)
+                <span class="hljs-keyword">raise</span> asyncio.CancelledError(<span class="hljs-string">"Cancelled during retry backoff"</span>)
+            <span class="hljs-keyword">except</span> asyncio.TimeoutError:
+                <span class="hljs-keyword">continue</span>
+</code></pre>
+<hr></hr>
+<h2 id="175-无框架最小运行时-vs-主流框架：代码级拆解与选型权衡">17.5 无框架最小运行时 vs 主流框架：代码级拆解与选型权衡</h2>
+<p>写完前 4 节你会发现，一个状态透明、可取消、有硬护栏和分层恢复的最小 Agent 运行时，核心控制逻辑不过两三百行代码。那么主流 Agent 框架到底省下了什么，又在调试与控制力上收了哪些「隐形税」？</p>
+<p>Anthropic 在《Building effective agents》中明确提醒：框架能加快早期启动，但往往会引入额外抽象层，遮蔽底层提示词和模型响应，使调试变难，还容易诱使开发者在原本简单的方案上叠加不必要复杂度；建议先直接基于底层 LLM API 构建核心模式，理解其真实行为后再考虑是否引入框架 [S01]。</p>
+<p>我们拿同一任务做一次代码级拆解（合成示例）：<strong>检索指定目录近 24 小时日志中的报错堆栈，交叉核对配置项，输出带行号证据的根因摘要</strong>。</p>
+<p>在无框架 <code>mini-agent</code> 中，一次运行的执行链路只有 2-3 层调用深度：</p>
+<pre><code class="lang-text">AgentHarness.run()
+  -&gt; GuardrailTracker.check_before_step()
+  -&gt; run_with_backoff(ModelAdapter.stream(messages, tool_specs))
+  -&gt; TurnBuffer 原子提交 assistant 消息
+  -&gt; _dispatch_tools() -&gt; Environment.execute() -&gt; 返回 ToolResult 列表
+  -&gt; GuardrailTracker.record_tool_outcome()
+</code></pre>
+<p>排查第 3 轮发给模型的完整内容，只需在 <code>ModelAdapter.stream()</code> 入口写一行 JSONL 日志，看到的就是字节级真实报文。</p>
+<p>而在主流高层框架（链式执行器或声明式图框架）中，同一任务的内部调用栈通常会拉长到 10 层以上：</p>
+<pre><code class="lang-text">AgentExecutor / CompiledGraph.ainvoke()
+  -&gt; CallbackManager (多层 on_chain_start / on_agent_action 回调)
+  -&gt; PromptTemplate 渲染器 (常隐式拼接内置指令或 scratchpad 占位符)
+  -&gt; OutputParser / ToolNode (反序列化为框架内部 Action 对象)
+  -&gt; StateReducer / Checkpointer (按框架规则合并共享状态字典)
+  -&gt; RunnableRetry / Fallback Wrapper -&gt; Provider Wrapper -&gt; 底层 HTTP SDK
+</code></pre>
+<p>把两条路线放到 6 个关键维度对比，权衡非常清晰：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">对比维度</th>
+<th style="text-align:left">无框架最小运行时（<code>mini-agent</code> 路线）</th>
+<th style="text-align:left">主流 Agent 框架（链式 / 图编排路线）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>控制流与调试透明度</strong></td>
+<td style="text-align:left">调用栈浅（2-3 层），单步断点即可看清每次状态迁移与原始请求体</td>
+<td style="text-align:left">调用栈深，排障常需翻看框架源码或借助配套追踪平台还原真实报文 [S01]</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>提示词与上下文掌控力</strong></td>
+<td style="text-align:left">完全由业务代码显式构造，无隐藏提示词注入，便于精细裁剪与缓存优化</td>
+<td style="text-align:left">部分高层组件内置默认指令或隐式记忆拼接，版本升级可能静默改变行为</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>流式打断与异常定制</strong></td>
+<td style="text-align:left">可精确实现 2 阶段取消补齐、部分失败隔离与读写并发锁</td>
+<td style="text-align:left">受限于框架暴露的生命周期钩子，非标准取消语义往往需要绕路或打补丁</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>起步效率与生态连接</strong></td>
+<td style="text-align:left">需自建几百行基础设施（适配器、重试、校验、落盘）</td>
+<td style="text-align:left">开箱即用，几行声明串联多厂商接口与现成工具连接器，原型验证快 [S01]</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>复杂图编排与持久化</strong></td>
+<td style="text-align:left">多分支汇聚、跨会话断点续跑需按需逐步补齐</td>
+<td style="text-align:left">成熟图框架常内置 Checkpointer、断点恢复与可视化状态图原语</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>长期演进成本</strong></td>
+<td style="text-align:left">零第三方抽象耦合，模型原生能力升级只需改薄薄的 <code>model.py</code></td>
+<td style="text-align:left">框架演进快，易承担版本迁移与接口重构成本（具体生态以附录 C 快照为准）</td>
+</tr>
+</tbody>
+</table>
+<p>由此可以得出务实的选型原则：如果 Agent 是核心产品能力，对上下文控制、流式交互、延迟成本与故障恢复要求高，自研薄运行时是最划算的长期投资；如果是快速概念验证（PoC）或看重现成连接器与持久化图原语，可以引入框架，但只借用外围编排能力，绝不把提示词模板与原始报文观测权交成黑盒 [S01]。</p>
+<h3 id="何时不用-agent：先问「要不要循环」，再问「用不用框架」">何时不用 Agent：先问「要不要循环」，再问「用不用框架」</h3>
+<blockquote>
+<p><strong>工程红线</strong>：在动手选框架或写 <code>mini-agent</code> 之前，先回答一个更前置的问题——<strong>这个任务真的需要自主循环的 Agent 吗？</strong> Anthropic 与 OpenAI 的指南都强调，只有步骤难以预先写死、依赖动态中间反馈做开放式决策或处理非结构化分支时，才值得引入 Agent [S01][S02]。遇到以下 4 条红线场景，<strong>不要使用 Agent 运行时</strong>，请直接采用确定性替代方案：</p>
+<ol>
+<li><strong>执行路径可预先穷举、步骤固定</strong>（如「拉取日志 → 抽取字段 → 生成日报 → 推送通知」）：改用确定性代码或固定 DAG 工作流（Workflow）[S01]，仅在非结构化抽取节点调用单次带结构化输出的模型。延迟更低、成本可控，零死循环风险。</li>
+<li><strong>强确定性合规、财务核算或零容忍审计路径</strong>（如清结算、权限判权、合同金额计算）：改用规则引擎、确定性代码与数据库事务；模型最多退居外围生成草稿，写入动作必须经确定性校验或人工确认 [S02]。</li>
+<li><strong>毫秒级低延迟或高并发吞吐在线主链路</strong>（如网关路由、实时风控打分）：改用传统服务、专用小模型或离线预计算；多轮 LLM 推理往返的秒级耗时无法满足此类 SLA。</li>
+<li><strong>工具含不可逆高危副作用且缺乏沙箱与审批闸门</strong>（如删生产表、改线上配置、对外群发或资金划转）：在补齐第 18 章隔离沙箱与人工审批前，禁止交由自主循环执行 [S02]。</li>
+</ol>
+</blockquote>
+<hr></hr>
+<h2 id="动手练习：从零补全-mini-agent-核心运行时（预计核心实验-45-60-分钟，延伸-1-小时）">动手练习：从零补全 <code>mini-agent</code> 核心运行时（预计核心实验 45-60 分钟，延伸 1 小时）</h2>
+<p>本练习基于配套仓库 <code>ch17-start</code> 分支/目录，采用「全离线 Mock 验透机制 + 可选真机实测对照」两段式设计。核心实验完全离线，<strong>零 API 费用</strong>。</p>
+<h3 id="起始目录结构（ch17-start）">起始目录结构（<code>ch17-start</code>）</h3>
+<p>仓库已提供核心数据结构、脚本化 <code>MockModelAdapter</code>、模拟工具环境 <code>MockEnv</code> 与 <code>pytest</code> 夹具，你需要补全 3 个模块中的 <code>TODO</code>：</p>
+<pre><code class="lang-text">ch17-start/
+├── mini_agent/
+│   ├── types.py / model.py / env.py / state.py   # 已提供：协议、数据结构与 Mock 实现
+│   ├── guardrails.py   # TODO 1：补全 4 道硬护栏与死循环指纹窗口
+│   ├── recovery.py     # TODO 2：补全 3 层异常分流与可取消抖动退避重试
+│   └── runtime.py      # TODO 3 &amp; 4：补全状态机、流式聚合、2 阶段取消与部分失败分发
+└── tests/
+    ├── test_guardrails.py
+    ├── test_recovery.py
+    └── test_runtime.py
+</code></pre>
+<h3 id="核心实验任务（45-60-分钟｜全离线-mock｜零费用）">核心实验任务（45-60 分钟｜全离线 Mock｜零费用）</h3>
+<ol>
+<li><strong>补全硬护栏（<code>mini_agent/guardrails.py</code>）</strong>：实现 <code>check_before_step()</code>（拦截超步数、整次超时、Token 预算超限）与 <code>record_tool_outcome()</code>（对规范化参数与结果摘要计算指纹，拦住滑动窗口内无进展的重复调用，且不误杀「参数相同但输出已变化」的正常重试）。</li>
+<li><strong>补全分层恢复（<code>mini_agent/recovery.py</code>）</strong>：实现 <code>run_with_backoff()</code>，对 <code>RetryableError</code> 做带全抖动的指数退避并优先遵守 <code>retry_after_s</code>，退避期间响应 <code>cancel_event</code> 立即中止；遇到 <code>FatalAgentError</code> 立即上抛，0 次重试。</li>
+<li><strong>补全流式聚合与取消收尾（<code>mini_agent/runtime.py</code>）</strong>：用 <code>TurnBuffer</code> 拼接流式 <code>TextDelta</code> 与 <code>ToolCallDelta</code>，仅在 <code>MessageDone</code> 时原子提交含 <code>tool_calls</code> 的 <code>assistant</code> 消息；流中段取消时丢弃半截工具调用，仅保留已输出文本及中断标记。</li>
+<li><strong>补全工具分发与部分失败隔离（<code>mini_agent/runtime.py</code>）</strong>：实现 <code>_dispatch_tools()</code>，纯只读批并发、含写操作按序串行；捕获非法 JSON、Schema 校验失败、单步超时与取消信号，按原顺序返回一一配对的 <code>ToolResult</code>；接入连续格式错误计数器，超限后切入 <code>NEEDS_HUMAN</code> 或 <code>FAILED</code>。</li>
+</ol>
+<h3 id="验收标准（跑什么测试算过）">验收标准（跑什么测试算过）</h3>
+<p>在 <code>ch17-start</code> 根目录运行：</p>
+<pre><code class="lang-bash">pytest tests/test_guardrails.py tests/test_recovery.py tests/test_runtime.py -v
+</code></pre>
+<p>以下 6 组核心用例全部 <code>PASSED</code> 且无未关闭协程警告即算过关：</p>
+<ol>
+<li><code>test_normal_multi_step_loop</code>：多轮推理—工具调用—汇总正常收敛至 <code>COMPLETED</code>，累计 <code>Usage</code> 准确。</li>
+<li><code>test_partial_tool_failure_isolation</code>：同轮 3 个工具调用中第 2 个抛异常，其余 2 个真实结果保留，失败项折算错误 <code>ToolResult</code> 回传并最终完成任务。</li>
+<li><code>test_cancel_mid_stream_and_mid_tool</code>：分别在流式半截 JSON 与工具执行中段触发取消，状态为 <code>ABORTED_BY_USER</code>，轨迹满足全部 <code>tool_calls</code> 与 <code>ToolResult</code> 一一配对，紧接着发起下一轮追问无协议报错。</li>
+<li><code>test_doom_loop_and_budget_guardrail</code>：相同参数加相同报错触达阈值切入 <code>STOPPED_BY_GUARDRAIL</code>；同参数但输出变化<strong>不</strong>误杀；步数与 Token 上限正常熔断。</li>
+<li><code>test_retryable_backoff_no_history_pollution</code>：前 2 次 429 限流后第 3 次成功，断言会话轨迹中无任何 429 脏记录。</li>
+<li><code>test_schema_error_feedback_and_fatal_fail_fast</code>：单次参数错回传可操作提示并自愈；连续 3 次格式错停机；遇到 401 鉴权错误立即熔断，重试次数为 0。</li>
+</ol>
+<h3 id="延伸选做（预计-1-小时｜真机实测与框架轨迹对比）">延伸选做（预计 1 小时｜真机实测与框架轨迹对比）</h3>
+<ol>
+<li>配置任意支持工具调用的真实模型凭证（选型与费率参考附录 C 快照），为 <code>mini-agent</code> 挂载只读工具（<code>list_files</code>、<code>search_text</code>、<code>read_file</code>），在 <code>sample_logs/</code> 目录执行「定位订单超时报错根因并给出行号证据」，将每轮原始请求/响应落盘为 <code>trace_mini.jsonl</code>。</li>
+<li>用一款主流框架挂载相同 3 个工具与用户提示词，通过 HTTP 钩子落盘底层原始报文至 <code>trace_framework.jsonl</code>。</li>
+<li>对比两份轨迹：（1）首轮系统提示词与工具声明的输入 token 差异；（2）总请求轮数与端到端耗时；（3）工具执行中途按 <code>Ctrl+C</code> 打断后，哪套实现能无报错承接下一轮追问。</li>
+</ol>
+<h3 id="常见卡点排查">常见卡点排查</h3>
+<ul>
+<li><strong>退避测试耗时过长</strong>：检查 <code>run_with_backoff</code> 是否写死了 <code>asyncio.sleep()</code> 忽略测试传入的短 <code>base_delay_s</code>，或未通过 <code>cancel_event.wait(timeout=...)</code> 等待。</li>
+<li><strong><code>CancelledError</code> 跳过收尾</strong>：Python 3.8 起 <code>asyncio.CancelledError</code> 继承自 <code>BaseException</code>，不会被 <code>except Exception:</code> 捕获，必须在工具包装器中显式处理并补齐 <code>status="cancelled"</code> 的 <code>ToolResult</code>。</li>
+</ul>
+<hr></hr>
+<h2 id="常见误区与翻车急救">常见误区与翻车急救</h2>
+<h3 id="误区-1：用户点「停止」后，整个对话会话报-400-永久卡死">误区 1：用户点「停止」后，整个对话会话报 400 永久卡死</h3>
+<ul>
+<li><strong>症状</strong>：流式回答或调用工具中途被取消后，下一条用户消息一发出，模型 API 稳定返回 <code>400 Bad Request</code>，提示存在未匹配的 <code>tool_use</code> 或消息顺序非法。</li>
+<li><strong>根因</strong>：流式半截 <code>tool_calls</code> 过早落盘，或工具取消时直接 <code>return</code> 跳出循环，破坏了「<code>tool_use</code> 与 <code>tool_result</code> 一一配对」不变量。</li>
+<li><strong>急救</strong>：检查该会话末尾消息，若为未配对的带 <code>tool_calls</code> 的 <code>assistant</code> 记录，用修补脚本按 <code>call_id</code> 补齐 <code>status="cancelled"</code> 的 <code>tool</code> 结果（或确认无副作用后回滚该条），会话即可恢复。</li>
+<li><strong>预防</strong>：强制使用 <code>TurnBuffer</code> 原子提交，模型流中段取消丢弃半截工具调用，工具阶段取消走统一补齐收尾，并将该场景固化为自动化回归测试。</li>
+</ul>
+<h3 id="误区-2：agent-陷入工具死循环，一夜烧光配额">误区 2：Agent 陷入工具死循环，一夜烧光配额</h3>
+<ul>
+<li><strong>症状</strong>：异步或定时任务长时间不退出，事后账单激增，轨迹显示模型连续几十轮以相同参数反复调用同一工具并拿到相同报错。</li>
+<li><strong>根因</strong>：仅靠提示词软约束退出，未在代码层强制落定 <code>max_steps</code>、Token/费用硬上限及基于「调用签名 + 结果摘要」的死循环检测。</li>
+<li><strong>急救</strong>：立刻在网关或密钥层设临时配额封顶止血，终止空转任务，拉取轨迹定位导致循环空转的原始报错文本。</li>
+<li><strong>预防</strong>：在 <code>GuardrailTracker</code> 中把 4 道硬护栏设为必填项（禁止传 <code>None</code> 放空），按任务分级设预算档位，触达无进展重复阈值立刻熔断。</li>
+</ul>
+<h3 id="误区-3：把限流错误塞进对话历史，或对着参数格式错做网络重试">误区 3：把限流错误塞进对话历史，或对着参数格式错做网络重试</h3>
+<ul>
+<li><strong>症状</strong>：偶发 429 限流后模型输出偏离任务目标或编造无依据结论；或者工具参数缺必填字段，系统却卡住十几秒原地重试 4 次才报错。</li>
+<li><strong>根因</strong>：未区分基础设施瞬态故障与模型语义失误，把 429 污染进了推理上下文，又让确定性的 Schema 校验错白跑传输层退避。</li>
+<li><strong>急救</strong>：排查异常映射表，立刻把 429/5xx 与超时从历史写入路径剥离，并将 <code>JSONDecodeError</code> 及参数校验异常移出重试白名单。</li>
+<li><strong>预防</strong>：落地 17.4 节 3 层异常体系，代码审查严守两条规则：传输层异常严禁写入 <code>ctx.messages</code>；喂回模型的语义错必须挂独立连续失败上限。</li>
+</ul>
+<h3 id="误区-4：以为「用了框架就不用懂运行时」，线上排障无从下手">误区 4：以为「用了框架就不用懂运行时」，线上排障无从下手</h3>
+<ul>
+<li><strong>症状</strong>：上线后出现计划外工具调用、提示词被隐式截断或成本异常，团队翻半天框架源码和回调链仍复现不出每轮真实请求。</li>
+<li><strong>根因</strong>：过早引入厚重抽象层，既未在底层模型出口落盘原始报文，也不了解框架默认注入的隐藏指令与历史裁剪规则 [S01]。</li>
+<li><strong>急救</strong>：在最贴近底层 HTTP SDK 的位置加只读拦截钩子，将真实 JSON 请求与响应流原样落盘为 JSONL，绕过黑盒直接对照报文定位根因。</li>
+<li><strong>预防</strong>：无论是否采用框架，先用 <code>mini-agent</code> 跑通基线任务并记录轮次、token 与恢复指标；引入框架时将「原始请求可观测、硬护栏显式可控」作为准入红线。</li>
+</ul>
+<hr></hr>
+<h2 id="本章小结">本章小结</h2>
+<ol>
+<li><strong>用三层契约守住解耦边界</strong>：<code>Model–Harness–Environment</code> 隔离厂商协议、控制循环与外部工具，换模型、换沙箱与离线 Mock 测试互不牵连。</li>
+<li><strong>用确定性状态机与 4 道硬护栏管住概率性循环</strong>：最大步数、双重超时、基于调用与结果摘要的死循环检测以及预算上限必须由代码强制执行 [S01][S02]。</li>
+<li><strong>守住轨迹配对不变量，流式与打断才不会留脏状态</strong>：流式只在提交点原子落盘，工具分发隔离单点异常并分层调度读写，任意时刻取消都确保 <code>tool_use</code> 与 <code>tool_result</code> 完整配对。</li>
+<li><strong>3 类异常分笼治理</strong>：瞬态故障走可取消抖动退避且不污染历史，语义/格式错反馈可操作信息限次自愈 [S11]，鉴权与越界错误立即熔断或转交人工 [S02]。</li>
+<li><strong>先判断要不要 Agent，再判断要不要框架</strong>：固定路径用确定性工作流 [S01]，高危操作未配闸门绝不放权 [S02]，核心场景优先保持底层运行时透明可控。</li>
+</ol>
+<p>至此，高阶篇的最小可控引擎 <code>mini-agent</code> 已经立住，但当前工具只是轻量级本地模拟函数。一旦引擎需要连接真实外部世界——对接标准化跨进程工具协议、把模型生成的命令关进隔离沙箱、甚至在缺乏 API 的软件里操作浏览器与桌面界面，工程复杂度与安全风险将瞬间跃升。下一章，我们立即攻克 <code>Environment</code> 这一最危险也最关键的一层：<strong>工具协议、执行沙箱与 GUI/浏览器环境</strong>。</p>
+<hr></hr>
+<h2 id="本章来源">本章来源</h2>
+<ul>
+<li><code>[S01]</code> Anthropic, <em>Building effective agents</em> (2024)</li>
+<li><code>[S02]</code> OpenAI, <em>A Practical Guide to Building AI Agents</em> (2025)</li>
+<li><code>[S11]</code> Shunyu Yao et al., <em>ReAct: Synergizing Reasoning and Acting in Language Models</em> (ICLR 2023)</li>
+</ul>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="part3-intro.html" class="navigation navigation-prev " aria-label="Previous page: 第三部分 高阶：造出来">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="18-工具协议执行沙箱与GUI浏览器环境.html" class="navigation navigation-next " aria-label="Next page: 第 18 章 工具协议、执行沙箱与 GUI/浏览器环境">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"第 17 章 从零实现最小 Agent 运行时","level":"1.5.1","depth":2,"next":{"title":"第 18 章 工具协议、执行沙箱与 GUI/浏览器环境","level":"1.5.2","depth":2,"path":"18-工具协议执行沙箱与GUI浏览器环境.md","ref":"18-工具协议执行沙箱与GUI浏览器环境.md","articles":[]},"previous":{"title":"第三部分 高阶：造出来","level":"1.5","depth":1,"path":"part3-intro.md","ref":"part3-intro.md","articles":[{"title":"第 17 章 从零实现最小 Agent 运行时","level":"1.5.1","depth":2,"path":"17-从零实现最小Agent运行时.md","ref":"17-从零实现最小Agent运行时.md","articles":[]},{"title":"第 18 章 工具协议、执行沙箱与 GUI/浏览器环境","level":"1.5.2","depth":2,"path":"18-工具协议执行沙箱与GUI浏览器环境.md","ref":"18-工具协议执行沙箱与GUI浏览器环境.md","articles":[]},{"title":"第 19 章 上下文引擎、Skill 运行时与持久化状态","level":"1.5.3","depth":2,"path":"19-上下文引擎Skill运行时与持久化状态.md","ref":"19-上下文引擎Skill运行时与持久化状态.md","articles":[]},{"title":"第 20 章 长期记忆系统实现与检索评测","level":"1.5.4","depth":2,"path":"20-长期记忆系统实现与检索评测.md","ref":"20-长期记忆系统实现与检索评测.md","articles":[]},{"title":"第 21 章 多 Agent 编排与跨系统协议","level":"1.5.5","depth":2,"path":"21-多Agent编排与跨系统协议.md","ref":"21-多Agent编排与跨系统协议.md","articles":[]},{"title":"第 22 章 评测基础设施与脚手架演化","level":"1.5.6","depth":2,"path":"22-评测基础设施与脚手架演化.md","ref":"22-评测基础设施与脚手架演化.md","articles":[]},{"title":"第 23 章 生产可靠性、纵深安全与成本工程","level":"1.5.7","depth":2,"path":"23-生产可靠性纵深安全与成本工程.md","ref":"23-生产可靠性纵深安全与成本工程.md","articles":[]},{"title":"第 24 章 前沿架构、自演化与生产级交付","level":"1.5.8","depth":2,"path":"24-前沿架构自演化与生产级交付.md","ref":"24-前沿架构自演化与生产级交付.md","articles":[]},{"title":"高阶篇毕业验收清单（生产就绪检查表）","level":"1.5.9","depth":2,"path":"part3-outro.md","ref":"part3-outro.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":[],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"驾驭 Agent：从用起来、用得稳到造出来","language":"zh-hans","gitbook":"*"},"file":{"path":"17-从零实现最小Agent运行时.md","mtime":"2026-12-27T07:03:12.000Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-27T07:03:24.590Z"},"basePath":".","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
+    <script src="gitbook/gitbook.js"></script>
+    <script src="gitbook/theme.js"></script>
+    
+        
+        <script src="gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+

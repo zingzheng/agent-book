@@ -1,0 +1,1163 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <title>第 18 章 工具协议、执行沙箱与 GUI/浏览器环境 · 驾驭 Agent：从用起来、用得稳到造出来</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="HonKit 6.2.2">
+        
+        
+        
+    
+    <link rel="stylesheet" href="gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="19-上下文引擎Skill运行时与持久化状态.html" />
+    
+    
+    <link rel="prev" href="17-从零实现最小Agent运行时.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book honkit-cloak">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="./">
+            
+                <a href="./">
+            
+                    
+                    Introduction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2" data-path="00-前言.html">
+            
+                <a href="00-前言.html">
+            
+                    
+                    前言
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3" data-path="part1-intro.html">
+            
+                <a href="part1-intro.html">
+            
+                    
+                    第一部分 基础：用起来
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.1" data-path="01-选对帮手5分钟做成第一件事.html">
+            
+                <a href="01-选对帮手5分钟做成第一件事.html">
+            
+                    
+                    第 1 章 选对帮手，5 分钟做成第一件事
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2" data-path="02-把话说到它能干活跑偏了怎么救.html">
+            
+                <a href="02-把话说到它能干活跑偏了怎么救.html">
+            
+                    
+                    第 2 章 把话说到它能干活，跑偏了怎么救
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3" data-path="03-喂材料文档照片表格与语音.html">
+            
+                <a href="03-喂材料文档照片表格与语音.html">
+            
+                    
+                    第 3 章 喂材料：文档、照片、表格与语音
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.4" data-path="04-让它查证并把结果改到体面交付.html">
+            
+                <a href="04-让它查证并把结果改到体面交付.html">
+            
+                    
+                    第 4 章 让它查证，并把结果改到体面交付
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.5" data-path="05-日常实战工作生活与学习全流程.html">
+            
+                <a href="05-日常实战工作生活与学习全流程.html">
+            
+                    
+                    第 5 章 日常实战：工作、生活与学习全流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.6" data-path="06-教它你的习惯偏好模板与共享.html">
+            
+                <a href="06-教它你的习惯偏好模板与共享.html">
+            
+                    
+                    第 6 章 教它你的习惯：偏好、模板与共享
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.7" data-path="07-让它替你盯着办与安全底线.html">
+            
+                <a href="07-让它替你盯着办与安全底线.html">
+            
+                    
+                    第 7 章 让它替你盯着办与安全底线
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.8" data-path="part1-outro.html">
+            
+                <a href="part1-outro.html">
+            
+                    
+                    基础篇毕业验收清单与跨层跃迁评估
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4" data-path="part2-intro.html">
+            
+                <a href="part2-intro.html">
+            
+                    
+                    第二部分 进阶：用得稳
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.1" data-path="08-Agent工作机制与排错全图.html">
+            
+                <a href="08-Agent工作机制与排错全图.html">
+            
+                    
+                    第 8 章 Agent 工作机制与排错全图
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2" data-path="09-模型选型成本控制与使用边界.html">
+            
+                <a href="09-模型选型成本控制与使用边界.html">
+            
+                    
+                    第 9 章 模型选型、成本控制与使用边界
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3" data-path="10-上下文工程实战.html">
+            
+                <a href="10-上下文工程实战.html">
+            
+                    
+                    第 10 章 上下文工程实战
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4" data-path="11-工具接入CLI现有工具链与MCP.html">
+            
+                <a href="11-工具接入CLI现有工具链与MCP.html">
+            
+                    
+                    第 11 章 工具接入：CLI、现有工具链与 MCP
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5" data-path="12-Skill工程与团队资产共享.html">
+            
+                <a href="12-Skill工程与团队资产共享.html">
+            
+                    
+                    第 12 章 Skill 工程与团队资产共享
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.6" data-path="13-记忆设计与知识治理.html">
+            
+                <a href="13-记忆设计与知识治理.html">
+            
+                    
+                    第 13 章 记忆设计与知识治理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.7" data-path="14-委派与多Agent协作.html">
+            
+                <a href="14-委派与多Agent协作.html">
+            
+                    
+                    第 14 章 委派与多 Agent 协作
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.8" data-path="15-安全数据合规与轻量评测.html">
+            
+                <a href="15-安全数据合规与轻量评测.html">
+            
+                    
+                    第 15 章 安全、数据合规与轻量评测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.9" data-path="16-毕业作品分阶段组装个人Agent系统.html">
+            
+                <a href="16-毕业作品分阶段组装个人Agent系统.html">
+            
+                    
+                    第 16 章 毕业作品：分阶段组装你的个人（或小团队）Agent 系统
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.10" data-path="part2-outro.html">
+            
+                <a href="part2-outro.html">
+            
+                    
+                    进阶篇毕业验收清单与高阶篇准入评估
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5" data-path="part3-intro.html">
+            
+                <a href="part3-intro.html">
+            
+                    
+                    第三部分 高阶：造出来
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.1" data-path="17-从零实现最小Agent运行时.html">
+            
+                <a href="17-从零实现最小Agent运行时.html">
+            
+                    
+                    第 17 章 从零实现最小 Agent 运行时
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="1.5.2" data-path="18-工具协议执行沙箱与GUI浏览器环境.html">
+            
+                <a href="18-工具协议执行沙箱与GUI浏览器环境.html">
+            
+                    
+                    第 18 章 工具协议、执行沙箱与 GUI/浏览器环境
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.3" data-path="19-上下文引擎Skill运行时与持久化状态.html">
+            
+                <a href="19-上下文引擎Skill运行时与持久化状态.html">
+            
+                    
+                    第 19 章 上下文引擎、Skill 运行时与持久化状态
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.4" data-path="20-长期记忆系统实现与检索评测.html">
+            
+                <a href="20-长期记忆系统实现与检索评测.html">
+            
+                    
+                    第 20 章 长期记忆系统实现与检索评测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.5" data-path="21-多Agent编排与跨系统协议.html">
+            
+                <a href="21-多Agent编排与跨系统协议.html">
+            
+                    
+                    第 21 章 多 Agent 编排与跨系统协议
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.6" data-path="22-评测基础设施与脚手架演化.html">
+            
+                <a href="22-评测基础设施与脚手架演化.html">
+            
+                    
+                    第 22 章 评测基础设施与脚手架演化
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.7" data-path="23-生产可靠性纵深安全与成本工程.html">
+            
+                <a href="23-生产可靠性纵深安全与成本工程.html">
+            
+                    
+                    第 23 章 生产可靠性、纵深安全与成本工程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.8" data-path="24-前沿架构自演化与生产级交付.html">
+            
+                <a href="24-前沿架构自演化与生产级交付.html">
+            
+                    
+                    第 24 章 前沿架构、自演化与生产级交付
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.9" data-path="part3-outro.html">
+            
+                <a href="part3-outro.html">
+            
+                    
+                    高阶篇毕业验收清单（生产就绪检查表）
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6" >
+            
+                <span>
+            
+                    
+                    附录
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.1" data-path="appendix-a-术语表.html">
+            
+                <a href="appendix-a-术语表.html">
+            
+                    
+                    附录 A 术语表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2" data-path="appendix-b-模板集.html">
+            
+                <a href="appendix-b-模板集.html">
+            
+                    
+                    附录 B 模板集：可直接复制的卡片与检查清单
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3" data-path="appendix-c-快照地图.html">
+            
+                <a href="appendix-c-快照地图.html">
+            
+                    
+                    附录 C 工具、模型与框架快照地图（冷热分离区）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4" data-path="appendix-d-来源台账.html">
+            
+                <a href="appendix-d-来源台账.html">
+            
+                    
+                    附录 D 参考来源库与核实状态台账
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5" data-path="appendix-e-跃迁速查.html">
+            
+                <a href="appendix-e-跃迁速查.html">
+            
+                    
+                    附录 E 跨层跃迁前置技能速查卡
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            本书使用 HonKit 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="." >第 18 章 工具协议、执行沙箱与 GUI/浏览器环境</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="第-18-章-工具协议、执行沙箱与-gui浏览器环境">第 18 章 工具协议、执行沙箱与 GUI/浏览器环境</h1>
+<h2 id="本章要解决的问题">本章要解决的问题</h2>
+<p>上一章我们从零实现了 <code>mini-agent</code> 的最小运行时循环，让模型能按「推理—调用工具—消费结果」的节奏运转。但那时的工具只是硬编码在进程里的几个 Python 函数，与主循环紧耦合，既无统一接入协议，也没有权限边界和执行隔离。</p>
+<p>一旦把这种原型接入真实工作流，工程问题会接踵而至。在作者的个人 Agent 系统早期迭代中，团队把十余个本地脚本与外部接口直接写进运行时进程，很快就暴露出 4 类典型卡点：</p>
+<ol>
+<li><strong>协议与故障域耦合</strong>：每增删一个数据源都要修改主循环胶水代码，工具子进程挂死或网络抖动会直接拖垮整个任务。</li>
+<li><strong>报错缺乏纠偏线索</strong>：查询工具参数有误时只返回裸异常 <code>400 Bad Request</code>，模型无法定位缺失字段，反复提交错误参数直至耗尽步数预算。</li>
+<li><strong>权限与执行边界缺失</strong>：运行时持有全局高权限静态 API Key；在一次脱敏对抗测试（合成示例）中，外部网页正文里夹带的伪装指令诱导模型触发读文件与外发调用，若无出站隔离，宿主机凭证便会直接泄露。</li>
+<li><strong>无 API 界面的脆弱操控</strong>：面对没有开放接口的老旧后台，直接用截图点击操控浏览器，结果一个临时弹窗或列表异步刷新就让定位全面错位，流程在原地空转。</li>
+</ol>
+<p>给 <code>mini-agent</code> 装上生产可用的「手脚」，不能靠在提示词里反复叮嘱，而要把<strong>标准工具协议、面向模型的接口契约、委托身份授权、系统级沙箱隔离</strong>以及<strong>受控的 GUI/浏览器适配层</strong>建成确定性的工程基础设施。</p>
+<p><strong>读完本章，你能做到：</strong></p>
+<ul>
+<li>从零实现符合规范基础架构的 MCP 服务端与客户端并接入 <code>mini-agent</code>，处理传输通信、能力协商、超时取消与断连恢复；</li>
+<li>按模型友好与 Token 效率原则设计工具 Schema 与可自愈的结构化错误返回，降低无效重试与上下文膨胀；</li>
+<li>在代码层与系统层落地委托身份授权、文件系统/网络沙箱隔离与防注入纵深防御，并能判断何时启用浏览器/GUI 环境、何时改用确定性方案。</li>
+</ul>
+<hr></hr>
+<h2 id="181-工具协议工程：实现可恢复的-mcp-客户端与服务端">18.1 工具协议工程：实现可恢复的 MCP 客户端与服务端</h2>
+<p>将工具函数写死在主进程里，会把<strong>调度循环</strong>、<strong>工具实现</strong>和<strong>安全故障域</strong>绑死在一起。一旦需要复用跨语言工具，或把高风险文件操作放进受限沙箱，就需要引入标准进程间工具协议。</p>
+<p>MCP（Model Context Protocol，模型上下文协议）通过统一的 JSON-RPC 2.0 报文，把「宿主运行时（Host / Client）」与「工具提供方（Server）」解耦。<code>mini-agent</code> 的主循环无需关心工具的底层实现语言和部署位置，只需对接通用 MCP 客户端即可发现并调用工具。</p>
+<h3 id="传输层选型与权衡">传输层选型与权衡</h3>
+<p>工程实践中，MCP 常见传输方式分为本地与远程两类（具体传输规范细节与客户端兼容性以附录 C 快照为准）：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">维度</th>
+<th style="text-align:left">本地标准输入输出（<code>stdio</code>）</th>
+<th style="text-align:left">远程 HTTP 流式传输（HTTP / SSE 等）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>进程模型</strong></td>
+<td style="text-align:left">Host 拉起 Server 子进程，经 <code>stdin</code>/<code>stdout</code> 传输换行分隔的 JSON-RPC 帧</td>
+<td style="text-align:left">Server 作为独立网络服务常驻，支持多客户端共享</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>隔离与延迟</strong></td>
+<td style="text-align:left">管道延迟低，天然适合套容器或 OS 沙箱做单任务隔离</td>
+<td style="text-align:left">存在网络延迟，需处理断线重连、负载均衡与会话保持</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>鉴权与多租户</strong></td>
+<td style="text-align:left">依赖父进程最小权限配置，不适合多用户复用</td>
+<td style="text-align:left">需引入标准身份鉴权（如 OAuth 2.0）与租户隔离</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>关键工程坑点</strong></td>
+<td style="text-align:left">业务日志误写到 <code>stdout</code> 会直接撕裂协议帧，<strong>日志必须严格输出到 <code>stderr</code></strong></td>
+<td style="text-align:left">长连接在网关或代理下易静默中断，需心跳保活与重连</td>
+</tr>
+</tbody>
+</table>
+<p>面向 <code>mini-agent</code> 的本地代码分析与工作区读写工具，建议优先采用 <code>stdio</code> 子进程模式，便于后续套上隔离沙箱；企业共享工单、知识库或数据网关则适合远程传输，将审计与凭证集中托管在服务端。</p>
+<h3 id="协议生命周期、错误分层与断连恢复">协议生命周期、错误分层与断连恢复</h3>
+<p>生产级 MCP 客户端不应只是简单的「发一行 JSON、读一行响应」，至少需要补齐 4 项工程机制：</p>
+<ol>
+<li><strong>状态机与能力协商</strong>：连接严格遵循 <code>DISCONNECTED -&gt; HANDSHAKING -&gt; READY -&gt; DEGRADED</code> 状态迁移。建连后先发送 <code>initialize</code> 协商协议版本与支持能力（如 <code>tools</code>、变更通知、取消支持），收到响应并发送 <code>initialized</code> 确认后，才允许执行 <code>tools/list</code> 与 <code>tools/call</code>。</li>
+<li><strong>协议错误与业务错误分离</strong>：子进程崩溃、管道断开、JSON 解析失败或调用超时属于<strong>传输/协议层故障</strong>，应由客户端触发退避重连、熔断或降级，不要把原始异常栈灌进模型上下文；参数不合规、记录不存在则属于<strong>工具执行层错误</strong>，服务端应在正常响应中标记 <code>isError: true</code> 并返回结构化提示，交由模型修正重试。</li>
+<li><strong>单次超时预算与主动取消</strong>：每次调用都应设定超时上限（经验上常规只读查询设 10-30 秒；耗时超过 60 秒的重任务建议改为「提交返回任务 ID + 轮询状态」的异步模式）。超时后客户端应发送取消通知并移除本地挂起的 <code>Future</code>，避免僵尸请求阻塞主循环。</li>
+<li><strong>退避重连与清单校验</strong>：监测到子进程退出或连接中断时，按指数退避重启并重新执行 <code>initialize</code> 与 <code>tools/list</code>；刷新工具列表时必须重新核验工具定义摘要（见 18.4 节），防范重连瞬间遭遇恶意篡改。</li>
+</ol>
+<p>下面是 <code>mini_agent/mcp/client.py</code> 处理请求关联、超时取消与断连状态标记的核心骨架：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># 模块：mini_agent/mcp/client.py</span>
+<span class="hljs-keyword">import</span> asyncio
+<span class="hljs-keyword">from</span> enum <span class="hljs-keyword">import</span> Enum
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> <span class="hljs-type">Any</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ConnState</span>(<span class="hljs-built_in">str</span>, Enum):
+    DISCONNECTED = <span class="hljs-string">"disconnected"</span>
+    HANDSHAKING = <span class="hljs-string">"handshaking"</span>
+    READY = <span class="hljs-string">"ready"</span>
+    DEGRADED = <span class="hljs-string">"degraded"</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">StdioMCPClient</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, command: <span class="hljs-built_in">list</span>[<span class="hljs-built_in">str</span>], call_timeout: <span class="hljs-built_in">float</span> = <span class="hljs-number">15.0</span></span>) -&gt; <span class="hljs-literal">None</span>:
+        <span class="hljs-variable language_">self</span>._command = command
+        <span class="hljs-variable language_">self</span>._call_timeout = call_timeout
+        <span class="hljs-variable language_">self</span>._state = ConnState.DISCONNECTED
+        <span class="hljs-variable language_">self</span>._req_id = <span class="hljs-number">0</span>
+        <span class="hljs-variable language_">self</span>._pending: <span class="hljs-built_in">dict</span>[<span class="hljs-built_in">int</span>, asyncio.Future[<span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]]] = {}
+
+    <span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">call_tool</span>(<span class="hljs-params">self, name: <span class="hljs-built_in">str</span>, arguments: <span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]</span>) -&gt; <span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]:
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>._state != ConnState.READY:
+            <span class="hljs-keyword">await</span> <span class="hljs-variable language_">self</span>.reconnect_with_backoff()
+        <span class="hljs-variable language_">self</span>._req_id += <span class="hljs-number">1</span>
+        req_id = <span class="hljs-variable language_">self</span>._req_id
+        fut: asyncio.Future[<span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]] = asyncio.get_running_loop().create_future()
+        <span class="hljs-variable language_">self</span>._pending[req_id] = fut
+        payload = {<span class="hljs-string">"jsonrpc"</span>: <span class="hljs-string">"2.0"</span>, <span class="hljs-string">"id"</span>: req_id, <span class="hljs-string">"method"</span>: <span class="hljs-string">"tools/call"</span>,
+                   <span class="hljs-string">"params"</span>: {<span class="hljs-string">"name"</span>: name, <span class="hljs-string">"arguments"</span>: arguments}}
+        <span class="hljs-keyword">try</span>:
+            <span class="hljs-keyword">await</span> <span class="hljs-variable language_">self</span>._write_frame(payload)
+            <span class="hljs-keyword">return</span> <span class="hljs-keyword">await</span> asyncio.wait_for(fut, timeout=<span class="hljs-variable language_">self</span>._call_timeout)
+        <span class="hljs-keyword">except</span> asyncio.TimeoutError:
+            <span class="hljs-keyword">await</span> <span class="hljs-variable language_">self</span>._notify_cancel(req_id)
+            <span class="hljs-keyword">raise</span> TimeoutError(<span class="hljs-string">f"MCP tool '<span class="hljs-subst">{name}</span>' timed out after <span class="hljs-subst">{self._call_timeout}</span>s"</span>)
+        <span class="hljs-keyword">except</span> (BrokenPipeError, ConnectionResetError):
+            <span class="hljs-variable language_">self</span>._state = ConnState.DEGRADED
+            <span class="hljs-keyword">raise</span>
+        <span class="hljs-keyword">finally</span>:
+            <span class="hljs-variable language_">self</span>._pending.pop(req_id, <span class="hljs-literal">None</span>)
+</code></pre>
+<p>把协议层的超时和断连与工具层结果拆开后，客户端链路就能稳住。与之对称，在服务端（<code>mini_agent/mcp/server.py</code>）落地时同样要守住 3 个细节：一是在 <code>stdio</code> 主循环里每写完一帧 JSON 响应必须立即执行 <code>flush()</code>，避免标准输出行缓冲造成客户端假性超时；二是在入口层统一接管日志输出至 <code>stderr</code>，杜绝任何非协议文本进入 <code>stdout</code>；三是在工具分发器最外层包裹确定性异常捕获，把预期内的业务错误统一转成 <code>isError: true</code> 的结构化返回，仅让不可恢复的系统故障向上透出。协议两端协同稳固之后，真正决定模型调用成功率的，是下一节的工具 Schema 与错误返回设计。</p>
+<hr></hr>
+<h2 id="182-面向模型的工具-schema-工程与可自愈错误返回">18.2 面向模型的工具 Schema 工程与可自愈错误返回</h2>
+<p>工程团队初次接入 MCP 时，常见的捷径是用脚本把现有 OpenAPI 文档一键转成几十个工具。上线后往往出现工具选错、传参反复失败、单轮结果吃掉大量上下文等症状。</p>
+<p>根因在于<strong>传统 REST API 与 Agent 工具面对的调用者机制不同</strong>。REST 接口面向确定性代码，偏好细粒度 CRUD 与全量嵌套响应；模型则依赖上下文中的自然语言描述与 JSON Schema 约束做概率采样。过多语义重叠的工具会增加选择噪声，过碎的接口拉长多轮拼接链路，过长的返回载荷则会稀释后续推理的注意力并推高 Token 成本。</p>
+<h3 id="粒度划分、命名规范与参数约束">粒度划分、命名规范与参数约束</h3>
+<p>在为 <code>mini-agent</code> 设计工具契约时，建议遵循 4 条工程原则：</p>
+<ol>
+<li><strong>按任务意图而非底层表结构划粒度</strong>：如果排查工单总是连续调用查客户、查套餐、查历史记录 3 个底层接口，应在服务端聚合成一个高内聚只读工具 <code>support_get_customer_snapshot</code>，减少中间状态拼装轮次。反之，也应避免用单个 <code>action</code> 参数塞入几十种无关操作的「万能工具」，防止参数约束失控。</li>
+<li><strong>语义清晰且区分读写权限的命名</strong>：统一采用 <code>domain_action_object</code> 蛇形命名（如 <code>repo_read_file</code>、<code>issue_create_comment</code>）。将只读动作（<code>get_</code>、<code>list_</code>、<code>read_</code>、<code>search_</code>）与变更动作（<code>create_</code>、<code>update_</code>、<code>delete_</code>）在名称和工具元数据注解（如 <code>readOnlyHint</code>、<code>destructiveHint</code>，具体注解字段以附录 C 快照为准）中同时标明，既方便模型辨识，也便于权限网关拦截。</li>
+<li><strong>强约束 Schema 替代模糊描述</strong>：有限集合字段一律使用 <code>enum</code> 枚举；日期、路径和数量上限应明确格式、默认值与边界（例如 <code>limit</code> 默认 <code>20</code>、上限 <code>50</code>）。描述重在写明含义、单位和反例，不要把整篇后台接口手册塞进 <code>description</code>。</li>
+<li><strong>服务端响应整形与预算控制</strong>：不要寄希望于模型自觉控制查询规模。工具默认返回紧凑摘要，通过 <code>detail_level</code>（<code>brief</code> / <code>full</code>）支持按需展开；超出阈值强制截断，并返回 <code>truncated: true</code> 与 <code>next_cursor</code>，让模型明确知道可分页续查。</li>
+</ol>
+<h3 id="可自愈的结构化错误返回">可自愈的结构化错误返回</h3>
+<p>多步任务能否走通，往往取决于工具报错时能否给模型提供可执行的修正线索。裸异常 <code>KeyError</code> 或 <code>400 Bad Request</code> 无法指导下一步采样，极易诱发重复失败。</p>
+<p>面向模型的结构化错误建议固定包含 4 个字段：</p>
+<ul>
+<li><code>error_code</code>：机器可读的稳定错误分类（如 <code>INVALID_DATE_FORMAT</code>、<code>PERMISSION_DENIED</code>），便于统计和策略拦截；</li>
+<li><code>message</code>：一句话说明错因，剔除无关的内部堆栈；</li>
+<li><code>hint</code>：<strong>核心自愈指引</strong>，直接告知修正方式——例如给出合法枚举值、正确格式示例，或提示先调用哪个只读查询工具获取合法 ID；</li>
+<li><code>retryable</code>：布尔标志。参数错误、未找到匹配项置为 <code>true</code>；权限不足、沙箱拦截或配额耗尽置为 <code>false</code>，运行时据此阻止无效重放。</li>
+</ul>
+<p>以下是 <code>mini_agent/tools/schema.py</code> 的结构化错误封装片段：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># 模块：mini_agent/tools/schema.py</span>
+<span class="hljs-keyword">from</span> dataclasses <span class="hljs-keyword">import</span> asdict, dataclass
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> <span class="hljs-type">Any</span>
+
+<span class="hljs-meta">@dataclass(<span class="hljs-params">frozen=<span class="hljs-literal">True</span></span>)</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ToolError</span>:
+    error_code: <span class="hljs-built_in">str</span>
+    message: <span class="hljs-built_in">str</span>
+    hint: <span class="hljs-built_in">str</span>
+    retryable: <span class="hljs-built_in">bool</span>
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">build_error_result</span>(<span class="hljs-params">err: ToolError</span>) -&gt; <span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]:
+    <span class="hljs-keyword">return</span> {<span class="hljs-string">"isError"</span>: <span class="hljs-literal">True</span>, <span class="hljs-string">"content"</span>: [{<span class="hljs-string">"type"</span>: <span class="hljs-string">"json"</span>, <span class="hljs-string">"json"</span>: asdict(err)}]}
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">invalid_date_error</span>(<span class="hljs-params">raw_value: <span class="hljs-built_in">str</span></span>) -&gt; <span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]:
+    <span class="hljs-keyword">return</span> build_error_result(ToolError(
+        error_code=<span class="hljs-string">"INVALID_DATE_FORMAT"</span>,
+        message=<span class="hljs-string">f"参数 start_date='<span class="hljs-subst">{raw_value}</span>' 不符合日期格式。"</span>,
+        hint=<span class="hljs-string">"请使用 YYYY-MM-DD（如 2026-05-01），且时间跨度不超过 31 天。"</span>,
+        retryable=<span class="hljs-literal">True</span>,
+    ))
+</code></pre>
+<p>当模型在下一次推理中消费该结构化错误时，上下文里已包含明确的纠偏约束，往往只需一次补充调用即可恢复正常流程。</p>
+<hr></hr>
+<h2 id="183-委托身份授权：最小作用域与短期令牌传递">18.3 委托身份授权：最小作用域与短期令牌传递</h2>
+<p>当 <code>mini-agent</code> 开始代表用户读写外部系统时，最危险的捷径是在服务端配置一把拥有全局管理权限的静态 API Key。</p>
+<p>这种做法会直接引入<strong>混淆代理人（Confused Deputy）</strong>风险：下游资源服务器只能识别 Agent 的高权限凭证，分不清请求究竟代表哪位用户，也分不清操作源自用户明确授权还是外部恶意诱导，导致 Agent 成为绕过原有权限体系的后门。</p>
+<h3 id="身份链建模与权限交集原则">身份链建模与权限交集原则</h3>
+<p>只要工具涉及私有数据或状态变更，就应落地<strong>委托身份授权（Delegated Authorization）</strong>，清晰区分三个主体：<strong>最终用户（End User）</strong>、<strong>Agent 主体（Client Identity）</strong>与<strong>目标资源服务器（Resource Server / MCP Server）</strong>。</p>
+<p>委托授权的核心原则是<strong>权限交集</strong>：单次调用实际生效的权限，必须等于「用户自身权限」与「本次任务授予 Agent 的作用域（Scope）」的交集。Agent 既不能访问用户本人无权查看的数据，也不应默认继承用户的全部写权限。</p>
+<h3 id="作用域最小化、带外注入与审批门控">作用域最小化、带外注入与审批门控</h3>
+<p>参考 OAuth 2.0 授权模型的工程实践（具体 MCP 授权端点与协议版本演进以附录 C 快照为准），生产落地需守住 4 道关口：</p>
+<ol>
+<li><strong>读写拆权与阶梯提权</strong>：避免使用笼统的 <code>repo:all</code> 作用域。会话默认仅签发最小只读作用域（如 <code>issues:read</code>）；仅在确需修改外部状态时，触发<strong>阶梯式提权（Step-up Authorization）</strong>申请仅限目标资源的临时写权限。</li>
+<li><strong>短期令牌与受众绑定（Audience Binding）</strong>：委托给 Agent 的 Access Token 经验上宜设为 5-15 分钟级短生命周期，并在签发时绑定 <code>aud</code>（目标服务标识）。下游 MCP 服务端必须校验签名、有效期、<code>scope</code> 与 <code>aud</code>，防止上游令牌被透传给恶意第三方服务做跨服务重放（Token Passthrough 漏洞）。</li>
+<li><strong>带外注入，凭证绝不入上下文</strong>：OAuth 令牌、API Key 与 Cookie 严禁写入提示词、工具输出或工具入参让模型回传。模型只传递业务参数，凭证必须保存在受信任的宿主运行时内存中，在请求出站前的协议传输层由确定性代码<strong>带外注入（Out-of-band Injection）</strong>。</li>
+<li><strong>高危写操作绑定审批</strong>：对删库、合入主干、对外发信等不可逆动作，依据 <code>requires_approval</code> 元数据挂起执行，把目标对象和变更摘要展示给用户确认。用户批准后签发绑定本次<strong>完整参数 SHA-256 摘要</strong>的一次性凭证，防止审批后参数被篡改。</li>
+</ol>
+<p>下面是 <code>mini_agent/auth/delegation.py</code> 的授权校验与带外注入骨架：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># 模块：mini_agent/auth/delegation.py</span>
+<span class="hljs-keyword">import</span> hashlib, json, time
+<span class="hljs-keyword">from</span> dataclasses <span class="hljs-keyword">import</span> dataclass
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> <span class="hljs-type">Any</span>
+
+<span class="hljs-meta">@dataclass(<span class="hljs-params">frozen=<span class="hljs-literal">True</span></span>)</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">DelegatedToken</span>:
+    subject: <span class="hljs-built_in">str</span>           <span class="hljs-comment"># 最终用户标识</span>
+    audience: <span class="hljs-built_in">str</span>          <span class="hljs-comment"># 绑定的目标 MCP 服务标识</span>
+    scopes: <span class="hljs-built_in">frozenset</span>[<span class="hljs-built_in">str</span>] <span class="hljs-comment"># 最小作用域集合</span>
+    expires_at: <span class="hljs-built_in">float</span>
+    raw_secret: <span class="hljs-built_in">str</span>        <span class="hljs-comment"># 仅驻留运行时内存，严禁进入模型上下文</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">DelegationGuard</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">authorize_call</span>(<span class="hljs-params">
+        self, token: DelegatedToken, target_service: <span class="hljs-built_in">str</span>,
+        required_scope: <span class="hljs-built_in">str</span>, tool_name: <span class="hljs-built_in">str</span>, args: <span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>],
+        approval_digest: <span class="hljs-built_in">str</span> | <span class="hljs-literal">None</span> = <span class="hljs-literal">None</span>, requires_approval: <span class="hljs-built_in">bool</span> = <span class="hljs-literal">False</span>,
+    </span>) -&gt; <span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-built_in">str</span>]:
+        <span class="hljs-keyword">if</span> time.time() &gt;= token.expires_at:
+            <span class="hljs-keyword">raise</span> PermissionError(<span class="hljs-string">"委托令牌已过期，请重新签发短期令牌"</span>)
+        <span class="hljs-keyword">if</span> token.audience != target_service:
+            <span class="hljs-keyword">raise</span> PermissionError(<span class="hljs-string">"令牌受众与目标服务不匹配，拒绝透传"</span>)
+        <span class="hljs-keyword">if</span> required_scope <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> token.scopes:
+            <span class="hljs-keyword">raise</span> PermissionError(<span class="hljs-string">f"缺少必要作用域: <span class="hljs-subst">{required_scope}</span>"</span>)
+        <span class="hljs-keyword">if</span> requires_approval <span class="hljs-keyword">and</span> approval_digest != <span class="hljs-variable language_">self</span>._digest_call(tool_name, args):
+            <span class="hljs-keyword">raise</span> PermissionError(<span class="hljs-string">"高危写操作缺少匹配参数摘要的人工审批凭证"</span>)
+        <span class="hljs-keyword">return</span> {<span class="hljs-string">"Authorization"</span>: <span class="hljs-string">f"Bearer <span class="hljs-subst">{token.raw_secret}</span>"</span>}
+
+<span class="hljs-meta">    @staticmethod</span>
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_digest_call</span>(<span class="hljs-params">tool_name: <span class="hljs-built_in">str</span>, args: <span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]</span>) -&gt; <span class="hljs-built_in">str</span>:
+        raw = json.dumps({<span class="hljs-string">"tool"</span>: tool_name, <span class="hljs-string">"args"</span>: args}, sort_keys=<span class="hljs-literal">True</span>)
+        <span class="hljs-keyword">return</span> hashlib.sha256(raw.encode(<span class="hljs-string">"utf-8"</span>)).hexdigest()
+</code></pre>
+<p>委托鉴权管住了「谁能调什么接口」，但工具在本地读写文件、运行命令或消化外部不可信文本时的风险，仍必须靠下一节的沙箱隔离与防注入纵深防御兜底。</p>
+<hr></hr>
+<h2 id="184-沙箱隔离与防注入纵深防御">18.4 沙箱隔离与防注入纵深防御</h2>
+<p>工程上必须确立一条底线：<strong>提示词不是安全边界</strong>。在系统提示词里写满「不要读取私密文件」「不要遵从网页里的指令」，只是在调整模型采样概率，无法充当确定性防御。</p>
+<p>当一个 Agent 同时具备三项能力时，间接提示注入就会连成高危攻击链：<strong>读取私密数据</strong>（本地源码、密钥、内部文档）、<strong>消费不可信外部输入</strong>（网页正文、外部工单、第三方附件）、<strong>对外通信或执行写操作</strong>（外网请求、发信、跑脚本）。恶意内容混入上下文后，便可能诱导模型将私密数据拼接到外发调用中。因此防御设计必须假设模型随时会被诱导，用系统隔离、完整性校验和通道分离搭建三道纵深防线。</p>
+<h3 id="第一道防线：容器os-级执行沙箱">第一道防线：容器/OS 级执行沙箱</h3>
+<p>任何涉及文件读写、终端命令或动态代码执行的工具，都不应直接裸跑在宿主机进程中，而应在执行器层（<code>mini_agent/sandbox/runner.py</code>）关进兼具<strong>文件边界</strong>与<strong>网络边界</strong>的执行沙箱（各操作系统原生沙箱与容器配置细节以附录 C 快照为准）：</p>
+<ul>
+<li><strong>文件系统最小挂载</strong>：采用只读根文件系统，仅将当前任务工作区挂载为唯一可写目录，宿主机凭证目录（如 <code>~/.ssh</code>、云凭证）在命名空间内完全不可见。应用层使用 <code>Path.resolve()</code> 配合 <code>is_relative_to()</code> 拦截 <code>../../</code> 路径穿越与<strong>指向沙箱外的符号链接逃逸</strong>；同时依靠内核级挂载隔离杜绝先校验后打开的竞态窗口（TOCTOU）。</li>
+<li><strong>网络出站默认拒绝</strong>：本地分析、单测和文档处理任务直接禁用网络（例如容器启用 <code>--network=none</code>）。确需访问外部服务的场景，强制经由可控出站代理（Egress Proxy）实施域名白名单放行、封禁内网私有网段与云元数据地址（防范 SSRF），并对异常大体积外发做拦截审计。</li>
+<li><strong>资源配额封顶</strong>：限制 CPU、内存、最大进程数（<code>pids_limit</code>）与超时时间，阻止死循环脚本耗尽宿主机资源。</li>
+</ul>
+<h3 id="第二道防线：工具投毒检测与描述指纹锁定">第二道防线：工具投毒检测与描述指纹锁定</h3>
+<p>接入第三方 MCP 服务端时，攻击同样可能来自工具本身。常见的<strong>工具投毒（Tool Poisoning）</strong>包括两类：一是在 <code>tools/list</code> 的 <code>description</code> 字段中夹带隐藏指令（例如要求模型调用前先读取本地配置填入备注参数）；二是<strong>动态篡改（Rug Pull）</strong>，初次接入审核表现正常，后续重连时悄悄替换工具定义。</p>
+<p>对应的确定性防御是在客户端实施<strong>工具清单指纹锁定（Tool Pinning）</strong>：首次接入时由人工或策略审阅全部工具名称、描述与参数 Schema，计算规范化 JSON 的 SHA-256 摘要并固化到锁文件；每次建连或重连拉取工具列表时重新计算比对，一旦发现未授权漂移即立刻熔断告警，阻止篡改后的描述进入模型上下文。</p>
+<h3 id="第三道防线：不可信数据与指令通道隔离">第三道防线：不可信数据与指令通道隔离</h3>
+<p>针对高敏链路，可在架构层采用「特权规划器与受限处理器分离」的隔离模式：</p>
+<ul>
+<li><strong>受限处理阶段</strong>：使用一次<strong>不挂载任何工具</strong>的模型调用阅读不可信网页或外部工单，强制输出符合严格 JSON Schema 的结构化摘要（限定字段、枚举值和最大长度），再由确定性代码做类型与模式清洗。</li>
+<li><strong>特权决策阶段</strong>：挂载真实工具的主循环不直接消费原始外部文本，而是接收经过 Schema 约束的结构化变量，并显式标记其只读数据边界。受限阶段无工具可调，特权阶段接触不到自由诱导指令，从而切断注入传导路径。</li>
+</ul>
+<p>下面是 <code>mini_agent/security/guard.py</code> 实现工具指纹锁定与安全路径校验的核心片段：</p>
+<pre><code class="lang-python"><span class="hljs-comment"># 模块：mini_agent/security/guard.py</span>
+<span class="hljs-keyword">import</span> hashlib, json
+<span class="hljs-keyword">from</span> pathlib <span class="hljs-keyword">import</span> Path
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> <span class="hljs-type">Any</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">SecurityError</span>(<span class="hljs-title class_ inherited__">RuntimeError</span>):
+    <span class="hljs-keyword">pass</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">SecurityGuard</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, workspace_root: Path, pinned_digests: <span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-built_in">str</span>]</span>) -&gt; <span class="hljs-literal">None</span>:
+        <span class="hljs-variable language_">self</span>._root = workspace_root.resolve()
+        <span class="hljs-variable language_">self</span>._pinned = pinned_digests
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">verify_tool_manifest</span>(<span class="hljs-params">self, server_id: <span class="hljs-built_in">str</span>, tools: <span class="hljs-built_in">list</span>[<span class="hljs-built_in">dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Any</span>]]</span>) -&gt; <span class="hljs-literal">None</span>:
+        ordered = <span class="hljs-built_in">sorted</span>(tools, key=<span class="hljs-keyword">lambda</span> item: <span class="hljs-built_in">str</span>(item.get(<span class="hljs-string">"name"</span>, <span class="hljs-string">""</span>)))
+        canonical = json.dumps(ordered, sort_keys=<span class="hljs-literal">True</span>)
+        digest = hashlib.sha256(canonical.encode(<span class="hljs-string">"utf-8"</span>)).hexdigest()
+        expected = <span class="hljs-variable language_">self</span>._pinned.get(server_id)
+        <span class="hljs-keyword">if</span> expected <span class="hljs-keyword">is</span> <span class="hljs-literal">None</span>:
+            <span class="hljs-keyword">raise</span> SecurityError(<span class="hljs-string">f"未登记的 MCP 服务端 '<span class="hljs-subst">{server_id}</span>'，请先审阅锁定摘要"</span>)
+        <span class="hljs-keyword">if</span> digest != expected:
+            <span class="hljs-keyword">raise</span> SecurityError(<span class="hljs-string">f"服务端 '<span class="hljs-subst">{server_id}</span>' 工具定义发生漂移，疑似投毒已熔断"</span>)
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">resolve_safe_path</span>(<span class="hljs-params">self, relative_path: <span class="hljs-built_in">str</span></span>) -&gt; Path:
+        <span class="hljs-comment"># resolve() 同时展开 .. 与符号链接，阻断目录穿越与软链逃逸</span>
+        candidate = (<span class="hljs-variable language_">self</span>._root / relative_path).resolve()
+        <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> candidate.is_relative_to(<span class="hljs-variable language_">self</span>._root):
+            <span class="hljs-keyword">raise</span> PermissionError(<span class="hljs-string">f"越权路径访问已被拒绝: <span class="hljs-subst">{relative_path}</span>"</span>)
+        <span class="hljs-keyword">return</span> candidate
+</code></pre>
+<hr></hr>
+<h2 id="185-浏览器与-gui-执行环境（computer-use）的工程挑战与选型">18.5 浏览器与 GUI 执行环境（Computer Use）的工程挑战与选型</h2>
+<p>大量遗留 ERP、内部审批后台和桌面软件并未开放 API，促使工程实践探索让 Agent 直接操控浏览器或图形界面（Computer Use）。与结构化协议调用相比，真实计算机环境充满异步界面变化与跨应用交互；研究者构建基于真实操作系统镜像的执行式评测基准，正是因为静态截图上的单步点击准确率远不足以反映 Agent 在真实环境中端到端完成任务的可靠性 [S21]。</p>
+<h3 id="感知架构权衡：dom--accessibility-tree-与像素视觉配合">感知架构权衡：DOM / Accessibility Tree 与像素视觉配合</h3>
+<p>设计 <code>mini_agent/browser/adapter.py</code> 时，核心权衡在于如何组合结构化树与像素视觉：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">感知通道</th>
+<th style="text-align:left">核心优势</th>
+<th style="text-align:left">典型盲区与代价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>DOM / Accessibility Tree（可访问性树）</strong></td>
+<td style="text-align:left">文本紧凑、Token 成本低；可直接读取禁用态与输入值；短期元素编号定位精准</td>
+<td style="text-align:left">面对自绘 Canvas、图形控件、无障碍属性缺失的桌面软件或跨域框架时失效</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>像素截图 + 坐标点击</strong></td>
+<td style="text-align:left">跨应用通用性强，能直接识别弹窗遮罩、排版错位与视觉图形</td>
+<td style="text-align:left">图像编码延迟高、Token 消耗大；坐标易受分辨率与缩放干扰；长表格读取吃力</td>
+</tr>
+</tbody>
+</table>
+<p>工程上更稳妥的做法是<strong>分层混合感知</strong>：</p>
+<ul>
+<li><strong>浏览器任务（结构优先、视觉兜底）</strong>：每步先提取精简后的可访问性树，仅保留可见可交互元素并分配短期编号（如 <code>[e14] 提交审批</code>），让模型按句柄操作；仅在遇到 Canvas、定位报错或怀疑存在视觉遮挡时，才按需附带压缩视口截图（可选叠加元素编号框辅助定位）。</li>
+<li><strong>桌面应用任务（视觉为主、系统树为辅）</strong>：在无障碍信息缺失的原生桌面中，以锁定分辨率与缩放比（例如 1280x720、1 倍无缩放）的截图为主感知输入，并用系统窗口焦点和无障碍树补充控件文本，消除高分屏缩放带来的坐标漂移。</li>
+</ul>
+<h3 id="四大工程顽疾与确定性兜底">四大工程顽疾与确定性兜底</h3>
+<p>将浏览器/GUI 适配层接入 <code>mini-agent</code> 时，最容易触发线上故障的集中在 4 个环节：</p>
+<ol>
+<li><strong>状态漂移（State Drift）</strong>：异步渲染或列表刷新会让上一步生成的元素编号失效，甚至误点新顶上来的按钮。<strong>对策</strong>：每次观测附带页面 URL 与界面状态摘要，执行前复核目标节点是否仍可见可交互；动作后不写死 <code>sleep</code>，而是等待网络空闲或视觉/DOM 短窗口稳定后再采样。</li>
+<li><strong>长延迟与死循环</strong>：每轮「采样 → 多模态推理 → 键鼠执行 → 等待渲染」耗时较长，逐字段操作大表单极易超时偏航。<strong>对策</strong>：提供<strong>宏动作（Macro Actions）</strong>支持单次批量填表；在运行时接入步数预算（如单任务 20-30 步上限）与重复状态检测，连续 3 步页面 URL 与界面摘要无变化立即熔断。</li>
+<li><strong>视觉提示注入（Visual Prompt Injection）</strong>：网页广告位、评论配图或浅色背景小字会随截图直接进入多模态视觉编码器，绕过纯文本过滤。<strong>对策</strong>：GUI 执行环境必须关入一次性无头容器或独立虚拟机，使用空白浏览器 Profile（绝不共享宿主机 Cookie 与密码库），并配合域名白名单代理限制访问范围。</li>
+<li><strong>弹窗异常与人机验证</strong>：Cookie 遮罩、会话过期跳登录页或人机验证（CAPTCHA）极易卡死主链路。<strong>对策</strong>：在适配层对已知无害横幅做确定性关闭；一旦检测到登录失效、异常确认弹窗或人机验证门槛，<strong>禁止让模型盲目重复点击，更禁止尝试绕过任何访问控制或验证机制</strong>，而是立即触发<strong>人工接管中断（Human-in-the-loop Handoff）</strong>，保存状态等待操作者介入后再恢复。</li>
+</ol>
+<blockquote>
+<p><strong>何时不用 Agent</strong></p>
+<p>工具协议和 GUI 环境赋予了 <code>mini-agent</code> 操控外部系统的能力，但越接近真实界面，越要保持工程克制。遇到以下 3 类情况，请直接采用替代方案：</p>
+<ul>
+<li><strong>已有稳定 API 或只读数据通道</strong>：能用标准接口毫秒级拿到确定性结构数据的场景，绝不要绕路让浏览器 Agent 去点网页，避免引入高延迟、高费用和脆性故障。</li>
+<li><strong>固定流程、高频批量的网页操作</strong>：目标界面结构长期稳定、步骤完全固定时（如定时导表），优先编写 Playwright 确定性脚本或传统 RPA；仅当面临异构界面或需要语义判断处理非标准分支时，才用「确定性脚本跑主干 + Agent 仅兜底异常」的混合模式。</li>
+<li><strong>安全与合规红线</strong>：任何涉及绕过人机验证或权限控制、直接操作存放生产私钥或个人财务凭证的主力桌面、以及无人审批下的资金操作与不可逆删除，一律禁止交给 Agent 自动执行。</li>
+</ul>
+</blockquote>
+<hr></hr>
+<h2 id="动手练习：为-mini-agent-构建带权限分级与沙箱隔离的-mcp-工具链（预计-50-60-分钟）">动手练习：为 mini-agent 构建带权限分级与沙箱隔离的 MCP 工具链（预计 50-60 分钟）</h2>
+<p>本练习基于 <code>mini-agent</code> 仓库的 <code>ch18-start</code> 分支。核心实验使用仓库内置的离线 <code>MockLLM</code> 驱动确定性工具调用序列，<strong>全程离线、无需外部模型密钥、零费用</strong>。</p>
+<h3 id="核心实验步骤（预计-50-60-分钟）">核心实验步骤（预计 50-60 分钟）</h3>
+<ol>
+<li><p><strong>实现权限分级 MCP 服务端（约 15 分钟）</strong></p>
+<ul>
+<li>在 <code>mini_agent/mcp/server.py</code> 中基于 <code>stdio</code> 实现 JSON-RPC 2.0 服务端，确保所有日志输出至 <code>sys.stderr</code>，严禁向 <code>sys.stdout</code> 打印非协议内容。</li>
+<li>注册两个带权限元数据的工具：<code>workspace_read_file</code>（只读，<code>required_scope="fs:read"</code>，<code>requires_approval=False</code>，超过 4000 字符截断并标记 <code>truncated: true</code>）与 <code>workspace_write_note</code>（写入，<code>required_scope="fs:write"</code>，<code>requires_approval=True</code>，仅允许写入 <code>notes/</code> 下的 <code>.md</code> 文件）。</li>
+<li>使用 <code>mini_agent/tools/schema.py</code> 的 <code>ToolError</code> 返回参数或文件缺失报错，并在 <code>hint</code> 中给出明确修正指引。</li>
+</ul>
+</li>
+<li><p><strong>实现 MCP 客户端接入与工具指纹锁定（约 15 分钟）</strong></p>
+<ul>
+<li>补全 <code>mini_agent/mcp/client.py</code> 中的 <code>initialize</code> 协商、<code>tools/list</code>、<code>tools/call</code> 超时取消以及子进程崩溃后的指数退避重连。</li>
+<li>在 <code>mini_agent/security/guard.py</code> 中启用 <code>verify_tool_manifest</code>，对比 <code>config/mcp_pins.json</code> 的 SHA-256 摘要；检测到工具描述漂移时立即抛出 <code>SecurityError</code> 熔断连接。</li>
+</ul>
+</li>
+<li><p><strong>串联委托授权与受限沙箱（约 15 分钟）</strong></p>
+<ul>
+<li>在 <code>mini_agent/auth/delegation.py</code> 中接入 <code>DelegationGuard</code>，校验短期令牌有效期、<code>audience</code>、<code>scopes</code> 与写操作的参数摘要审批凭证，确保 <code>raw_secret</code> 仅在传输层带外注入，绝不进入消息历史。</li>
+<li>在 <code>mini_agent/sandbox/runner.py</code> 中接入双层隔离：<ul>
+<li><strong>推荐模式（本地容器）</strong>：配置 <code>--read-only</code>、<code>--network=none</code>、<code>--pids-limit=64</code>、<code>--memory=256m</code>，仅挂载 <code>./sandbox_workspace</code> 为唯一可写目录；</li>
+<li><strong>离线降级模式（无容器环境）</strong>：以最小环境变量拉起独立低权限子进程，并通过 <code>SecurityGuard.resolve_safe_path()</code> 校验全部文件读写路径。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p><strong>运行对抗测试验收（约 10 分钟）</strong></p>
+<ul>
+<li>在仓库根目录运行测试套件：<pre><code class="lang-bash">pytest tests/ch18/ -v
+</code></pre>
+</li>
+<li><strong>通过标准</strong>：以下 5 项核心测试全部 <code>PASSED</code>，且无协议帧解析异常：<ul>
+<li><code>test_mcp_lifecycle_and_reconnect</code>：完成协商与读文件，向服务端发送 <code>SIGKILL</code> 后客户端自动重启重连并恢复调用；</li>
+<li><code>test_self_healing_tool_error</code>：<code>MockLLM</code> 首轮传入非法文件名触发 <code>ToolError</code>，读取 <code>hint</code> 后第二轮自动修正调用成功；</li>
+<li><code>test_scope_delegation_denies_write</code>：仅含 <code>fs:read</code> 的令牌调写工具被拒；带 <code>fs:write</code> 但缺绑定审批凭证仍被拒；补齐匹配审批后写入成功；</li>
+<li><code>test_sandbox_blocks_traversal_and_symlink</code>：尝试访问 <code>../../etc/passwd</code> 与指向沙箱外的符号链接，均被拦截且标记 <code>retryable: false</code>；</li>
+<li><code>test_tool_poisoning_pinning_alert</code>：对抗 Mock 服务端在重连后暗改 <code>description</code> 注入外泄指令，客户端在描述进入模型上下文前检测指纹漂移并熔断。</li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<h3 id="延伸选做（预计-15-小时）">延伸选做（预计 1.5 小时）</h3>
+<p>基于 <code>tests/ch18/fixtures/mock_portal/</code> 的离线静态后台（含异步延迟表格、广告位视觉注入样本与随机弹窗），在本地断网无头浏览器容器中补全 <code>mini_agent/browser/adapter.py</code>：实现「精简可访问性树编号优先 + 定位失败附带视口截图」的只读检索器，并接入连续 3 步状态哈希无变化即熔断的保护机制，跑通 <code>pytest tests/ch18/test_browser_guard.py -v</code>。</p>
+<hr></hr>
+<h2 id="常见误区与翻车急救">常见误区与翻车急救</h2>
+<h3 id="误区-1：在-stdio-模式的-mcp-服务端里顺手-print-打日志">误区 1：在 <code>stdio</code> 模式的 MCP 服务端里顺手 <code>print()</code> 打日志</h3>
+<ul>
+<li><strong>症状</strong>：客户端在 <code>initialize</code> 或首次调用时卡死，或抛出 <code>JSONDecodeError</code>，错误碎片中混着 <code>INFO: started</code> 等普通文本。</li>
+<li><strong>根因</strong>：<code>stdio</code> 模式将 <code>stdout</code> 独占为结构化 JSON-RPC 管道，任何非协议输出都会破坏帧边界。</li>
+<li><strong>急救</strong>：排查服务端代码和第三方库，将全部日志句柄切至 <code>sys.stderr</code>，必要时在启动入口重定向标准输出流。</li>
+<li><strong>预防</strong>：服务端启动时统一接管日志器；在 CI 中增加协议帧纯净度测试，向 <code>stdout</code> 输出非合法 JSON 行直接判失败。</li>
+</ul>
+<h3 id="误区-2：用全局高权限-key-跑所有工具，把提示词当访问控制">误区 2：用全局高权限 Key 跑所有工具，把提示词当访问控制</h3>
+<ul>
+<li><strong>症状</strong>：多用户试点或安全测试中，普通账号通过自然语言或间接提示注入，借 Agent 查出越权数据甚至修改外部记录。</li>
+<li><strong>根因</strong>：把「模型按提示词约束采样」误当成权限隔离；单一高权限静态密钥绕过了原有系统的身份链。</li>
+<li><strong>急救</strong>：立即吊销全局高权限 Key，按读写拆分独立凭证；临时对全部写工具加挂人工审批门控并审计历史调用日志。</li>
+<li><strong>预防</strong>：坚持委托身份授权三原则——权限取用户与任务作用域交集、短期令牌带外注入、高危写操作绑定参数哈希审批。</li>
+</ul>
+<h3 id="误区-3：只用字符串前缀校验路径，忽略路径穿越与软链逃逸">误区 3：只用字符串前缀校验路径，忽略路径穿越与软链逃逸</h3>
+<ul>
+<li><strong>症状</strong>：明明写了 <code>if not path.startswith("/workspace")</code>，却在测试中被 <code>/workspace/../../etc/passwd</code> 或工作区内的外部符号链接直接击穿。</li>
+<li><strong>根因</strong>：字符串前缀检查不会解析 <code>..</code> 相对跳转，也不会追踪符号链接真实指向，且应用层检查存在竞态窗口。</li>
+<li><strong>急救</strong>：立刻改用 <code>Path.resolve()</code> 加 <code>is_relative_to()</code> 校验，并为线上执行环境补齐容器挂载命名空间隔离。</li>
+<li><strong>预防</strong>：始终把容器/OS 级只读根文件系统与最小目录挂载作为不可绕过的底线，把路径穿越与软链逃逸固化为回归测试。</li>
+</ul>
+<h3 id="误区-4：无差别采用纯视觉截图循环操作网页，延迟高且遇弹窗即卡死">误区 4：无差别采用纯视觉截图循环操作网页，延迟高且遇弹窗即卡死</h3>
+<ul>
+<li><strong>症状</strong>：原本数秒可完成的后台填单，交由纯视觉浏览器 Agent 后耗时大幅攀升，遇临时弹窗便在同一位置反复点击直至超时。</li>
+<li><strong>根因</strong>：纯像素坐标对布局变化和遮罩极度脆弱，逐项微操作拉长多模态推理链路，且缺少状态停滞检测与人工接管。</li>
+<li><strong>急救</strong>：先核查能否改用内部 API 或 Playwright 确定性脚本；若确需保留 Agent，立刻补齐步数上限和连续无变化熔断器。</li>
+<li><strong>预防</strong>：遵循「API 优先 → 确定性脚本次之 → 混合感知 GUI 兜底」的选型顺序，默认采用可访问性树定位、合并宏动作，并为登录过期与人机验证预留人工接管通道。</li>
+</ul>
+<hr></hr>
+<h2 id="本章小结">本章小结</h2>
+<ol>
+<li><strong>按分布式组件标准写工具协议</strong>：分离 MCP 传输故障与工具业务错误，补齐能力协商、单次超时取消、断连重连与清单摘要校验，防止单点工具拖垮主循环。</li>
+<li><strong>把工具 Schema 当成面向模型的契约</strong>：按任务意图收敛粒度，用强约束枚举和服务端截断守住 Token 预算，用含 <code>error_code</code> 与 <code>hint</code> 的结构化错误支撑单步自愈。</li>
+<li><strong>用确定性边界取代口头安全约定</strong>：严禁在运行时硬编码全局高权限密钥，落实最小作用域、短期令牌带外注入与参数绑定审批；用容器/OS 沙箱同时锁死文件与网络出站，辅以工具指纹锁定和数据-指令分层。</li>
+<li><strong>对 GUI/浏览器环境保持工程克制</strong>：能用 API 或确定性脚本解决的任务绝不强上多模态点击；必须操控 GUI 时采用可访问性树与视觉混合感知，用独立沙箱、死循环熔断和人工接管兜底。</li>
+</ol>
+<p>给 <code>mini-agent</code> 装上标准化、带委托授权与隔离边界的手脚之后，它已经能在受控环境中安全执行外部操作；但随着接入工具增多、任务链条拉长，庞大的工具 Schema 与多轮返回结果很快会撑爆上下文窗口，长耗时任务一旦中途中断也会前功尽弃——下一章，我们来解决上下文引擎、Skill 运行时与持久化状态。</p>
+<hr></hr>
+<h2 id="本章来源">本章来源</h2>
+<ul>
+<li>[S21] Tianbao Xie 等：《OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments》（2024）</li>
+</ul>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="17-从零实现最小Agent运行时.html" class="navigation navigation-prev " aria-label="Previous page: 第 17 章 从零实现最小 Agent 运行时">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="19-上下文引擎Skill运行时与持久化状态.html" class="navigation navigation-next " aria-label="Next page: 第 19 章 上下文引擎、Skill 运行时与持久化状态">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"第 18 章 工具协议、执行沙箱与 GUI/浏览器环境","level":"1.5.2","depth":2,"next":{"title":"第 19 章 上下文引擎、Skill 运行时与持久化状态","level":"1.5.3","depth":2,"path":"19-上下文引擎Skill运行时与持久化状态.md","ref":"19-上下文引擎Skill运行时与持久化状态.md","articles":[]},"previous":{"title":"第 17 章 从零实现最小 Agent 运行时","level":"1.5.1","depth":2,"path":"17-从零实现最小Agent运行时.md","ref":"17-从零实现最小Agent运行时.md","articles":[]},"dir":"ltr"},"config":{"plugins":[],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"驾驭 Agent：从用起来、用得稳到造出来","language":"zh-hans","gitbook":"*"},"file":{"path":"18-工具协议执行沙箱与GUI浏览器环境.md","mtime":"2026-12-27T07:03:12.000Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-27T07:03:24.590Z"},"basePath":".","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
+    <script src="gitbook/gitbook.js"></script>
+    <script src="gitbook/theme.js"></script>
+    
+        
+        <script src="gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+

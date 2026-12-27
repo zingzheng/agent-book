@@ -1,0 +1,1086 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <title>第 10 章 上下文工程实战 · 驾驭 Agent：从用起来、用得稳到造出来</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="HonKit 6.2.2">
+        
+        
+        
+    
+    <link rel="stylesheet" href="gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="11-工具接入CLI现有工具链与MCP.html" />
+    
+    
+    <link rel="prev" href="09-模型选型成本控制与使用边界.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book honkit-cloak">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="./">
+            
+                <a href="./">
+            
+                    
+                    Introduction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2" data-path="00-前言.html">
+            
+                <a href="00-前言.html">
+            
+                    
+                    前言
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3" data-path="part1-intro.html">
+            
+                <a href="part1-intro.html">
+            
+                    
+                    第一部分 基础：用起来
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.1" data-path="01-选对帮手5分钟做成第一件事.html">
+            
+                <a href="01-选对帮手5分钟做成第一件事.html">
+            
+                    
+                    第 1 章 选对帮手，5 分钟做成第一件事
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2" data-path="02-把话说到它能干活跑偏了怎么救.html">
+            
+                <a href="02-把话说到它能干活跑偏了怎么救.html">
+            
+                    
+                    第 2 章 把话说到它能干活，跑偏了怎么救
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3" data-path="03-喂材料文档照片表格与语音.html">
+            
+                <a href="03-喂材料文档照片表格与语音.html">
+            
+                    
+                    第 3 章 喂材料：文档、照片、表格与语音
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.4" data-path="04-让它查证并把结果改到体面交付.html">
+            
+                <a href="04-让它查证并把结果改到体面交付.html">
+            
+                    
+                    第 4 章 让它查证，并把结果改到体面交付
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.5" data-path="05-日常实战工作生活与学习全流程.html">
+            
+                <a href="05-日常实战工作生活与学习全流程.html">
+            
+                    
+                    第 5 章 日常实战：工作、生活与学习全流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.6" data-path="06-教它你的习惯偏好模板与共享.html">
+            
+                <a href="06-教它你的习惯偏好模板与共享.html">
+            
+                    
+                    第 6 章 教它你的习惯：偏好、模板与共享
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.7" data-path="07-让它替你盯着办与安全底线.html">
+            
+                <a href="07-让它替你盯着办与安全底线.html">
+            
+                    
+                    第 7 章 让它替你盯着办与安全底线
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.8" data-path="part1-outro.html">
+            
+                <a href="part1-outro.html">
+            
+                    
+                    基础篇毕业验收清单与跨层跃迁评估
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4" data-path="part2-intro.html">
+            
+                <a href="part2-intro.html">
+            
+                    
+                    第二部分 进阶：用得稳
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.1" data-path="08-Agent工作机制与排错全图.html">
+            
+                <a href="08-Agent工作机制与排错全图.html">
+            
+                    
+                    第 8 章 Agent 工作机制与排错全图
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2" data-path="09-模型选型成本控制与使用边界.html">
+            
+                <a href="09-模型选型成本控制与使用边界.html">
+            
+                    
+                    第 9 章 模型选型、成本控制与使用边界
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="1.4.3" data-path="10-上下文工程实战.html">
+            
+                <a href="10-上下文工程实战.html">
+            
+                    
+                    第 10 章 上下文工程实战
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4" data-path="11-工具接入CLI现有工具链与MCP.html">
+            
+                <a href="11-工具接入CLI现有工具链与MCP.html">
+            
+                    
+                    第 11 章 工具接入：CLI、现有工具链与 MCP
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5" data-path="12-Skill工程与团队资产共享.html">
+            
+                <a href="12-Skill工程与团队资产共享.html">
+            
+                    
+                    第 12 章 Skill 工程与团队资产共享
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.6" data-path="13-记忆设计与知识治理.html">
+            
+                <a href="13-记忆设计与知识治理.html">
+            
+                    
+                    第 13 章 记忆设计与知识治理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.7" data-path="14-委派与多Agent协作.html">
+            
+                <a href="14-委派与多Agent协作.html">
+            
+                    
+                    第 14 章 委派与多 Agent 协作
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.8" data-path="15-安全数据合规与轻量评测.html">
+            
+                <a href="15-安全数据合规与轻量评测.html">
+            
+                    
+                    第 15 章 安全、数据合规与轻量评测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.9" data-path="16-毕业作品分阶段组装个人Agent系统.html">
+            
+                <a href="16-毕业作品分阶段组装个人Agent系统.html">
+            
+                    
+                    第 16 章 毕业作品：分阶段组装你的个人（或小团队）Agent 系统
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.10" data-path="part2-outro.html">
+            
+                <a href="part2-outro.html">
+            
+                    
+                    进阶篇毕业验收清单与高阶篇准入评估
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5" data-path="part3-intro.html">
+            
+                <a href="part3-intro.html">
+            
+                    
+                    第三部分 高阶：造出来
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.1" data-path="17-从零实现最小Agent运行时.html">
+            
+                <a href="17-从零实现最小Agent运行时.html">
+            
+                    
+                    第 17 章 从零实现最小 Agent 运行时
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2" data-path="18-工具协议执行沙箱与GUI浏览器环境.html">
+            
+                <a href="18-工具协议执行沙箱与GUI浏览器环境.html">
+            
+                    
+                    第 18 章 工具协议、执行沙箱与 GUI/浏览器环境
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.3" data-path="19-上下文引擎Skill运行时与持久化状态.html">
+            
+                <a href="19-上下文引擎Skill运行时与持久化状态.html">
+            
+                    
+                    第 19 章 上下文引擎、Skill 运行时与持久化状态
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.4" data-path="20-长期记忆系统实现与检索评测.html">
+            
+                <a href="20-长期记忆系统实现与检索评测.html">
+            
+                    
+                    第 20 章 长期记忆系统实现与检索评测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.5" data-path="21-多Agent编排与跨系统协议.html">
+            
+                <a href="21-多Agent编排与跨系统协议.html">
+            
+                    
+                    第 21 章 多 Agent 编排与跨系统协议
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.6" data-path="22-评测基础设施与脚手架演化.html">
+            
+                <a href="22-评测基础设施与脚手架演化.html">
+            
+                    
+                    第 22 章 评测基础设施与脚手架演化
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.7" data-path="23-生产可靠性纵深安全与成本工程.html">
+            
+                <a href="23-生产可靠性纵深安全与成本工程.html">
+            
+                    
+                    第 23 章 生产可靠性、纵深安全与成本工程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.8" data-path="24-前沿架构自演化与生产级交付.html">
+            
+                <a href="24-前沿架构自演化与生产级交付.html">
+            
+                    
+                    第 24 章 前沿架构、自演化与生产级交付
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.9" data-path="part3-outro.html">
+            
+                <a href="part3-outro.html">
+            
+                    
+                    高阶篇毕业验收清单（生产就绪检查表）
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6" >
+            
+                <span>
+            
+                    
+                    附录
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.1" data-path="appendix-a-术语表.html">
+            
+                <a href="appendix-a-术语表.html">
+            
+                    
+                    附录 A 术语表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2" data-path="appendix-b-模板集.html">
+            
+                <a href="appendix-b-模板集.html">
+            
+                    
+                    附录 B 模板集：可直接复制的卡片与检查清单
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3" data-path="appendix-c-快照地图.html">
+            
+                <a href="appendix-c-快照地图.html">
+            
+                    
+                    附录 C 工具、模型与框架快照地图（冷热分离区）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4" data-path="appendix-d-来源台账.html">
+            
+                <a href="appendix-d-来源台账.html">
+            
+                    
+                    附录 D 参考来源库与核实状态台账
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5" data-path="appendix-e-跃迁速查.html">
+            
+                <a href="appendix-e-跃迁速查.html">
+            
+                    
+                    附录 E 跨层跃迁前置技能速查卡
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            本书使用 HonKit 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="." >第 10 章 上下文工程实战</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="第-10-章-上下文工程实战">第 10 章 上下文工程实战</h1>
+<h2 id="本章要解决的问题">本章要解决的问题</h2>
+<p>上一章我们解决了模型选型、成本上限与使用边界的问题。但在工程实践里，选对模型、管住账单后，你很快会撞上第二堵墙：上下文窗口还空着一大半，长任务跑到中途质量却断崖下跌。</p>
+<p>看一个典型卡壳场景（合成示例）：周五下午，你让编程 Agent 重构一套跨 12 个模块的权限校验代码。前 20 分钟它思路清晰，迅速查出 2 处隐蔽的循环依赖。可推进到 1.5 小时、对话堆满 30 多轮文件读取、报错栈和试探补丁后，问题接连冒头——它违背了开局写死的「不得修改公开接口签名」约束，甚至把 1 小时前已经回滚的旧实现又写回来。你看了一眼状态栏：窗口只用了一半多，远未触顶。</p>
+<p>这不是模型能力突然退化，而是你把上下文窗口当成了只进不出的仓库，没有做上下文工程管理。要让 Agent 在跨小时的复杂任务里稳住输出，关键不在继续换更大的窗口，而在管好进出窗口的每一份信息。</p>
+<p><strong>读完本章，你能做到：</strong></p>
+<ol>
+<li>把上下文窗口当作有限的注意力预算管理，凭早期征兆识别上下文腐化与污染。</li>
+<li>综合运用按需筛选、首尾排布、阶段压缩与外部状态文件（<code>plan.md</code>、<code>progress.md</code>），以接力方式推进跨小时多文件任务。</li>
+<li>划清直接搜索工具与向量 RAG 的工程边界，不在代码库和结构化文档上盲目堆砌重型检索设施。</li>
+</ol>
+<h2 id="101-上下文不是仓库，是有限注意力预算">10.1 上下文不是仓库，是有限注意力预算</h2>
+<p><strong>结论先行：窗口标称容量不等于有效工作区间；每多塞进一份无关信息，都在稀释模型对关键约束的注意力 [S06]。</strong></p>
+<p>先给核心术语定界。<strong>上下文工程（Context Engineering）</strong>是指在 Agent 执行每一步时，有意识地筛选、排布、压缩与更新进入模型窗口的全部信息（系统指令、工具定义、历史消息与检索结果），以尽量小且高信噪比的 Token 集合换取高决策质量的工程做法 [S06]。它关注的是整条多轮执行轨迹上的信息流，而不只是单句提示词措辞。</p>
+<p>参数表里常见的「支持数十万 Token」很容易让人产生错觉，以为不触顶就尽管往里塞（各模型窗口容量与成本档位以附录 C 快照为准）。第 9 章已经讨论了长上下文对计费与缓存的影响，本章聚焦另一层更隐蔽的代价——<strong>注意力衰减</strong>。</p>
+<p>2 项机制决定了上下文必须精打细算：</p>
+<ul>
+<li><strong>上下文腐化（Context Rot）</strong>：随着上下文 Token 数量增长，模型准确召回细节并保持推理一致性的能力会逐步下降 [S06]。主流模型基于 Transformer 架构，自注意力需在窗口内各 Token 间计算关联；长度拉长后，注意力权重被大量低价值文本摊薄，且训练分布中短中程有效依赖远多于超长程样本，导致精度随长度衰减 [S06]。</li>
+<li><strong>中段迷失（Lost in the Middle）</strong>：实证研究表明，模型对长上下文的利用呈 U 型曲线——位于开头和末尾的信息召回率较高，而被埋在中段的内容准确率显著下滑 [S07]。在多轮任务里，开局定下的硬约束一旦被后续几十轮日志推到中段，它在推理时的实际权重就会骤降。</li>
+</ul>
+<p>盯紧下面 4 个<strong>上下文腐化与污染的早期征兆</strong>，不要等到任务失控才发现：</p>
+<table>
+<thead>
+<tr>
+<th>早期征兆</th>
+<th>典型表现</th>
+<th>背后机制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>约束遗忘</td>
+<td>改动明令禁动的目录，或破坏既定接口兼容</td>
+<td>核心规则被推入中段，注意力权重不足 [S07]</td>
+</tr>
+<tr>
+<td>循环试错</td>
+<td>反复提出前几轮已证伪的补丁方案</td>
+<td>有效记忆衰退，或旧尝试残留牵引生成</td>
+</tr>
+<tr>
+<td>事实串台</td>
+<td>引用已删除的符号，或混淆模块 A 与模块 B 的配置</td>
+<td>新旧版本片段共存，信息互相干扰</td>
+</tr>
+<tr>
+<td>回答变空</td>
+<td>不再指向具体文件与行号，转而给泛泛建议</td>
+<td>高价值线索被噪音淹没，召回精度下降 [S06]</td>
+</tr>
+</tbody>
+</table>
+<p>一旦同时出现 2 条以上征兆，说明当前窗口已越过有效工作区。继续往里追加解释只会进一步降低信噪比，应立即转入筛选、压缩或清理。</p>
+<h2 id="102-信息筛选、排布与压缩：把注意力花在刀刃上">10.2 信息筛选、排布与压缩：把注意力花在刀刃上</h2>
+<p><strong>结论先行：管好注意力预算靠 3 个动作——进门前按需筛选，进门后守住首尾排布，跑久后分级压缩，而不是等窗口爆满再补救。</strong></p>
+<h3 id="筛选：从「全量预装」转向「按需加载」">筛选：从「全量预装」转向「按需加载」</h3>
+<p>处理多文件项目时，常见误区是开局把十几个源码文件整份贴入对话。更稳的做法是<strong>按需加载（Just-in-time Retrieval）</strong> [S06]：初始只给轻量「地图」——目录结构、核心入口路径、数据契约与测试命令；推进到具体步骤时，再让 Agent 用工具读取当前所需的局部代码或日志 [S06]。判断准则很简单：信息体积越大、本轮用到的概率越低，越应推迟进窗。</p>
+<h3 id="排布：顺应-u-型注意力，守住首尾高地">排布：顺应 U 型注意力，守住首尾高地</h3>
+<p>既然长上下文两端的利用率显著高于中段 [S07]，信息排布就该分区设计：</p>
+<ul>
+<li><strong>头部放高稳定硬约束</strong>：任务目标、改动边界（改什么、不改什么）与架构红线。</li>
+<li><strong>中段尽量薄、用完即清</strong>：早期探索过程、已确认的背景说明与旧工具返回。</li>
+<li><strong>尾部放高相关即时状态</strong>：当前子步骤目标、最新报错摘要与刚核对的接口签名。</li>
+</ul>
+<p>切忌把「禁止全表扫描」「必须兼容旧路由」这类致命规则夹在几百行需求描述的中间段落。将红线拎到头部，并在切换步骤时把当前验收标准置尾，规则违背率会明显下降。</p>
+<h3 id="压缩：工具输出清理、自动压缩与手动摘要">压缩：工具输出清理、自动压缩与手动摘要</h3>
+<p><strong>上下文压缩（Compaction）</strong>是指在历史逼近有效注意力边界时，将前序交互浓缩为紧凑摘要并丢弃冗余原文，以腾出工作空间的机制 [S06]。动手压缩前，先动风险最低的第一刀：<strong>工具输出清理（Tool Result Clearing）</strong> [S06]。长对话里占空间最大的往往不是问答本身，而是早期拉出来的整份构建日志、大段 JSON 或整文件内容；结论确认后清除原始输出，几乎不损伤后续判断 [S06]。</p>
+<p>当对话历史本身也已拉长，需在「自动压缩」与「手动阶段摘要」间权衡：</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>自动压缩（Auto-compaction）</th>
+<th>手动阶段摘要（Manual Checkpoint）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>触发方式</td>
+<td>窗口逼近阈值时由系统自动总结 [S06]</td>
+<td>在任务里程碑主动收口并人工核对</td>
+</tr>
+<tr>
+<td>核心优势</td>
+<td>无感续航、不打断节奏、省心</td>
+<td>硬约束、边界条件与排雷结论由你把关，保真度高</td>
+</tr>
+<tr>
+<td>主要风险</td>
+<td>难以识别哪条隐性约束最致命，易磨平报错行号和已排除方案 [S06]</td>
+<td>需主动切分里程碑，每次多花 2-3 分钟审校</td>
+</tr>
+<tr>
+<td>适用场景</td>
+<td>探索调研、单模块小改、可快速回滚的试错</td>
+<td>跨小时重构、多文件联调、强约束生产改动</td>
+</tr>
+</tbody>
+</table>
+<p>经验上不要等窗口快满才被动压缩；每完成 1 个可验证阶段或察觉腐化苗头时，主动收口最省返工成本。</p>
+<h2 id="103-用外部状态文件接力：从-planmd-到-progressmd">10.3 用外部状态文件接力：从 <code>plan.md</code> 到 <code>progress.md</code></h2>
+<p><strong>结论先行：跨小时长任务别指望一条对话撑到底；把计划、决策与进度写进磁盘上的结构化文件，拆成多棒轻装接力，才能稳住质量 [S06]。</strong></p>
+<p>这一做法称为<strong>结构化笔记（Structured Note-taking）</strong>：让 Agent 在执行中定期把关键状态写入窗口之外的持久文件，在后续阶段或新会话中按需读回 [S06]。它把易腐化的对话记忆转化为可审查、可版本控制、可随时续跑的外部状态。</p>
+<p>多数工程任务无需重型数据库，2 份纯 Markdown 文件就够用：</p>
+<ol>
+<li><strong><code>plan.md</code>（低频变更，定方向与红线）</strong>：写清最终目标、禁改范围、架构不变量，以及拆好的 2-4 个子阶段与验收命令。</li>
+<li><strong><code>progress.md</code>（高频更新，定现状与排雷）</strong>：每完成 1 个阶段就覆写更新，涵盖当前阶段、已改并验证通过的文件、<strong>已验证走不通的死路</strong>，以及下一棒入口。</li>
+</ol>
+<p>其中「已排除死路」最容易漏写，但最值钱——不把失败原因落盘，下一棒新会话常会按相同直觉把坑再踩一遍。下面是可直接复用的 <code>progress.md</code> 模板（合成示例）：</p>
+<pre><code class="lang-markdown"><span class="hljs-section"># 任务进度：认证中间件重构（合成示例）</span>
+<span class="hljs-bullet">-</span> 当前阶段：阶段 2 / 4（替换令牌校验器）
+<span class="hljs-bullet">-</span> 硬约束：公开 HTTP 响应字段不变；兼容旧版会话 Cookie
+
+<span class="hljs-section">## 已完成（单测已过）</span>
+<span class="hljs-bullet">-</span> <span class="hljs-code">`src/auth/parser.ts`</span>：抽离请求头解析并补边界测试
+
+<span class="hljs-section">## 已排除死路（勿重试）</span>
+<span class="hljs-bullet">-</span> 复用旧版同步缓存接口会触发并发锁超时，已放弃
+
+<span class="hljs-section">## 下一棒入口与验收</span>
+<span class="hljs-bullet">-</span> 改 <span class="hljs-code">`src/auth/verifier.ts`</span> 与 <span class="hljs-code">`src/auth/types.ts`</span>
+<span class="hljs-bullet">-</span> 验收：<span class="hljs-code">`npm test -- auth`</span> 全部通过且无类型告警
+</code></pre>
+<p>配齐这 2 份文件后，按「<strong>3 步接力协议</strong>」运转：</p>
+<ol>
+<li><strong>阶段收尾落盘</strong>：完成子目标并跑通检查后，让 Agent 按实测结果更新 <code>progress.md</code>；你花 1 分钟核对硬约束与排雷记录有没有漏写。</li>
+<li><strong>清空重开会话</strong>：关闭旧会话，把过去几十轮的搜索轨迹、报错输出和废弃草稿留在旧记录里。</li>
+<li><strong>最小上下文重启</strong>：新会话只喂入 <code>plan.md</code>、<code>progress.md</code> 与本阶段直接相关的 1-3 个目标路径。窗口回到极短状态，约束在头、当前任务在尾，正好落在模型注意力最佳区间 [S07]。</li>
+</ol>
+<p>在作者的个人 Agent 系统中处理跨半天的多模块重构时，早年一条对话跑到黑，往往在第 2 小时就出现「改完模块 C 却悄悄破坏模块 A 约定」的返工；改成每过 1 个阶段就落盘 <code>progress.md</code> 并换新会话后，每棒对话都保持低噪音，返工显著减少，即使中途被打断，隔天也能靠这 2 份文件在几分钟内无损接上。</p>
+<h2 id="104-隔离与清理：阻断失败尝试的上下文污染">10.4 隔离与清理：阻断失败尝试的上下文污染</h2>
+<p><strong>结论先行：比上下文过长更危险的，是失败尝试与过期假设留在历史中持续干扰判断；一旦发生污染，原地追问只会让偏差越滚越大。</strong></p>
+<p>先给现象定界。<strong>上下文污染（Context Pollution）</strong>是指过期的需求描述、被否决的设计草稿、冗长报错栈或错误推论残留在窗口中，持续干扰后续推理与生成概率的现象。</p>
+<p>从机制上看，模型不会把前文自动「划掉作废」。只要前面仍堆着废弃方案的代码和 3 轮报错日志，这些高度相似的 Token 在自注意力计算中就会继续分走权重，提高模型复现旧结构或在错误前提上继续打补丁的概率。这就是为什么越在翻车对话里反复强调「别用刚才那个方案」，新代码里越容易混进旧方案的影子。</p>
+<p>面对污染，采用 3 条工程隔离手段：</p>
+<ol>
+<li><strong>受挫即分叉，不在原地拉锯</strong>：设一条操作纪律——同一思路连试 2-3 轮仍未收敛，或确认前提假设已错，立刻停止原地纠偏。只把「为什么不通」写成 1 句话记入 <code>progress.md</code>，回滚到分叉前节点或重开会话。</li>
+<li><strong>用独立子会话隔离高噪音探索</strong>：排障或摸底陌生仓库往往要翻几十个文件、筛几百行日志。把这类调研交给独立临时会话或子 Agent，要求它只返回 200-500 字的结构化结论（路径、关键符号、根因），主会话只吸收干净结论，把海量排查噪音锁在外面 [S06]。</li>
+<li><strong>切子任务前做 30 秒卫生检查</strong>：快速确认 3 件事——旧报错栈是否还在窗内、已变更的旧需求是否仍挂在前文、临时调试代码是否已从工作区和上下文同步清净。</li>
+</ol>
+<blockquote>
+<p><strong>何时不用 Agent：这些场景别拿上下文工程硬扛</strong></p>
+<p>上下文工程解决的是「该用 Agent 时怎么让它稳」，但遇到下面 3 类红线场景，请直接换确定性工具：</p>
+<ul>
+<li><strong>红线 1：规则完全确定的批量检索、格式化或机械重构</strong>（全仓重命名符号、按正则抽日志、批量转 JSON）。<strong>替代方案</strong>：直接用 <code>rg</code>、<code>ast-grep</code>、<code>jq</code>、IDE 重构器或十几行脚本，执行快、结果可重复、零注意力漂移。</li>
+<li><strong>红线 2：你已明确知道改哪几行的小改动</strong>（修拼写、调单个配置阈值）。<strong>替代方案</strong>：自己 1 分钟改完；为 5 行改动构造背景再审 Diff，纯属负收益。</li>
+<li><strong>红线 3：含高敏凭据或强审计要求的生产变更</strong>（直连改生产库、核对密钥、批量调线上权限）。<strong>替代方案</strong>：走密钥管理服务、版本化迁移脚本与人工审批流，绝不把敏感凭据或整表生产数据塞进对话上下文。</li>
+</ul>
+</blockquote>
+<h2 id="105-直接搜索工具-vs-向量-rag：划清检索的工程边界">10.5 直接搜索工具 vs 向量 RAG：划清检索的工程边界</h2>
+<p><strong>结论先行：在代码库和结构化文档上，让 Agent 用精确搜索工具按需翻查，常常比先搭一套向量 RAG 更准、更新鲜、也更省维护成本；向量 RAG 应回归它擅长的非结构化语义召回主场。</strong></p>
+<p>先给术语定边界。<strong>RAG（Retrieval-Augmented Generation，检索增强生成）</strong>通常指预先把文档切片（Chunking）并向量化写入检索库，提问时按语义相似度召回若干片段拼入上下文的架构。在 Agent 具备稳定工具调用能力后，把传统 RAG 直接照搬到代码库上常常适得其反，原因有 4 点：</p>
+<ol>
+<li><strong>代码看精确引用，不看模糊语义</strong>：改 1 个函数签名时，需要找出仓库里每一处真实调用。向量检索可能拉回命名相近的注释却漏掉关键调用点，而 <code>rg</code> 或符号检索能给出精确命中清单。</li>
+<li><strong>固定切片天然破坏代码边界</strong>：按固定长度硬切容易把函数声明与异常处理、规则正文与例外条款拆开，造成召回片段断章取义。</li>
+<li><strong>高频变更引发索引滞后污染</strong>：开发期间代码几分钟就变一次，若向量索引重建滞后，召回的旧代码会直接污染当前上下文；本地搜索工具直读当前工作区，天然新鲜。</li>
+<li><strong>多步主动探索胜过单次静态召回</strong>：传统 RAG 往往在提问前一次性塞入固定条数片段，塞少漏信息、塞多占预算；Agent 可以像工程师一样「看目录 → 搜精确符号 → 按行读定义 → 追调用链」，按需拉取最小精确区间 [S06]。</li>
+</ol>
+<p>下面这段极简检索约定可直接写入项目规则文件，引导 Agent 优先走精确按需检索（合成示例）：</p>
+<pre><code class="lang-markdown"><span class="hljs-section">## 代码库按需检索约定（合成示例）</span>
+<span class="hljs-bullet">1.</span> 陌生模块先列目录或读入口文档，不整目录批量读取。
+<span class="hljs-bullet">2.</span> 查定义与调用优先用 <span class="hljs-code">`rg -n`</span> 精确匹配，再按行号读取局部区间。
+<span class="hljs-bullet">3.</span> 核对调用链时只保留接口签名与关键分支，不贴整份测试夹具。
+<span class="hljs-bullet">4.</span> 单次读取超过 200 行前，先写明要确认的具体问题。
+</code></pre>
+<p>什么时候才值得上向量 RAG？看下面这张工程边界表：</p>
+<table>
+<thead>
+<tr>
+<th>判断维度</th>
+<th>直接搜索工具优先（<code>rg</code>、目录、符号）</th>
+<th>向量 RAG 优先（或全文 + 向量混合）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>语料形态</td>
+<td>代码库、Markdown 规范、API 定义、配置文件</td>
+<td>海量非结构化语料（工单、邮件、PDF 合同、历史 Wiki）</td>
+</tr>
+<tr>
+<td>变更频率</td>
+<td>高频变动（分钟到小时级）</td>
+<td>相对静态（天到周级）</td>
+</tr>
+<tr>
+<td>查询特征</td>
+<td>精确符号、报错码、路径与调用链追溯</td>
+<td>提问与原文用词差异大，存在明显语义鸿沟</td>
+</tr>
+<tr>
+<td>维护开销</td>
+<td>极低，直接复用文件系统与 CLI</td>
+<td>较高，需维护切片策略、向量流水线与增量同步</td>
+</tr>
+<tr>
+<td>落地建议</td>
+<td>多数研发与结构化文档分析直接够用</td>
+<td>大规模知识库中将 RAG 封装为按需工具，而非每轮前置硬塞</td>
+</tr>
+</tbody>
+</table>
+<h2 id="动手练习：长对话硬扛-vs-外部状态文件接力对比实验（预计-30-分钟）">动手练习：长对话硬扛 vs 外部状态文件接力对比实验（预计 30 分钟）</h2>
+<p>通过一组对照实验，实测「单对话一撸到底」与「<code>plan.md</code> + <code>progress.md</code> 分阶段接力」在准确度、返工次数和消耗上的真实差距。</p>
+<h3 id="实验准备（5-分钟）">实验准备（5 分钟）</h3>
+<ol>
+<li>选 1 个真实的跨多文件分析或重构任务，涉及 5-8 个关联文件（如统一 6 个模块的错误返回结构，或核对 5 篇接口文档与实现代码）。</li>
+<li><strong>降级替代</strong>：若手头暂无合适项目，可任选本地中小型开源 CLI 仓库，或自建含 6 篇相互引用 Markdown 文档的目录。</li>
+<li>用 Git 切独立分支（如 <code>git checkout -b exp-context</code>），或复制成 <code>task-a</code> 与 <code>task-b</code> 两份相同副本，确保起点一致。</li>
+</ol>
+<h3 id="a-组：单对话一撸到底（10-分钟）">A 组：单对话一撸到底（10 分钟）</h3>
+<ol>
+<li>在你常用的编程或桌面 Agent 中，把目标和相关文件放进同一个会话，不写外部状态文件，中途也不换会话。</li>
+<li>推进过半时，追加 2 条具体硬约束（例如「保留旧字段兼容」「新增日志统一带模块前缀」）。</li>
+<li>持续在同一会话内修改并排错，直到 Agent 声称完成，再运行验收检查并记录结果。</li>
+</ol>
+<h3 id="b-组：planmd--progressmd-分阶段接力（12-分钟）">B 组：<code>plan.md</code> + <code>progress.md</code> 分阶段接力（12 分钟）</h3>
+<ol>
+<li>回到与 A 组相同的初始副本，新开干净会话。</li>
+<li>花 3 分钟与 Agent 共同写出 <code>plan.md</code>：明确总目标、那 2 条硬约束、拆成 2-3 个子阶段与每阶段验收命令。</li>
+<li>执行阶段 1 并跑通检查后，让 Agent 更新 <code>progress.md</code>（已改文件、已验证结论、排除的死路与阶段 2 入口），人工花 30 秒核对。</li>
+<li><strong>关闭旧会话、重开新会话</strong>，只提供 <code>plan.md</code>、<code>progress.md</code> 和阶段 2 目标文件路径继续推进；重复此节奏直到全部验收通过。</li>
+</ol>
+<h3 id="对比复盘与验收（3-分钟）">对比复盘与验收（3 分钟）</h3>
+<p>将实测数据填入下表（消耗按工具面板显示的 Token 量、计费相对值或总时长记录）：</p>
+<table>
+<thead>
+<tr>
+<th>对比维度</th>
+<th>A 组（单对话硬扛）</th>
+<th>B 组（状态文件接力）</th>
+<th>观察结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 条硬约束是否全部守住</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>验收遗漏或回归缺陷数</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>人工纠偏与返工轮次</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>相对 Token / 时长消耗</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>首次出现腐化征兆的轮次</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>验收标准（成功长什么样）</strong>：你拿到有实测记录的对比表；B 组重开会话后仅靠 <code>plan.md</code> 和 <code>progress.md</code> 即可顺畅续跑，无需口头重述背景；你还能指出 A 组在第几轮、堆入哪类信息后开始出现注意力松散。</li>
+<li><strong>卡点急救</strong>：若任务过小导致两组差距不明显，将范围扩到至少 6 个文件，或在 A 组中途贴入一轮真实测试报错日志后再对比。</li>
+</ul>
+<h2 id="常见误区与翻车急救">常见误区与翻车急救</h2>
+<h3 id="误区一：迷信大窗口，开局全仓打包投喂">误区一：迷信大窗口，开局全仓打包投喂</h3>
+<ul>
+<li><strong>症状</strong>：窗口占用还不到一半，Agent 却漏看核心约束，改动越来越笼统且频繁遗漏细节。</li>
+<li><strong>根因</strong>：把窗口容量当成有效注意力预算，大量低相关文本稀释了注意力，把硬约束推入易漏读的中段 [S06][S07]。</li>
+<li><strong>急救</strong>：停掉原对话里的补充解释；新开会话，只给目录清单、核心红线与当前要改的 1-2 个文件。</li>
+<li><strong>预防</strong>：固定按「先给地图、按需精读」顺序投喂，禁止整目录未筛选塞入对话。</li>
+</ul>
+<h3 id="误区二：把自动压缩当保险箱，跨小时任务放任不管">误区二：把自动压缩当保险箱，跨小时任务放任不管</h3>
+<ul>
+<li><strong>症状</strong>：自动压缩触发 2-3 次后，Agent 突然改动禁动接口，或重提 1 小时前否决过的方案。</li>
+<li><strong>根因</strong>：自动压缩难以准确识别哪条隐性约束和排雷细节最关键，连续转述后产生信息折损 [S06]。</li>
+<li><strong>急救</strong>：暂停改动，让 Agent 列出当前理解的目标与约束清单，人工补全并写入 <code>plan.md</code> 和 <code>progress.md</code>，再开新会话续跑。</li>
+<li><strong>预防</strong>：超过 30 分钟或跨多文件任务，每个里程碑主动做一次人工审校的状态落盘，不依赖自动压缩跨阶段。</li>
+</ul>
+<h3 id="误区三：在污染的对话里原地反复纠偏">误区三：在污染的对话里原地反复纠偏</h3>
+<ul>
+<li><strong>症状</strong>：你连发 4-5 条「别用旧方案」「刚才说过了」，新补丁仍夹杂旧思路代码。</li>
+<li><strong>根因</strong>：报错栈和被否决草稿留在历史中造成上下文污染，持续在注意力分配里牵引生成偏回错误路径。</li>
+<li><strong>急救</strong>：立刻止损，将「为什么走不通」浓缩成 1 句话写入 <code>progress.md</code> 排雷区，回滚到跑偏前节点或新开会话。</li>
+<li><strong>预防</strong>：设定硬停损线——同一思路连续报错 2-3 轮未见收敛，直接分叉重开。</li>
+</ul>
+<h3 id="误区四：不看场景盲目先搭向量-rag">误区四：不看场景盲目先搭向量 RAG</h3>
+<ul>
+<li><strong>症状</strong>：给代码库接上向量检索后，查调用链频繁漏改文件，甚至引用几天前删掉的旧函数。</li>
+<li><strong>根因</strong>：代码依赖精确符号而非模糊语义，固定切片破坏语法边界，且索引滞后于高频变更。</li>
+<li><strong>急救</strong>：代码分析与重构立刻切回精确工具（<code>rg</code>、目录导航与按行精读），将向量检索收缩到非结构化文档查询。</li>
+<li><strong>预防</strong>：选型前先问 3 件事——语料是否结构化、变更是否高频、是否依赖精确匹配；能用本地主动搜索解决的，不上重型向量设施。</li>
+</ul>
+<h2 id="本章小结">本章小结</h2>
+<p>把上下文当成有限工程资源精细管理，跨小时任务的稳定性会明显跃升。带走 4 条行动判断：</p>
+<ol>
+<li><strong>看有效注意力，不迷信标称窗口</strong>：高权重约束守住首尾，尽量不埋进长对话中段，发现腐化征兆立即干预 [S06][S07]。</li>
+<li><strong>按需加载优先，压缩讲究分级</strong>：先给地图再局部精读，先清大块旧工具输出；短探索可用自动压缩，长任务里程碑必做手动落盘 [S06]。</li>
+<li><strong>跨小时任务必做状态外化</strong>：用 <code>plan.md</code> 固化目标与红线，用 <code>progress.md</code> 记录进度与排除的死路，靠「落盘 → 清空 → 重启」保持每棒干净 [S06]。</li>
+<li><strong>选对检索工具，守住克制红线</strong>：代码与结构化文档优先精确主动搜索，海量非结构化语料再考虑向量 RAG；确定性批量任务直接用脚本与传统工具，不上 Agent。</li>
+</ol>
+<p>至此，我们已经管住了进入模型窗口的信息质量与清洁度。下一章《工具接入：CLI、现有工具链与 MCP》，我们把目光转向另一半能力：怎样把手头成熟的命令行与工程工具链安全、可控地接给 Agent。</p>
+<h2 id="本章来源">本章来源</h2>
+<ul>
+<li><code>[S06]</code> Effective context engineering for AI agents（Anthropic，2025）</li>
+<li><code>[S07]</code> Lost in the Middle: How Language Models Use Long Contexts（Nelson F. Liu 等，2024）</li>
+</ul>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="09-模型选型成本控制与使用边界.html" class="navigation navigation-prev " aria-label="Previous page: 第 9 章 模型选型、成本控制与使用边界">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="11-工具接入CLI现有工具链与MCP.html" class="navigation navigation-next " aria-label="Next page: 第 11 章 工具接入：CLI、现有工具链与 MCP">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"第 10 章 上下文工程实战","level":"1.4.3","depth":2,"next":{"title":"第 11 章 工具接入：CLI、现有工具链与 MCP","level":"1.4.4","depth":2,"path":"11-工具接入CLI现有工具链与MCP.md","ref":"11-工具接入CLI现有工具链与MCP.md","articles":[]},"previous":{"title":"第 9 章 模型选型、成本控制与使用边界","level":"1.4.2","depth":2,"path":"09-模型选型成本控制与使用边界.md","ref":"09-模型选型成本控制与使用边界.md","articles":[]},"dir":"ltr"},"config":{"plugins":[],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"驾驭 Agent：从用起来、用得稳到造出来","language":"zh-hans","gitbook":"*"},"file":{"path":"10-上下文工程实战.md","mtime":"2026-12-27T07:03:12.000Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-27T07:03:24.590Z"},"basePath":".","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
+    <script src="gitbook/gitbook.js"></script>
+    <script src="gitbook/theme.js"></script>
+    
+        
+        <script src="gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+

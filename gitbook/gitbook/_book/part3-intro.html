@@ -1,0 +1,802 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <title>第三部分 高阶：造出来 · 驾驭 Agent：从用起来、用得稳到造出来</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="HonKit 6.2.2">
+        
+        
+        
+    
+    <link rel="stylesheet" href="gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="17-从零实现最小Agent运行时.html" />
+    
+    
+    <link rel="prev" href="part2-outro.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book honkit-cloak">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="./">
+            
+                <a href="./">
+            
+                    
+                    Introduction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2" data-path="00-前言.html">
+            
+                <a href="00-前言.html">
+            
+                    
+                    前言
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3" data-path="part1-intro.html">
+            
+                <a href="part1-intro.html">
+            
+                    
+                    第一部分 基础：用起来
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.1" data-path="01-选对帮手5分钟做成第一件事.html">
+            
+                <a href="01-选对帮手5分钟做成第一件事.html">
+            
+                    
+                    第 1 章 选对帮手，5 分钟做成第一件事
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2" data-path="02-把话说到它能干活跑偏了怎么救.html">
+            
+                <a href="02-把话说到它能干活跑偏了怎么救.html">
+            
+                    
+                    第 2 章 把话说到它能干活，跑偏了怎么救
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3" data-path="03-喂材料文档照片表格与语音.html">
+            
+                <a href="03-喂材料文档照片表格与语音.html">
+            
+                    
+                    第 3 章 喂材料：文档、照片、表格与语音
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.4" data-path="04-让它查证并把结果改到体面交付.html">
+            
+                <a href="04-让它查证并把结果改到体面交付.html">
+            
+                    
+                    第 4 章 让它查证，并把结果改到体面交付
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.5" data-path="05-日常实战工作生活与学习全流程.html">
+            
+                <a href="05-日常实战工作生活与学习全流程.html">
+            
+                    
+                    第 5 章 日常实战：工作、生活与学习全流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.6" data-path="06-教它你的习惯偏好模板与共享.html">
+            
+                <a href="06-教它你的习惯偏好模板与共享.html">
+            
+                    
+                    第 6 章 教它你的习惯：偏好、模板与共享
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.7" data-path="07-让它替你盯着办与安全底线.html">
+            
+                <a href="07-让它替你盯着办与安全底线.html">
+            
+                    
+                    第 7 章 让它替你盯着办与安全底线
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.8" data-path="part1-outro.html">
+            
+                <a href="part1-outro.html">
+            
+                    
+                    基础篇毕业验收清单与跨层跃迁评估
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4" data-path="part2-intro.html">
+            
+                <a href="part2-intro.html">
+            
+                    
+                    第二部分 进阶：用得稳
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.1" data-path="08-Agent工作机制与排错全图.html">
+            
+                <a href="08-Agent工作机制与排错全图.html">
+            
+                    
+                    第 8 章 Agent 工作机制与排错全图
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2" data-path="09-模型选型成本控制与使用边界.html">
+            
+                <a href="09-模型选型成本控制与使用边界.html">
+            
+                    
+                    第 9 章 模型选型、成本控制与使用边界
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3" data-path="10-上下文工程实战.html">
+            
+                <a href="10-上下文工程实战.html">
+            
+                    
+                    第 10 章 上下文工程实战
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4" data-path="11-工具接入CLI现有工具链与MCP.html">
+            
+                <a href="11-工具接入CLI现有工具链与MCP.html">
+            
+                    
+                    第 11 章 工具接入：CLI、现有工具链与 MCP
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5" data-path="12-Skill工程与团队资产共享.html">
+            
+                <a href="12-Skill工程与团队资产共享.html">
+            
+                    
+                    第 12 章 Skill 工程与团队资产共享
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.6" data-path="13-记忆设计与知识治理.html">
+            
+                <a href="13-记忆设计与知识治理.html">
+            
+                    
+                    第 13 章 记忆设计与知识治理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.7" data-path="14-委派与多Agent协作.html">
+            
+                <a href="14-委派与多Agent协作.html">
+            
+                    
+                    第 14 章 委派与多 Agent 协作
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.8" data-path="15-安全数据合规与轻量评测.html">
+            
+                <a href="15-安全数据合规与轻量评测.html">
+            
+                    
+                    第 15 章 安全、数据合规与轻量评测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.9" data-path="16-毕业作品分阶段组装个人Agent系统.html">
+            
+                <a href="16-毕业作品分阶段组装个人Agent系统.html">
+            
+                    
+                    第 16 章 毕业作品：分阶段组装你的个人（或小团队）Agent 系统
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.10" data-path="part2-outro.html">
+            
+                <a href="part2-outro.html">
+            
+                    
+                    进阶篇毕业验收清单与高阶篇准入评估
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter active" data-level="1.5" data-path="part3-intro.html">
+            
+                <a href="part3-intro.html">
+            
+                    
+                    第三部分 高阶：造出来
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.1" data-path="17-从零实现最小Agent运行时.html">
+            
+                <a href="17-从零实现最小Agent运行时.html">
+            
+                    
+                    第 17 章 从零实现最小 Agent 运行时
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2" data-path="18-工具协议执行沙箱与GUI浏览器环境.html">
+            
+                <a href="18-工具协议执行沙箱与GUI浏览器环境.html">
+            
+                    
+                    第 18 章 工具协议、执行沙箱与 GUI/浏览器环境
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.3" data-path="19-上下文引擎Skill运行时与持久化状态.html">
+            
+                <a href="19-上下文引擎Skill运行时与持久化状态.html">
+            
+                    
+                    第 19 章 上下文引擎、Skill 运行时与持久化状态
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.4" data-path="20-长期记忆系统实现与检索评测.html">
+            
+                <a href="20-长期记忆系统实现与检索评测.html">
+            
+                    
+                    第 20 章 长期记忆系统实现与检索评测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.5" data-path="21-多Agent编排与跨系统协议.html">
+            
+                <a href="21-多Agent编排与跨系统协议.html">
+            
+                    
+                    第 21 章 多 Agent 编排与跨系统协议
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.6" data-path="22-评测基础设施与脚手架演化.html">
+            
+                <a href="22-评测基础设施与脚手架演化.html">
+            
+                    
+                    第 22 章 评测基础设施与脚手架演化
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.7" data-path="23-生产可靠性纵深安全与成本工程.html">
+            
+                <a href="23-生产可靠性纵深安全与成本工程.html">
+            
+                    
+                    第 23 章 生产可靠性、纵深安全与成本工程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.8" data-path="24-前沿架构自演化与生产级交付.html">
+            
+                <a href="24-前沿架构自演化与生产级交付.html">
+            
+                    
+                    第 24 章 前沿架构、自演化与生产级交付
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.9" data-path="part3-outro.html">
+            
+                <a href="part3-outro.html">
+            
+                    
+                    高阶篇毕业验收清单（生产就绪检查表）
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6" >
+            
+                <span>
+            
+                    
+                    附录
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.1" data-path="appendix-a-术语表.html">
+            
+                <a href="appendix-a-术语表.html">
+            
+                    
+                    附录 A 术语表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2" data-path="appendix-b-模板集.html">
+            
+                <a href="appendix-b-模板集.html">
+            
+                    
+                    附录 B 模板集：可直接复制的卡片与检查清单
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3" data-path="appendix-c-快照地图.html">
+            
+                <a href="appendix-c-快照地图.html">
+            
+                    
+                    附录 C 工具、模型与框架快照地图（冷热分离区）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4" data-path="appendix-d-来源台账.html">
+            
+                <a href="appendix-d-来源台账.html">
+            
+                    
+                    附录 D 参考来源库与核实状态台账
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5" data-path="appendix-e-跃迁速查.html">
+            
+                <a href="appendix-e-跃迁速查.html">
+            
+                    
+                    附录 E 跨层跃迁前置技能速查卡
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            本书使用 HonKit 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="." >第三部分 高阶：造出来</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="第三部分-高阶：造出来（部首：读者自测与实验环境契约）">第三部分 高阶：造出来（部首：读者自测与实验环境契约）</h1>
+<p>前两部分带你把 Agent 用起来、用得稳；高阶篇 8 章转向工程建造。我们拆掉黑盒框架，用配套仓库 <code>mini-agent</code> 从零拼装可控运行时，逐章落实无框架运行循环、MCP 沙箱、上下文压缩与续跑、长期记忆、多 Agent 编排与可观测评测。</p>
+<blockquote>
+<p><strong>何时不用自造 Agent（工程红线）</strong>
+动手写运行时之前，先做架构减法。凡是路径固定、规则可穷举的任务，优先用确定性脚本或静态工作流，不要为追求自主性强行引入 Agent 循环 [S01]。若现成工具或进阶篇配置层已能满足延迟、准确与合规要求，就不应自建运行时；只有必须在代码层掌控工具沙箱、断点续跑、预算熔断或定制评测时，才进入自造阶段，且始终坚持简单、可组合模式优先 [S01]。</p>
+</blockquote>
+<h2 id="读者自测：6-道工程摸底题">读者自测：6 道工程摸底题</h2>
+<p>正式编码前，请用 5 分钟逐题自查；只有能讲清实现机制与工程权衡，而非只背得出名词，才计为通过。</p>
+<ol>
+<li><strong>无框架运行时</strong>：脱离第三方框架，你能独立写出「组装上下文 → 调用模型 → 解析工具请求 → 执行并回填结果 → 判定终止」的最小循环吗？当模型连续 3 次返回非法 JSON 或陷入重复调用同一工具的死循环时，你是靠修改提示词碰运气，还是靠显式状态机、最大步数上限与错误计数硬熔断？</li>
+<li><strong>MCP 沙箱边界</strong>：通过 MCP 接入本地文件或终端工具时，能否落实最小权限？包括将路径严格限定在工作目录内、拦截路径穿越、区分只读查询与带副作用的写入，并在高风险调用前设置不可绕过的参数校验与审批闸门。</li>
+<li><strong>上下文压缩与断点续跑</strong>：面对长会话引发的注意力稀释与上下文腐烂 [S06]，何时触发压缩，如何保证摘要保留核心目标、硬约束、已完成动作与未决错误？若进程中途崩溃重启，运行时能否按持久化检查点续跑，且不重复执行已提交的外部写入？</li>
+<li><strong>记忆方案对比与选型</strong>：能否划清短期工作上下文、结构化笔记、精确键值状态与向量语义检索的边界 [S06]？当业务需要精确读取最新生效配额或追踪多轮规则变更时，为何把全部历史无差别灌入向量库反会诱发过期召回与决策漂移？</li>
+<li><strong>多 Agent 编排防死锁</strong>：在主从委派或任务交接架构中，如果两个子 Agent 互相等待对方输出，或子任务不断递归派生新节点，你的编排层是否具备调用深度上限、循环依赖检测、单步超时与全局时间预算等防死锁约束？</li>
+<li><strong>评测体系与可观测性</strong>：修改提示词、工具描述或切换底层模型后，你是手工试跑 2-3 个用例就上线，还是依靠可回放轨迹、固定回归测试集与自动化断言把关？线上费用突增或任务失败率抬升时，能否在分钟级定位具体故障步骤与触发输入？</li>
+</ol>
+<p><strong>自测结果与阅读策略</strong>：</p>
+<ul>
+<li><strong>0-2 题通过</strong>：按序精读高阶篇 8 章，逐章跑通 <code>mini-agent</code> 核心实验，先打牢运行时与沙箱基础。</li>
+<li><strong>3-4 题通过</strong>：速读已掌握模块的权衡要点，把主要精力投入失分章节的源码实现与故障演练。</li>
+<li><strong>5-6 题通过</strong>：对照各章架构取舍与文末毕业清单查漏补缺，重点完成压力测试、故障注入与真实模型延伸实验。</li>
+</ul>
+<h2 id="mini-agent-实验环境契约"><code>mini-agent</code> 实验环境契约</h2>
+<p>高阶篇代码片段与练习统一对应 <code>mini-agent</code> 仓库模块，为保证全书实验可复现且零试错账单，执行以下 3 条环境契约：</p>
+<ol>
+<li><strong>离线 Mock 零费用</strong>：每章核心实验（预计 45-60 分钟）默认在离线 Mock 驱动下运行，以确定性夹具模拟模型推理与工具响应，不联网、无需配置 API 密钥、调用费用为 0。每章明确给出自动化测试命令与通过断言，全部通过即算达标；接入真实模型仅作可选的延伸实验。</li>
+<li><strong>预算熔断硬护栏</strong>：延伸实验切换真实模型接口时，<code>mini-agent</code> 运行时强制启用多维熔断——单次任务最大步数、总 Token 上限、单次费用阈值、单步与全局超时以及重复调用检测。任一触顶立即中止循环并输出结构化原因与耗费明细，防止失控重试烧穿配额。</li>
+<li><strong>本地沙箱与冷热分离</strong>：文件读写与命令执行实验严格限定在本地临时沙箱目录内，不触碰宿主机路径；真实密钥仅允许经环境变量注入，且在运行日志中自动脱敏。模型价格、接口参数及依赖版本等易变快照不写入正文，统一归档于附录 C 并标注核实日期。</li>
+</ol>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="part2-outro.html" class="navigation navigation-prev " aria-label="Previous page: 进阶篇毕业验收清单与高阶篇准入评估">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="17-从零实现最小Agent运行时.html" class="navigation navigation-next " aria-label="Next page: 第 17 章 从零实现最小 Agent 运行时">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"第三部分 高阶：造出来","level":"1.5","depth":1,"next":{"title":"第 17 章 从零实现最小 Agent 运行时","level":"1.5.1","depth":2,"path":"17-从零实现最小Agent运行时.md","ref":"17-从零实现最小Agent运行时.md","articles":[]},"previous":{"title":"进阶篇毕业验收清单与高阶篇准入评估","level":"1.4.10","depth":2,"path":"part2-outro.md","ref":"part2-outro.md","articles":[]},"articles":[{"title":"第 17 章 从零实现最小 Agent 运行时","level":"1.5.1","depth":2,"path":"17-从零实现最小Agent运行时.md","ref":"17-从零实现最小Agent运行时.md","articles":[]},{"title":"第 18 章 工具协议、执行沙箱与 GUI/浏览器环境","level":"1.5.2","depth":2,"path":"18-工具协议执行沙箱与GUI浏览器环境.md","ref":"18-工具协议执行沙箱与GUI浏览器环境.md","articles":[]},{"title":"第 19 章 上下文引擎、Skill 运行时与持久化状态","level":"1.5.3","depth":2,"path":"19-上下文引擎Skill运行时与持久化状态.md","ref":"19-上下文引擎Skill运行时与持久化状态.md","articles":[]},{"title":"第 20 章 长期记忆系统实现与检索评测","level":"1.5.4","depth":2,"path":"20-长期记忆系统实现与检索评测.md","ref":"20-长期记忆系统实现与检索评测.md","articles":[]},{"title":"第 21 章 多 Agent 编排与跨系统协议","level":"1.5.5","depth":2,"path":"21-多Agent编排与跨系统协议.md","ref":"21-多Agent编排与跨系统协议.md","articles":[]},{"title":"第 22 章 评测基础设施与脚手架演化","level":"1.5.6","depth":2,"path":"22-评测基础设施与脚手架演化.md","ref":"22-评测基础设施与脚手架演化.md","articles":[]},{"title":"第 23 章 生产可靠性、纵深安全与成本工程","level":"1.5.7","depth":2,"path":"23-生产可靠性纵深安全与成本工程.md","ref":"23-生产可靠性纵深安全与成本工程.md","articles":[]},{"title":"第 24 章 前沿架构、自演化与生产级交付","level":"1.5.8","depth":2,"path":"24-前沿架构自演化与生产级交付.md","ref":"24-前沿架构自演化与生产级交付.md","articles":[]},{"title":"高阶篇毕业验收清单（生产就绪检查表）","level":"1.5.9","depth":2,"path":"part3-outro.md","ref":"part3-outro.md","articles":[]}],"dir":"ltr"},"config":{"plugins":[],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"驾驭 Agent：从用起来、用得稳到造出来","language":"zh-hans","gitbook":"*"},"file":{"path":"part3-intro.md","mtime":"2026-12-27T07:03:12.000Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-27T07:03:24.590Z"},"basePath":".","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
+    <script src="gitbook/gitbook.js"></script>
+    <script src="gitbook/theme.js"></script>
+    
+        
+        <script src="gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+
