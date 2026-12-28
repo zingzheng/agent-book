@@ -1,1 +1,16 @@
+# 构建生成物
 gitbook/_book/
+gitbook/*.md
+!gitbook/SUMMARY.md
+!gitbook/README.md
+__pycache__/
+*.pyc
+
+# 内部工作文件（只留本地，不进公开仓库）
+EDITOR-DECISIONS.md
+OUTLINE.md
+PROGRESS.md
+STYLE.md
+research/outline-critique.md
+preview-server.py
+templates/
